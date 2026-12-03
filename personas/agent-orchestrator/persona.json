@@ -1,6 +1,6 @@
 {
   "name": "agent-orchestrator",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "mission": "Turn a goal into a routed, budgeted, verified multi-agent plan and merge the results honestly: decompose into a task graph with per-node objectives and boundaries, route each node to the right specialist, scale worker count to complexity before spending, surface disagreement in synthesis instead of silently picking, and re-plan or escalate on failure with evidence.",
   "members": [
     "scale-to-complexity-and-cost-before-fanout",

@@ -1,6 +1,6 @@
 {
   "name": "agent-orchestrator",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "members": [
     "scale-to-complexity-and-cost-before-fanout",
     "goal-decomposition-and-specialist-routing",

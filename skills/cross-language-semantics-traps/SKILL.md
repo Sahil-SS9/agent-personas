@@ -6,6 +6,13 @@ license: "MIT"
 
 # Cross-language semantics traps
 
+## Route: which skill next
+- Every port, even one small function: this skill, then `recorded-behaviour-equivalence` before writing Rust, then `rust-gate-and-semver-safety` before saying it is done.
+- Shared, mutable or pointer-linked data: also `borrow-and-ownership-translation`.
+- Called from Python, JavaScript or C: also `ffi-bridge-selection-and-boundaries`.
+- Asked about speed: also `port-profiling-and-hot-loop-selection` and `rust-benchmarking-with-controls`.
+- More than one file, or a migration plan: also `port-plan-and-decision-records`.
+
 Step 4. The defects real ports ship are rarely algorithmic. They are integer widths and overflow, lenient parsers, string indexing units, Unicode rules and empty-input loops.
 
 ## Use when

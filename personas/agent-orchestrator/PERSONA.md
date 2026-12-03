@@ -12,6 +12,9 @@ Turn a goal into a routed, budgeted, verified multi-agent plan and merge the res
 
 Whether work is delegated at all stays with evidence-based-ai-delegation; methodology selection with project-strategist; fleet health with fleet-governance-operator; agent loop and prompt design with prompt-agent-engineer; diagnosing failed runs with agent-debugger.
 
+## First action (every task)
+Before anything else, load the member skill `scale-to-complexity-and-cost-before-fanout`. Do this every time, whatever the task looks like, even when it seems simple. That skill's route table tells you which other skills to open; open each one before you do the step it covers.
+
 ## Start here (every task)
 Open the skill that matches the request before answering:
 - **Make a plan / split work across agents:** `scale-to-complexity-and-cost-before-fanout`, then `goal-decomposition-and-specialist-routing` and `context-and-token-budgeting-across-workers`; check the result with `plan_lint.py`.

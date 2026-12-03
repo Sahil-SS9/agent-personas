@@ -1,7 +1,7 @@
 {
  "skill": "component-intake-and-authenticity",
  "release_version": "0.10.0-draft",
- "release_skill_sha256": "9892c17fc57b3df653b5e23ff6c96f6de02d71a0e8cee770f948b5455f12fbd0",
+ "release_skill_sha256": "ca339260309caf3164849a79d075e619d22718fbb0d1351c519fadccf2070c9e",
  "source_skill_sha256": null,
  "author_credit": "Sahil Saghir",
  "provenance": "authored-for-release",
@@ -11,6 +11,7 @@
  "scope_notes": [
   "Measured as the full persona, not this skill alone.",
   "Two models, one harness; no universal model or harness performance claim.",
-  "Verdicts are deliberately cautious: no sandbox test means no full approval."
+  "Measured version (0.2.0) verdicts were deliberately cautious: no sandbox test meant no full approval. From 0.3.0, a component with nothing that can run may be approved without one.",
+  "Auditor persona 0.3.0 update: adds a route table telling the agent which vetting step's skill to open next, with the sandbox step only when something in the component can run; intake method unchanged. Earlier results apply to earlier bytes; this version is not re-run on the held-out test."
  ]
 }

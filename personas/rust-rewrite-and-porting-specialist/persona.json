@@ -1,6 +1,6 @@
 {
   "name": "rust-rewrite-and-porting-specialist",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "mission": "Port software its owner controls into Rust with recorded-behaviour equivalence: profile the real workload first, move loops not functions, bridge so callers change nothing, replay recorded edge cases and semantic traps until every one matches, and ship only on the measured bench verdict — owning the Rust-specific mechanics (borrow and ownership translation, unsafe minimisation, FFI boundaries, semver safety) that language-agnostic refactoring does not carry.",
   "members": [
     "port-profiling-and-hot-loop-selection",

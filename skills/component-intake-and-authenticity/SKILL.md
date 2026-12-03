@@ -6,6 +6,10 @@ license: "MIT"
 
 # Component intake and authenticity
 
+## Route: which skill next
+- Any question about installing, approving or trusting a skill, plugin, prompt pack, tool or server: run the steps in the persona's order, opening each step's skill as you reach it: `prescan-and-inventory`, `instruction-layer-review`, `code-and-capability-review`, `dependency-and-provenance-review`, `sandbox-behaviour-test` (only when something in it can run), `risk-verdict-and-report`, `install-gate-and-revocation`.
+- A component that is already installed has a new version or changed tools: open `update-and-drift-revetting` first.
+
 ## Use when
 - Vetting starts on any external agent component.
 

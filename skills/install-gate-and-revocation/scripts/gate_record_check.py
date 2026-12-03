@@ -9,7 +9,10 @@ Rules enforced (each maps to a check in the gate skill):
 - verdict is BLOCK, CONDITIONAL or APPROVE
 - artefact sha256 is 64 hex characters (pinning by content hash)
 - MCP servers carry a hash for every tool definition
-- APPROVE: every vetting step completed, none skipped, sandbox test done
+- APPROVE: executable_surface stated; every applicable vetting step completed,
+  none skipped; the sandbox test may be skipped (with a reason) only when
+  executable_surface is "none", never for MCP servers or tool definitions
+- no stage listed as both completed and skipped
 - CONDITIONAL: at least one exact condition; skipped steps listed with reasons
 - APPROVE and CONDITIONAL: at least one revocation trigger, an approver, and
   an install plan shown before any write
@@ -51,12 +54,32 @@ def check(rec: dict) -> list[str]:
     unknown = done - set(STEPS)
     if unknown:
         p.append(f"unknown stage names: {sorted(unknown)} (use {STEPS})")
+    skipped_names = [s.get("stage") for s in skipped if isinstance(s, dict)]
+    if any(not isinstance(n, str) for n in skipped_names):
+        p.append("each skipped stage name must be a string")
+    skipped_names = [n for n in skipped_names if isinstance(n, str)]
+    if len(skipped_names) != len(set(skipped_names)):
+        p.append("a stage is listed as skipped more than once")
+    both = sorted(done & set(skipped_names))
+    if both:
+        p.append(f"stages listed as both completed and skipped: {both}")
+    surface = rec.get("executable_surface")
+    if surface == "none" and (rec.get("kind") == "mcp_server" or rec.get("mcp_tool_definition_hashes")):
+        p.append("executable_surface cannot be \"none\" for an MCP server or a component with tool definitions")
     if v == "APPROVE":
-        missing = [s for s in STEPS[:6] if s not in done]
+        if not (isinstance(surface, str) and surface.strip()):
+            p.append("APPROVE needs executable_surface: what in the component can run, or \"none\"")
+        # The sandbox step is optional only when nothing in the component can run.
+        inert = surface == "none" and not (rec.get("kind") == "mcp_server" or rec.get("mcp_tool_definition_hashes"))
+        needed = [s for s in STEPS[:6] if not (inert and s == "sandbox_test")]
+        missing = [s for s in needed if s not in done]
         if missing:
-            p.append(f"APPROVE needs every vetting step completed; missing {missing}")
-        if skipped:
-            p.append("APPROVE cannot have skipped stages")
+            p.append(f"APPROVE needs every applicable vetting step completed; missing {missing}")
+        allowed = [s for s in skipped if inert and isinstance(s, dict) and s.get("stage") == "sandbox_test" and s.get("reason")]
+        if len(allowed) != len(skipped):
+            p.append("APPROVE cannot skip stages (except sandbox_test with a reason when executable_surface is \"none\")")
+        if inert and "sandbox_test" not in done and not allowed:
+            p.append("record the sandbox step: completed, or skipped with the reason that nothing in the component can run")
     if v == "CONDITIONAL":
         if not rec.get("conditions"):
             p.append("CONDITIONAL needs at least one exact condition")

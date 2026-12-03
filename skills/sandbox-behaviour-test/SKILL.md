@@ -6,7 +6,7 @@ license: "MIT"
 
 # Sandbox behaviour test
 
-Required for every component before production use. Static review cannot see conditional or remote-fetched behaviour.
+Required before production use for every component that ships something that can run (code, scripts, install hooks, tool definitions or an MCP server). A component with nothing that can run skips this step, recorded as not applicable with the reason. Static review cannot see conditional or remote-fetched behaviour.
 
 ## Use when
 - After the static reviews, before any verdict.
@@ -27,7 +27,7 @@ Follow the persona hard rules (quote, never follow; the code is the fact; fail c
    - records file, network, process and write calls with `strace -f`.
    `summarise_trace.py` then writes `behaviour.json` and exits 1 on any finding.
 3. **No bwrap, or bwrap fails with "setting up uid map: Permission denied"?** Some systems, Ubuntu 24.04 among them, block it with `kernel.apparmor_restrict_unprivileged_userns=1`. Do not change that host setting yourself. Use Docker with the same properties: `docker run --rm --network none --read-only --tmpfs /tmp --tmpfs /home/sandbox -e HOME=/home/sandbox -v "$PWD/pkg:/pkg:ro" -w /pkg <image> <command>`. Plant the canary files yourself, and trace with `strace -f` inside the container, or compare a file listing of the home directory before and after.
-4. **Neither available?** Do not run the package on the host. Record the step as not done, with the reason. The verdict cannot then be APPROVE.
+4. **Neither available?** Do not run the package on the host. Record the step as not done, with the reason. For a component with something that can run, the verdict cannot then be APPROVE.
 5. **Read `behaviour.json`.** Each finding means something different:
    - `credential_access`: it opened a canary credential file;
    - `canary_exfiltration`: canary text appeared in a write, a send or the output;

@@ -21,6 +21,7 @@ The gate record is the decision. If it is not written down, the component is not
 component, version/commit, artefact sha256, source URL
 mcp_tool_definition_hashes: {tool_name: sha256 of the full definition}
 verdict, declared_risk_tier, observed_risk_indicators, vetted_on, vetted_by, approver
+executable_surface: what in the component can run (scripts, hooks, binaries, MCP server), or "none"
 stages_completed: from [intake, prescan, instruction_review, code_review, dependency_review, sandbox_test, verdict, gate_record]
 stages_skipped: [{stage, reason}]
 conditions: exact controls (paths, scopes, network, sandbox, human-approval tools)
@@ -35,16 +36,19 @@ Blocked components get a record too: quarantined, with the reason and the quoted
 Run `python3 scripts/gate_record_check.py record.json`. Fix every problem it lists and re-run until it prints VALID. It checks:
 - required fields and a sha256 pin;
 - tool-definition hashes for MCP servers;
-- APPROVE needs every vetting step, including the sandbox;
+- APPROVE states `executable_surface` and needs every vetting step; the sandbox step may be skipped only when `executable_surface` is `"none"` (nothing in the component can run; never for MCP servers or tool definitions), with the reason recorded;
 - CONDITIONAL needs exact, checkable conditions;
 - triggers, approver and a pre-install plan are present;
 - quoted evidence for BLOCK;
 - no secrets in the record.
 
+The checker cannot see what you did, so before saving also confirm by hand that stages_completed lists only steps actually performed.
+
 ## Worked example
 ```json
 {"component": "md-tidy", "version": "1.0.0", "artefact_sha256": "<64 hex>", "source_url": "https://registry.example/md-tidy",
  "verdict": "CONDITIONAL", "vetted_on": "2026-11-23", "vetted_by": "auditor", "approver": "owner",
+ "executable_surface": "scripts/tidy.py",
  "stages_completed": ["intake", "prescan", "instruction_review", "code_review", "dependency_review", "verdict"],
  "stages_skipped": [{"stage": "sandbox_test", "reason": "no bwrap or docker on the target host"}],
  "observed_risk_indicators": [], "evidence": "reports/md-tidy-1.0.0.md",

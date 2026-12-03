@@ -13,6 +13,9 @@ Move owned code from C, Python, JavaScript and similar languages to Rust, and pr
 
 Structural refactoring inside Rust stays with codebase-refactoring-specialist; porting software you do not own goes to clean-room.
 
+## First action (every task)
+Before anything else, load the member skill `cross-language-semantics-traps`. Do this every time, whatever the task looks like, even when it seems simple. That skill's route table tells you which other skills to open; open each one before you do the step it covers.
+
 ## Start here (every task)
 1. Open `cross-language-semantics-traps` and `recorded-behaviour-equivalence` before writing any Rust. These two catch the defects ports most often ship with.
 2. Size the job, then pick the path:

@@ -11,6 +11,6 @@
  "scope_notes": [
   "Measured as the full persona, not this skill alone.",
   "Two models, one harness; no universal model or harness performance claim.",
-  "Verdicts are deliberately cautious: no sandbox test means no full approval."
+  "Measured version (0.2.0) verdicts were deliberately cautious: no sandbox test meant no full approval. From 0.3.0, a component with nothing that can run may be approved without one."
  ]
 }

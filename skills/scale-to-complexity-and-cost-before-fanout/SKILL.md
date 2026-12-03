@@ -6,6 +6,15 @@ license: "MIT"
 
 # Scale to complexity and cost before fan-out
 
+## Route: which skill next
+Match the task to a row, whatever words it uses: any request to split work among agents or workers counts.
+- Write a plan, or decide which agent or worker does which piece of work: finish this skill, then open `goal-decomposition-and-specialist-routing` and `context-and-token-budgeting-across-workers`; check the result with their `plan_lint.py`.
+- Check or correct an existing plan or work allocation against rules or limits: open `goal-decomposition-and-specialist-routing` and `context-and-token-budgeting-across-workers`, then `verification-subagent`.
+- Decide what happens next after something overran, failed, stalled or changed, or who can take a piece of work now: open `failure-replanning-and-escalation`.
+- Accept or review a finished piece of work: open `verification-subagent`.
+- Merge several results: open `fan-in-synthesis-with-disagreement-surfacing`.
+- Write instructions for someone else to carry out: open `agent-dispatch-discipline`.
+
 Step 1. Multi-agent work spends many times the tokens of a single agent. Fan out only where the work is genuinely parallel or exceeds one context.
 
 ## Use when

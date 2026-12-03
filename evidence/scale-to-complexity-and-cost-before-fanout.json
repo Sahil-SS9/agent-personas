@@ -1,7 +1,7 @@
 {
  "skill": "scale-to-complexity-and-cost-before-fanout",
  "release_version": "0.10.0-draft",
- "release_skill_sha256": "d62f815ee54c974202f49c9638cbe6961916e3a8ca5777c1929b37eb1e5ac64b",
+ "release_skill_sha256": "214e747c43b6c2a01e8d1406b897cdf4a4ebe377ef25492973925945122e1028",
  "source_skill_sha256": null,
  "author_credit": "Sahil Saghir",
  "provenance": "authored-for-release",
@@ -19,6 +19,7 @@
  "scope_notes": [
   "Projected at persona level, not for this skill alone.",
   "Estimates, not measurements: no uplift is demonstrated and none is refuted.",
-  "No universal model or harness performance claim."
+  "No universal model or harness performance claim.",
+  "Orchestrator persona 2.2.0 update: adds a route table telling the agent which member skill to open next; method unchanged. Still not benchmarked; projections unchanged."
  ]
 }
