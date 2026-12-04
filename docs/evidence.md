@@ -45,6 +45,33 @@ See [the scoped coding evidence](coding-specialists.md), including recorded base
 
 The historical 0.3.0 collection added 19 roles and 118 focused skills. Its recorded claim was that every skill passed the private scenario-benchmark pipeline, and packaging plus narrow real-task pilots were verified before release. Methods draw on authoritative published material; per-skill evidence cards record validation scope, and detailed source provenance is held privately by the author. Use the bundled verification and smoke tooling to confirm behaviour in your own harness and model before production use.
 
+## Persona value test, December 2026
+
+The first test where the tasks were hard enough to show a difference. Earlier rounds were too easy: an agent with no persona already got 75-94% of tasks fully right, so there was no room to improve.
+
+**Setup.** Independent authors, who never saw the personas, wrote 16 new tasks per role: 12 hard, 2 simple and 2 where the right answer is "nothing to fix". The hard tasks use realistic difficulty: large inputs, facts that only matter in combination, a plausible but wrong first reading, exact units and rounding, and several required findings. Every task was sealed before any agent ran, and an automatic scorer checks the answers (hidden behaviour tests for Rust ports, required findings and verdict for the auditor, exact numbers for inference, rule checks for plans). Each task ran twice with no persona and twice with the persona, on one model (Qwen3.8-Flash) in a real agent with tools. The personas and member skills tested are the ones in this release (only skill frontmatter was normalised).
+
+**Results: hard tasks fully right, out of 12**
+
+| Persona | No persona | With persona | Time per task |
+|---|---|---|---|
+| Agent Supply-Chain Auditor 0.4.0 | 7 | 12 | 79 s → 112 s |
+| Rust Rewrite and Porting Specialist 0.4.0 | 7 | 10 | 321 s → 446 s |
+| LLM Inference Optimisation Engineer 0.2.0 | 9 | 11 | 52 s → 67 s |
+| Agent Orchestrator 2.3.0 | 12 | 12 | 107 s → 105 s |
+
+Simple and "nothing to fix" tasks: 4 of 4 with and without the persona, except Orchestrator with the persona (3 of 4).
+
+**Blind quality reading.** Separate reviewers, who could not tell which runs had the persona, judged every saved run for accuracy, quality of the work and proportionate effort. They found fewer mistakes with the persona for the Auditor (16 → 12), Inference (14 → 10) and Rust (23 → 21), and rated work quality higher for all three. No run, with or without the persona, claimed work it had not done.
+
+**What this does and does not show**
+- **Auditor:** without the persona the agent reached the right verdict every time, but often did not name the file behind a finding. The gain is complete, cited evidence for every finding, not catching more problems.
+- **Rust:** the gain is on hidden tests of whether the port behaves exactly like the original.
+- **Inference:** a gain of 2 is small enough to be chance with two tries per task; treat it as an early signal.
+- **Orchestrator:** no difference. These tasks were still too easy for this model to show one; no gain is claimed.
+- These are the practice half of each test. A second, sealed half is held back for a one-time confirmation under fixed rules and has not been run yet. One model, two tries per task, one day.
+- The personas cost time: about 1.3 to 1.4 times longer per task.
+
 ## Owner-accepted local candidate clarifications
 
 Bounded instruction and handoff clarifications applied after frozen evidence review; no new model calls or benchmarks. Frozen results and the blocked quality gate are preserved. Updated instruction behaviour remains unmeasured. See [local candidate status](local-release-candidate.md).

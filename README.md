@@ -4,7 +4,9 @@
 
 ### Connect your agents to the skills their job needs.
 
-A catalogue of **58 personas, 59 specialised skill bundles and 408 reusable skills** for building dedicated agents, sub-agents and bots. Choose a role, load its methods, and use the agent platform you already have.
+A catalogue of **58 personas, 59 specialised skill bundles and 417 reusable skills** for building dedicated agents, sub-agents and bots. Choose a role, load its methods, and use the agent platform you already have.
+
+**Measured on harder tests (December 2026):** with the persona, an agent got more hard tasks fully right: Supply-Chain Auditor 7 → 12 of 12, Rust Porting 7 → 10 of 12, LLM Inference 9 → 11 of 12 (small, early gain). Independent blind reviewers also found fewer mistakes with the persona. [What was tested and what it does not show](docs/evidence.md#persona-value-test-december-2026).
 
 [Choose a persona](#choose-your-first-persona) · [Try it](#try-a-persona-in-a-few-minutes) · [Browse all roles and bundles](#browse-all-personas-and-skill-bundles) · [Platform compatibility](docs/compatibility.md) · [Evidence](docs/evidence.md)
 
@@ -162,7 +164,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 |---|---|---|---:|
 | [design-partner](personas/design-partner/PERSONA.md) | [design-partner](bundles/design-partner/bundle.json) | Challenge designs and document trade-offs and decisions. | 7 |
 | [context-and-memory-engineer](personas/context-and-memory-engineer/PERSONA.md) | [context-and-memory-engineer](bundles/context-and-memory-engineer/bundle.json) | Engineer what an agent sees and remembers: budgeted windows, tiered memory, conflict-safe facts. Early draft, rebuild pending. | 6 |
-| [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) | [llm-inference-optimisation-engineer](bundles/llm-inference-optimisation-engineer/bundle.json) | Optimise measured LLM serving without sacrificing required quality or context. Early draft, rebuild pending. | 6 |
+| [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) | [llm-inference-optimisation-engineer](bundles/llm-inference-optimisation-engineer/bundle.json) | Answer LLM serving questions exactly: fit, memory and KV cache, context, concurrency, quantisation and logs. Rebuilt; small measured gain. | 9 |
 | [design-system-engineer](personas/design-system-engineer/PERSONA.md) | [design-system-engineer](bundles/design-system-engineer/bundle.json) | Maintain design tokens, component contracts and adoption. | 6 |
 | [accessibility-engineer](personas/accessibility-engineer/PERSONA.md) | [accessibility-engineer](bundles/accessibility-engineer/bundle.json) | Audit accessibility and verify keyboard and screen-reader flows. | 6 |
 | [ux-research](personas/ux-research/PERSONA.md) | [ux-research](bundles/ux-research/bundle.json) | Gather user evidence tied to product decisions. | 6 |
@@ -177,7 +179,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 
 #### llm-inference-optimisation-engineer
 
-[inference-workload-and-bottleneck-diagnosis](skills/inference-workload-and-bottleneck-diagnosis/SKILL.md) · [quantisation-engine-and-quality-contract](skills/quantisation-engine-and-quality-contract/SKILL.md) · [kv-cache-and-per-rank-capacity-planning](skills/kv-cache-and-per-rank-capacity-planning/SKILL.md) · [speculative-decoding-break-even](skills/speculative-decoding-break-even/SKILL.md) · [inference-ablation-and-reproducibility](skills/inference-ablation-and-reproducibility/SKILL.md) · [pressure-aware-inference-policy](skills/pressure-aware-inference-policy/SKILL.md)
+[workload-and-goal-definition](skills/workload-and-goal-definition/SKILL.md) · [architecture-and-memory-budget](skills/architecture-and-memory-budget/SKILL.md) · [placement-and-offload-planning](skills/placement-and-offload-planning/SKILL.md) · [engine-configuration-and-boot-verification](skills/engine-configuration-and-boot-verification/SKILL.md) · [quantisation-with-quality-contract](skills/quantisation-with-quality-contract/SKILL.md) · [speculative-decoding-evaluation](skills/speculative-decoding-evaluation/SKILL.md) · [benchmark-discipline-and-ab](skills/benchmark-discipline-and-ab/SKILL.md) · [pressure-and-degradation-policy](skills/pressure-and-degradation-policy/SKILL.md) · [lane-record-and-reproducibility](skills/lane-record-and-reproducibility/SKILL.md)
 
 #### context-and-memory-engineer
 

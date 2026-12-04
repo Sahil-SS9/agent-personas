@@ -13,8 +13,8 @@ Owner-directed improvements from a read-only study of three public projects (rec
 
 | [accessibility-engineer](personas/accessibility-engineer/PERSONA.md) | Audit accessibility and verify keyboard and screen-reader flows. | 6 |
 | [adversarial-code-reviewer](personas/adversarial-code-reviewer/PERSONA.md) | Find reproducible correctness and security defects without editing the reviewed code. | 3 |
-| [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) | Turn a goal into a routed, budgeted, verified multi-agent plan and merge the results honestly: decompose, route, scale to complexity, surface disagreement, re-plan on failure with evidence. Opens the matching skill first for every request. | 12 |
-| [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) | Vet third-party agent components before install and on every update: an ordered 8-step procedure with pre-scan, sandbox and gate-record scripts, plus drift re-vetting. Approves clean, inert components instead of holding them back; conditions only for real capabilities. | 9 |
+| [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) | Turn a goal into a routed, budgeted, verified multi-agent plan and merge the results honestly: decompose, route, scale to complexity, surface disagreement, re-plan on failure with evidence. Short expert checks up front (limits, shared-input costs, exact maths, verification before dependants); skills opened only when needed. | 12 |
+| [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) | Vet third-party agent components before install and on every update: short expert checks up front (read every file, trace each value, diff resolved artefacts, cite file and line), with pre-scan, sandbox and gate-record skills when needed. Approves clean, inert components. Measured: 7 → 12 of 12 hard tasks fully right. | 9 |
 | [agent-debugger](personas/agent-debugger/PERSONA.md) | Diagnose why a live agent run misbehaved: classify the failure, replay the trace, fix one seam, verify the fix. Early draft, rebuild pending. | 6 |
 | [ai-guardrails-engineer](personas/ai-guardrails-engineer/PERSONA.md) | Ensure the correct guardrails are identified, put in place, followed and maintained. | 11 |
 | [api-contract-designer](personas/api-contract-designer/PERSONA.md) | Define APIs, compatibility rules and error contracts. | 6 |
@@ -27,7 +27,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [deal-hunter](personas/deal-hunter/PERSONA.md) | Compare verified sourcing options, landed costs and seller reliability. | 7 |
 | [design-partner](personas/design-partner/PERSONA.md) | Act as the designer's sparring partner: surface trade-offs and failure modes before commitment, then record decisions in review-surviving artefacts (C4 views, ADRs). | 7 |
 | [context-and-memory-engineer](personas/context-and-memory-engineer/PERSONA.md) | Engineer what an agent sees and remembers: budgeted windows, tiered memory, time-bounded conflict-safe facts, write-time curation. Early draft, rebuild pending. | 6 |
-| [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) | Measure and optimise LLM serving: capacity, quants, speculation and quality gates. Early draft, rebuild pending. | 6 |
+| [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) | Answer LLM serving questions exactly from configs and logs: fit, KV cache, context, concurrency, quantisation, speed comparisons. Measured: 9 → 11 of 12 hard tasks (small, early gain). | 9 |
 | [design-system-engineer](personas/design-system-engineer/PERSONA.md) | Maintain design tokens, component contracts and adoption. | 6 |
 | [devops-sre](personas/devops-sre/PERSONA.md) | Manage SLOs, progressive delivery and incident response. | 7 |
 | [evidence-based-ai-delegation](personas/evidence-based-ai-delegation/PERSONA.md) | Choose human, assisted or delegated execution from risk and measured end-to-end value. | 3 |
@@ -57,7 +57,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [game-modder](personas/game-modder/PERSONA.md) | Take a mod idea to a working, verified and reversible mod in the real game across Unity, Unreal, Bethesda, Java/.NET loader and native engines, including cross-game mashups, for games the user owns and plays offline or on servers they run. | 15 |
 | [reverse-engineering-specialist](personas/reverse-engineering-specialist/PERSONA.md) | Reconstruct software and investigate security behaviour with evidence, runtime routing and honest confidence. | 15 |
 | [risk-release-manager](personas/risk-release-manager/PERSONA.md) | Own the register of what could go wrong (with owners and triggers) and run releases from pre-flight gates through rehearsed rollback to post-release verification. | 5 |
-| [rust-rewrite-and-porting-specialist](personas/rust-rewrite-and-porting-specialist/PERSONA.md) | Port software its owner controls into Rust with recorded-behaviour equivalence: profile first, move loops not functions, bridge so callers change nothing, gate on hygiene and semver, ship on the measured bench. Opens the trap and equivalence skills first on every port. | 9 |
+| [rust-rewrite-and-porting-specialist](personas/rust-rewrite-and-porting-specialist/PERSONA.md) | Port software its owner controls into Rust with recorded-behaviour equivalence: profile first, move loops not functions, bridge so callers change nothing, gate on hygiene and semver, ship on the measured bench. Records the original once and compares in bulk; source-language trap list up front. Measured: 7 → 10 of 12 hard ports fully right. | 9 |
 | [software-implementation-specialist](personas/software-implementation-specialist/PERSONA.md) | Deliver working features and bug fixes with minimal sufficient design. | 6 |
 | [support-specialist](personas/support-specialist/PERSONA.md) | Resolve issues at the right tier: first-line FCR with KB deflection, evidence-carrying escalations, third-line recurrence elimination, workarounds tracked to permanent fixes. | 4 |
 | [system-designer](personas/system-designer/PERSONA.md) | Design web, backend, distributed and AI-powered systems end to end: scoped requirements and SLOs, numbers-first estimates, data, caching and messaging choices, failure and overload behaviour, security, operations and cost, written up as a reviewable design document. | 18 |
@@ -89,7 +89,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [deal-hunter](bundles/deal-hunter/bundle.json) | 7 |
 | [design-partner](bundles/design-partner/bundle.json) | 7 |
 | [context-and-memory-engineer](bundles/context-and-memory-engineer/bundle.json) | 6 |
-| [llm-inference-optimisation-engineer](bundles/llm-inference-optimisation-engineer/bundle.json) | 6 |
+| [llm-inference-optimisation-engineer](bundles/llm-inference-optimisation-engineer/bundle.json) | 9 |
 | [design-system-engineer](bundles/design-system-engineer/bundle.json) | 6 |
 | [devops-sre](bundles/devops-sre/bundle.json) | 7 |
 | [evidence-based-ai-delegation](bundles/evidence-based-ai-delegation/bundle.json) | 3 |
@@ -641,6 +641,11 @@ Owner-directed improvements from a read-only study of three public projects (rec
 - [reactive-render-verification](skills/reactive-render-verification/SKILL.md) · [evidence](evidence/reactive-render-verification.json)
 - [security-binary-investigation](skills/security-binary-investigation/SKILL.md) · [evidence](evidence/security-binary-investigation.json)
 
+## New in 0.11.0 (draft)
+
+- Persona value test: Supply-Chain Auditor 0.4.0, Rust Porting 0.4.0, LLM Inference 0.2.0 and Orchestrator 2.3.0 rewritten as short expert checks; see [evidence](docs/evidence.md#persona-value-test-december-2026).
+- Rebuilt LLM Inference members: [workload-and-goal-definition](skills/workload-and-goal-definition/SKILL.md) · [architecture-and-memory-budget](skills/architecture-and-memory-budget/SKILL.md) · [placement-and-offload-planning](skills/placement-and-offload-planning/SKILL.md) · [engine-configuration-and-boot-verification](skills/engine-configuration-and-boot-verification/SKILL.md) · [quantisation-with-quality-contract](skills/quantisation-with-quality-contract/SKILL.md) · [speculative-decoding-evaluation](skills/speculative-decoding-evaluation/SKILL.md) · [benchmark-discipline-and-ab](skills/benchmark-discipline-and-ab/SKILL.md) · [pressure-and-degradation-policy](skills/pressure-and-degradation-policy/SKILL.md) · [lane-record-and-reproducibility](skills/lane-record-and-reproducibility/SKILL.md)
+
 ## New in 0.10.0 (draft)
 
 - [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) · [bundle](bundles/agent-orchestrator/bundle.json) (12 skills: 6 retained, 6 new) · supersedes the deprecated [agent-team-lead](personas/agent-team-lead/PERSONA.md) alias (0.1.0, kept installable)
@@ -649,7 +654,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 - [agent-debugger](personas/agent-debugger/PERSONA.md) · [bundle](bundles/agent-debugger/bundle.json) (6 skills) - early draft, rebuild pending
 - [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) · [bundle](bundles/agent-supply-chain-auditor/bundle.json) (9 skills)
 - [context-and-memory-engineer](personas/context-and-memory-engineer/PERSONA.md) · [bundle](bundles/context-and-memory-engineer/bundle.json) (6 skills) - early draft, rebuild pending
-- [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) · [bundle](bundles/llm-inference-optimisation-engineer/bundle.json) (6 skills) - early draft, rebuild pending
+- [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) · [bundle](bundles/llm-inference-optimisation-engineer/bundle.json) (9 skills; rebuilt in 0.11.0)
 - [context-and-token-budgeting-across-workers](skills/context-and-token-budgeting-across-workers/SKILL.md) · [evidence](evidence/context-and-token-budgeting-across-workers.json)
 - [failure-replanning-and-escalation](skills/failure-replanning-and-escalation/SKILL.md) · [evidence](evidence/failure-replanning-and-escalation.json)
 - [fan-in-synthesis-with-disagreement-surfacing](skills/fan-in-synthesis-with-disagreement-surfacing/SKILL.md) · [evidence](evidence/fan-in-synthesis-with-disagreement-surfacing.json)
