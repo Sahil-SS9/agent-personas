@@ -30,7 +30,7 @@ license: "MIT"
    hope about later filtering.
 5. Resolve who and what before storing. "My mum", "my manager" or "the
    project" mean different things for different speakers: store the person
-   and relationship explicitly ("Kira's brother"), and never merge two
+   and relationship explicitly ("Dana's manager"), and never merge two
    memories because the phrase matches. When editing an entry that holds
    several facts, change only the fact that changed.
    Write what is true, not what was said: extract the fact from the
