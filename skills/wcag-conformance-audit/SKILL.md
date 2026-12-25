@@ -17,7 +17,7 @@ Auditing or signing off any interface.
 5. Report as defect list with severity mapped to user impact (screen-reader blocker > inconvenience).
 
 ## Decision rules
-- Automated-only signoff is a failure: automated tools catch roughly a third of issues.
+- Automated-only signoff is a failure: automated tools can decide only some criteria, and the share quoted varies with whether you count criteria or individual issues. Keyboard, focus, meaning and screen-reader behaviour still need a person.
 - Wrong ARIA is worse than no ARIA: prefer native semantics first.
 
 ## Pitfalls

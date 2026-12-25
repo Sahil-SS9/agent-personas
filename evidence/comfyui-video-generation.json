@@ -1,7 +1,7 @@
 {
   "skill": "comfyui-video-generation",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "d9ba5abed87222343e1a157ed7f244d5253aaff98e76413d6911368b7134591d",
+  "release_skill_sha256": "cf5987c42af3254f4871916abcd2989f419e0c09fc9eb01cf4bec7d88cb51c4f",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

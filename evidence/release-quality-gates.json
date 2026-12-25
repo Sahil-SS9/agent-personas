@@ -1,7 +1,7 @@
 {
   "skill": "release-quality-gates",
   "release_version": "0.9.0",
-  "release_skill_sha256": "7a7a7eee7bd65f26e3d5d30bf133fdcaa1422df0e72bdaa755999a1add54dbee",
+  "release_skill_sha256": "91892cf7203dfb51559ae7d6c0ae3e4b848ccbfa28c412a0dc2fee8828f2edbd",
   "source_skill_sha256": "91e662659afbf491ea74960f65a016d78adf4281bec11664531b9098cfdc4b89",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 0,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+  ]
 }

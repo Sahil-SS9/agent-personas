@@ -1,12 +1,12 @@
 ---
 name: "market-research"
-description: "Ad-hoc market research, competitive analysis, and idea."
+description: "Research a market, its customers and the alternatives before committing to an idea. Use when asked who else does this, whether there is demand, how big an opportunity is, or how competitors compare."
 license: "MIT"
 ---
 # Market Research
 
 ## When to use
-Ad-hoc market research, competitive analysis, and idea.
+Testing whether an idea has a market, comparing alternatives, or sizing an opportunity from evidence.
 
 ## Method
 1. Define the target customer, problem, buying context, geography and decision before collecting competitors. Include alternatives such as doing nothing or manual work.

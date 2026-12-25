@@ -1,12 +1,12 @@
 ---
 name: "release-quality-gates"
-description: "Use when deciding whether an app, feature, automation."
+description: "Decide whether a change is ready to ship by checking evidence against each release promise. Use when asked if an app, feature or automation is ready to release, or to define its quality gates."
 license: "MIT"
 ---
 # Release Quality Gates
 
 ## When to use
-Use when deciding whether an app, feature, automation.
+Deciding whether an app, feature or automation is ready to release, or defining the gates it must pass.
 
 ## Method
 1. Choose verification depth from consequence and reversibility. Separate instruction review, implementation checks, deployment readiness and post-deploy verification.

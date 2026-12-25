@@ -1,12 +1,12 @@
 ---
 name: "comfyui"
-description: "Generate images, video, and audio with ComfyUI —."
+description: "Generate images, video or audio through a running ComfyUI server. Use when a request names ComfyUI, or a ComfyUI workflow must be run, monitored or debugged."
 license: "MIT"
 ---
 # Comfyui
 
 ## When to use
-Generate images, video, and audio with ComfyUI —.
+Running a generation job on an existing ComfyUI server and collecting its outputs.
 
 ## Method
 1. Identify the authorised ComfyUI endpoint and confirm its version, available node classes, models and workflow compatibility. Do not install nodes or download models without permission.

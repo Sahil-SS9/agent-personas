@@ -11,7 +11,8 @@ Catch the mechanical failures automatically; reserve humans for judgement.
 ## 1. Automate the catchable
 - Run an axe-style engine in CI on key pages and components.
 - Fail the build on new violations; treat a11y regressions like test failures.
-- Automated tools catch ~30-40%; never claim conformance from a green scan alone.
+- Automated tools find many of the common, repeated issues and miss others completely; never claim conformance from a green scan alone.
+- After fixing violations, re-run the feature's own tests: accessibility fixes can break behaviour.
 
 ## 2. Layer the checks
 - Lint for missing alt, labels and contrast at author time.

@@ -5,7 +5,7 @@ license: "MIT"
 ---
 # Meeting Action Items
 
-Convert an existing transcript or notes set into accountable follow-through. `teams-meeting-pipeline` can retrieve Teams artifacts; this skill begins once notes/transcript content is available, from any source.
+Convert an existing transcript or notes set into accountable follow-through. This skill begins once notes or transcript content is available, from any source.
 
 ## When to Use
 
@@ -14,13 +14,13 @@ Convert an existing transcript or notes set into accountable follow-through. `te
 - "Draft the follow-up and create tickets."
 - "Reconcile these notes with the existing project board."
 
-Don't use for: retrieving meeting recordings or transcripts (use `teams-meeting-pipeline` or the relevant connector first).
+Don't use for: retrieving meeting recordings or transcripts (use your meeting tool's own export or connector first).
 
 ## Procedure
 
 ### 1. Establish meeting evidence
 
-Use `read_file` on the provided notes/transcript files. Identify meeting title/date, participants, source files, transcript completeness, and whether speaker/time references exist. Done when missing portions and low-confidence transcription are stated.
+Read the provided notes or transcript files in full. Identify meeting title/date, participants, source files, transcript completeness, and whether speaker/time references exist. Done when missing portions and low-confidence transcription are stated.
 
 ### 2. Separate evidence types
 
@@ -52,7 +52,7 @@ Done when every action has supported fields or visible unresolved values.
 
 ### 4. Reconcile existing records
 
-Load the user's tracker connector (`notion`, `github-issues`, or whichever system owns the work). Search for matching open items before creating anything — recurring meetings breed duplicate tickets. Preserve conflicts in owner/date/status for confirmation rather than silently overwriting. Done when proposed creates vs updates are distinguished.
+Load the user's tracker connector (whichever system owns the work). Search for matching open items before creating anything — recurring meetings breed duplicate tickets. Preserve conflicts in owner/date/status for confirmation rather than silently overwriting. Done when proposed creates vs updates are distinguished.
 
 ### 5. Prepare the follow-up package
 

@@ -1,12 +1,12 @@
 ---
 name: "regression-attribution"
-description: "Classify test failures across two git revisions by."
+description: "Work out which test failures a change caused by running the same tests on two revisions. Use when tests fail after a merge, upgrade or refactor and it is unclear which failures are new."
 license: "MIT"
 ---
 # Regression Attribution
 
 ## When to use
-Classify test failures across two git revisions by.
+Tests fail after a change and you need to separate new failures from ones that were already there.
 
 ## Method
 1. Choose the suspected change revision and a relevant baseline. Keep both immutable and use isolated worktrees or equivalent read-only snapshots.

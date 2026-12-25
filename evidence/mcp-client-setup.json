@@ -1,7 +1,7 @@
 {
   "skill": "mcp-client-setup",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "389b223b4f64c92e160fb838a87ee8dfae3838aa0b765c873e3456fed03be4aa",
+  "release_skill_sha256": "9409c83c273e1d7a23888ada915d59f33614ac2ab83d083f77c0f2a5905b94ad",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

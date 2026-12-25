@@ -25,9 +25,9 @@ license: "MIT"
 4. Produce a recommendation: accept now / accept at boundary / reject with
    rationale / split into smaller shippable slices. Include what evidence
    would change the recommendation.
-4. Protect committed work: mid-cycle CRs queue unless genuine crisis; the
+5. Protect committed work: mid-cycle CRs queue unless genuine crisis; the
    cost of interruption is paid by the whole team's throughput.
-5. Record the decision and rationale where the requester can see it —
+6. Record the decision and rationale where the requester can see it —
    visible rejection beats silent backlog death.
 
 ## Stop conditions

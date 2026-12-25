@@ -1,12 +1,12 @@
 ---
 name: "memory-promotion"
-description: "Weekly ritual that reviews high-confidence Mnemosyne."
+description: "Review stored agent memories and promote only durable, verified ones to long-term memory. Use when curating what an assistant remembers, on a schedule or when memory is full, noisy or contradictory."
 license: "MIT"
 ---
 # Memory Promotion
 
 ## When to use
-Weekly ritual that reviews high-confidence Mnemosyne.
+Deciding which stored memories deserve long-term status, on a schedule or when memory has become noisy or contradictory.
 
 ## Method
 1. Review candidate memories for durability, confidence, usefulness, sensitivity and scope. Repeated mention alone does not make a claim true.

@@ -26,7 +26,8 @@ license: "MIT"
 5. POST-RELEASE MONITORING owns release success measurement — software and
    product lens together:
    - Delivery health (DORA): lead time for changes, deployment frequency,
-     change failure rate, failed-deployment recovery time. Watch tension
+     change failure rate, failed-deployment recovery time and deployment
+     rework rate (unplanned deployments caused by an incident). Watch tension
      pairs; never game one metric (Goodhart).
    - Error budget & stability: error rates vs baseline, SLO burn, crash
      rate, p95/p99 latency vs pre-release.

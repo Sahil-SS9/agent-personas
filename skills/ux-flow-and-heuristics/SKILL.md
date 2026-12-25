@@ -14,7 +14,7 @@ Designing any user flow or reviewing existing UX.
 2. Apply core heuristics per screen: obvious labels, recognisable affordances, immediate feedback on every action, error messages that say what happened and how to fix it (not just error codes).
 3. Reduce cognitive load: Hick's law (fewer choices), progressive disclosure (complexity on demand), recognition over recall (visible options, not remembered).
 4. Consistency: same action = same control = same place, across the product (Jakob's law: users spend most time elsewhere).
-5. Handle the edges: empty states (teach), loading (progress), errors (recovery), empty states (first-run). Destructive actions are separated, labelled, and confirmed.
+5. Handle the edges: empty and first-run states (teach), loading (progress), errors (recovery), partial or stale data (say so). Destructive actions are separated, labelled, and confirmed.
 
 ## Decision rules
 - If the design needs a manual, redesign it: clarity over cleverness.

@@ -1,7 +1,7 @@
 {
   "skill": "audit-engine",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "382ef7a5f36157bbe0eff2ba7ea3a2aef1468e96eec2f4a85b0076890843b8a6",
+  "release_skill_sha256": "bd87b7f5b9daf5b587f6bf5a2e0937f532d3b29c7609e30119907d2a2e3b6ef0",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

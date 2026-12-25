@@ -18,7 +18,9 @@ license: "MIT"
    token/cost per run for what it cost, and mechanical tripwires for what
    quietly breaks (empty outputs, truncated responses, schema violations,
    output-length collapse).
-2. Trace with the standard agent-span naming (agent invocation as root;
+2. Trace with OpenTelemetry's GenAI span conventions (they live in their own
+   repository and are still changing, so record the version you used): agent
+   invocation as root,
    each model call, tool execution and child spawn as nodes) so traces
    stay comparable across frameworks and readable by any reviewer.
 3. Carry the identifiers that make a run findable: trace id, user/session

@@ -1,7 +1,7 @@
 {
   "skill": "mcp-spec-reference",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "801c475e50e29718c8737cdb90395405838fca6118ddc6b9cc083c39b414848d",
+  "release_skill_sha256": "b7c6e082ba037952254e9061073a5f2d9ecba4ef6e19822372085deb083916fa",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

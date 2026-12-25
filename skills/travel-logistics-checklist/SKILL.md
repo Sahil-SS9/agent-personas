@@ -12,8 +12,11 @@ license: "MIT"
 ## Instructions
 
 1. Work backwards from departure with the standard timeline (adjust to trip):
-   - ~8 months: visa requirements per nationality, passport validity (6+
-     months beyond trip end), vaccinations/health entry rules
+   - ~8 months: visa requirements per nationality, passport validity
+     against the destination's own rule (issue date as well as expiry),
+     vaccinations/health entry rules, and any pre-travel authorisation or
+     border registration scheme. Re-check two weeks before departure:
+     these schemes change dates and fees. Never pay an unofficial site
    - 3-4 months: flights booked; accommodation for trips under 2 weeks
    - ~2 months: activities/tours pre-booked; reservations tracker started
    - Ongoing: travel insurance arranged early — never skipped

@@ -1,8 +1,11 @@
 {
   "skill": "attck-control-mapping",
   "release_version": "0.3.0",
-  "release_skill_sha256": "29d688da8fdbe133f05b85b3a0ff7a270248830758ba8ad4400408b1ff984334",
+  "release_skill_sha256": "f95820c0412e9ce31ba227361b2c3b8ca502d88e92525b1e23528bfbfbb044d2",
   "source_skill_sha256": "cd680ff29aba3d74bc274e9801825852232af5bebe36464dc73ac4e71f30560a",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+  ]
 }

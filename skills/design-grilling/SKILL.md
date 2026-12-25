@@ -23,9 +23,9 @@ license: "MIT"
    breaker/load-shed named or the design isn't done.
 5. Probe data-model consequences: storage engine behaviour, consistency
    model under replication, migration path.
-5. Record each resolved question as an ADR candidate (context -> decision ->
+6. Record each resolved question as an ADR candidate (context -> decision ->
    consequences); park unresolved ones visibly with owners and deadlines.
-6. End with a verdict menu: proceed / proceed with changes / reshape — never
+7. End with a verdict menu: proceed / proceed with changes / reshape — never
    a silent pass.
 
 ## Stop conditions

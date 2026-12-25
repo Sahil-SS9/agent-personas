@@ -1,12 +1,12 @@
 ---
 name: "skill-catalogue-audit"
-description: "Weekly audit of all skills (not just provisional)."
+description: "Audit a whole library of agent skills for duplicates, weak triggers, broken links and unproven value. Use when a skill collection has grown and you need to decide what to keep, fix, merge or retire."
 license: "MIT"
 ---
 # Skill Catalogue Audit
 
 ## When to use
-Weekly audit of all skills (not just provisional).
+Auditing a collection of agent skills to decide what to keep, harden, merge or retire.
 
 ## Method
 1. Inventory logical skill names, versions, duplicate copies, references, ownership and last observed use. Distinguish active packages from archived evidence.

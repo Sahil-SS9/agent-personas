@@ -1,12 +1,12 @@
 ---
 name: "pricing-strategy"
-description: "Research competitor pricing, analyse market tiers, and."
+description: "Choose or revise pricing from value, cost, alternatives and willingness to pay. Use when setting a price, designing plans or tiers, comparing competitor pricing, or considering a price change."
 license: "MIT"
 ---
 # Pricing Strategy
 
 ## When to use
-Research competitor pricing, analyse market tiers, and.
+Setting or changing a price, designing plans, or comparing competitor pricing.
 
 ## Method
 1. Identify the customer, value metric, delivery cost, competitive alternatives and evidence of willingness to pay. Do not impose a three-tier model by default.

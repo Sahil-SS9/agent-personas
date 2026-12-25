@@ -23,7 +23,10 @@ license: "MIT"
    - Safety: current government travel advisories. Flag any destination
      under an elevated advisory before falling in love with it.
    - Entry: visa requirement for the travellers' nationality, passport
-     validity rule (many require 6+ months beyond trip end).
+     validity rule for THIS destination: rules differ (some require six
+     months beyond the trip; the Schengen area requires an issue date under
+     10 years before arrival and expiry at least 3 months after departure).
+     Check the traveller's own government page on the day.
 3. Present 2-4 positioned options with trade-offs spoken out loud — never a
    top-10 list. Each option states: why now (season), rough daily budget,
    flight practicality, and what kind of traveller it suits.

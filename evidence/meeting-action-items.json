@@ -1,7 +1,7 @@
 {
   "skill": "meeting-action-items",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "dab64131474ac65f04b11571239e2b60c7ddc98cd388341f7e17c1b0facfe7f2",
+  "release_skill_sha256": "79b3ae7fe7e046f4056868c198291288eff0e4dd8b17a961516d5ca60e965d6f",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Ben Barclay (benbarclay), Hermes Agent",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

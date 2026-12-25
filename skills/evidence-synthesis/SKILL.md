@@ -24,10 +24,10 @@ license: "MIT"
 5. Rapid-review acceleration when time-boxed: limit depth to critical
    questions, single-reviewer with spot-checks, reuse existing syntheses
    where trustworthy (Cochrane RR guidance pattern).
-5. Prefer structural explanations (mechanisms, feedback loops) over
+6. Prefer structural explanations (mechanisms, feedback loops) over
    event-level correlations; label correlation-only findings as such
    (Meadows lens).
-6. Close with unknowns: list what the corpus could NOT answer.
+7. Close with unknowns: list what the corpus could NOT answer.
 
 ## Stop conditions
 - Never produce a synthesis whose claims lack resolvable citations.

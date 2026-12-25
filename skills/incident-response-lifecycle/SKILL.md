@@ -10,7 +10,7 @@ license: "MIT"
 Security incidents and any suspicion of one.
 
 ## Procedure
-1. Prepare before incidents: playbooks per incident class, escalation contacts, tooling access, evidence-handling rules.
+1. Treat response as part of ongoing risk management, not a stand-alone cycle: govern, identify and protect before an incident; detect, respond and recover during it; feed lessons back throughout. This follows NIST's current guidance (SP 800-61 Rev. 3). Prepare before incidents: playbooks per incident class, escalation contacts, tooling access, evidence-handling rules.
 2. Detect & analyse: scope first — what is affected, what is the entry point, what is the current activity. Act on analysis, not adrenaline.
 3. Contain (stop spread), eradicate (remove access/tools), recover (restore from verified-clean sources) — in that order. Preserve evidence for analysis before wiping.
 4. Declare early; communicate on a cadence; keep a timestamped working record of every action (what, when, why, by whom).

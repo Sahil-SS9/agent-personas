@@ -1,7 +1,7 @@
 {
   "skill": "writing-spec",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "8ecefec9e44f2a507c18eb4a2313a287d9f446e4ac66aaff13ba90a970788e95",
+  "release_skill_sha256": "340e100dfac91dd5efa246954a4890e4467a57428c626a77461e77e9d3f167a0",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

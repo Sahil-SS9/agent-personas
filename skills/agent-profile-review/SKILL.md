@@ -1,12 +1,12 @@
 ---
 name: "agent-profile-review"
-description: "Weekly independent review of all specialist profiles by."
+description: "Independently review an agent profile against its actual job: mission, tools, permissions, skills and real outcomes. Use when checking whether an agent or subagent setup is still fit for purpose, over-permissioned or underperforming."
 license: "MIT"
 ---
 # Agent Profile Review
 
 ## When to use
-Weekly independent review of all specialist profiles by.
+Reviewing one or more agent profiles against the job they are meant to do, on a schedule or after repeated poor results.
 
 ## Method
 1. Review a profile against its actual role: mission, permissions, tools, skills, context load, handoffs and observed outcomes.

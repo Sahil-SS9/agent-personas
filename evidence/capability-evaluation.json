@@ -1,7 +1,7 @@
 {
   "skill": "capability-evaluation",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "263165f10e247bbb33e6be33ede552bcb0bbd3d76878ecd186beb90078ee8325",
+  "release_skill_sha256": "023e8c66362b138b314a872362d71598af287c570785d17491ed38182447d845",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

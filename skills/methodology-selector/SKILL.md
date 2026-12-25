@@ -37,7 +37,7 @@ license: "MIT"
 5. Present the recommendation with the scored table, the chosen approach,
    its known failure modes for THIS context, and a review checkpoint
    (approaches are re-assessed at boundaries, never silently drifted).
-5. Change requests during committed cycles: classify defect/enhancement/
+6. Change requests during committed cycles: classify defect/enhancement/
    pivot; queue to next boundary unless crisis; every accepted CR needs goal
    linkage + appetite + acceptance examples.
 

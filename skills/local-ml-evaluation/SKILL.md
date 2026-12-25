@@ -1,12 +1,12 @@
 ---
 name: "local-ml-evaluation"
-description: "Evaluate local ML models on the 3090 rig before adoption."
+description: "Benchmark a machine-learning model on your own hardware before adopting it. Use when asked whether a local model fits, how fast it runs, or whether its output quality is good enough."
 license: "MIT"
 ---
 # Local Ml Evaluation
 
 ## When to use
-Evaluate local ML models on the 3090 rig before adoption.
+Deciding whether a model is worth running on hardware you control, by measuring quality, speed and memory.
 
 ## Method
 1. Identify the candidate model, intended task, licence, format and required runtime. Measure the actual hardware and available memory rather than relying on a remembered machine profile.

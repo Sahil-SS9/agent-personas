@@ -1,12 +1,12 @@
 ---
 name: "writing-spec"
-description: "Write or revise spec.md and close a council REVISE verdict."
+description: "Write or revise a technical specification with testable behaviour, contracts and acceptance evidence. Use when a feature needs a spec before building, or review comments on a spec must be resolved."
 license: "MIT"
 ---
 # Writing Spec
 
 ## When to use
-Write or revise spec.md and close a council REVISE verdict.
+Turning an agreed problem into a testable specification, or revising a spec after review comments.
 
 ## Method
 1. Restate the user problem, desired outcome, scope, non-goals and existing constraints before describing a solution.

@@ -1,12 +1,12 @@
 ---
 name: "capability-evaluation"
-description: "Evaluate existing capabilities during rebuild programmes."
+description: "Compare existing tools or components and decide keep, repair, replace or retire. Use when consolidating systems, planning a migration, or asking whether something already in place is good enough."
 license: "MIT"
 ---
 # Capability Evaluation
 
 ## When to use
-Evaluate existing capabilities during rebuild programmes.
+Deciding whether to keep, repair, replace or retire a capability you already have.
 
 ## Method
 1. Define the real user capability and its delivery boundary before comparing implementations. An installed package or reachable endpoint is not proof of a useful capability.

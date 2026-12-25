@@ -1,12 +1,12 @@
 ---
 name: "comfyui-video-generation"
-description: "ComfyUI REST video: Wan 2.2 TI2V, HunyuanVideo, LTX."
+description: "Generate video shots through ComfyUI with whichever video models are installed. Use when making or fixing AI video with ComfyUI. For stills use comfyui; for planning several shots use multi-shot-storytelling."
 license: "MIT"
 ---
 # Comfyui Video Generation
 
 ## When to use
-ComfyUI REST video: Wan 2.2 TI2V, HunyuanVideo, LTX.
+Producing video shots through an existing ComfyUI server.
 
 ## Method
 1. Confirm duration, aspect, frame rate, motion, audio, identity references and budget. Select a workflow supported by the installed ComfyUI nodes and models.

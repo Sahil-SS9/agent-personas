@@ -1,7 +1,7 @@
 {
   "skill": "evidence-synthesis",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "77b48fd1604a02ac22c3f0a311f8f733d3a0f38880f4b8a409830058b192d779",
+  "release_skill_sha256": "36fe066453e840da389498d38eeda21719ce74d212b9488263930e1d3649938e",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

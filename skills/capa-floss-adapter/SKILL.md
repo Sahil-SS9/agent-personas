@@ -9,7 +9,7 @@ license: "Apache-2.0"
 capa maps code to capability rules; FLOSS deobfuscates stack/encoded strings. Both are HYPOTHESIS generators: their output ranks where to look, and is never a conclusion. (Adapter structure original; tools are MIT/Apache third-party projects referenced, not embedded.)
 
 ## When to use
-Early triage and targeted sweeps on executable artefacts; most valuable on packed-adjacent or unfamiliar samples. Requires: tools installed/hosted in the analysis environment, version recorded.
+Early triage and targeted sweeps on executable artefacts; most valuable on packed-adjacent or unfamiliar samples. Requires: tools installed/hosted in the analysis environment, version recorded. Use capa 10 or later on untrusted files: in 9.4.0 and earlier a crafted `.viv` file beside the sample, or a sample named `*.viv`, could run code. Leave saved-workspace loading off.
 
 ## Procedure
 1. Run as evidence-backed triage: capa with its rule-version and match-locations; FLOSS with its decoded-string listings tied to addresses. Archive raw outputs with the evidence package.

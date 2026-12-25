@@ -1,7 +1,7 @@
 {
   "skill": "travel-destination-research",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "0a10915662d429c68107b5e9069669047b1fb2b02707abc38197f8df322c329f",
+  "release_skill_sha256": "115fe7c250495d4961b151cf6c76809072fb71c2510a0f1912812efc2441deac",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

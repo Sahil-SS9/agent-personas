@@ -12,7 +12,7 @@ Any learning plan, from a language to a framework.
 ## Procedure
 1. Define the competence concretely: what the learner can DO at the end (performance, not certificate).
 2. Build retrieval into every session: recall from memory, solve, produce — before consulting notes. Passive review feels productive and isn't.
-3. Space the reviews: increasing intervals (e.g. 1d, 3d, 7d, 14d) on a simple schedule or SRS tool; consistency over intensity.
+3. Space the reviews to suit when the knowledge is needed. Ask for the date or how long it must last, then set the first gap from that: roughly 20-40% of the wait for a test about a week away, falling to 5-10% for something needed a year from now. Use an SRS tool for open-ended retention. Adjust from actual recall; consistency over intensity.
 4. Interleave related topics within sessions; blocked drilling feels smooth but transfers worse.
 5. Track recall per item; hard items return sooner, mastered items recede.
 

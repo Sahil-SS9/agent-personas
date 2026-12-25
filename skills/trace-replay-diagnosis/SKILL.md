@@ -17,8 +17,8 @@ license: "MIT"
    agent failures fire no error status: a run that "completed" with a wrong
    answer looks clean everywhere except in its trace.
 2. Walk the tree: the agent invocation is the root; each model call, tool
-   execution and child spawn is a node. Follow the standard agent-span
-   naming (agent invocation, tool execution, retrieval, generation) so
+   execution and child spawn is a node. Follow OpenTelemetry's GenAI
+   span naming (agent invocation, tool execution, retrieval, generation) so
    traces stay comparable across runs and frameworks.
 3. Replay the failing step in isolation: same inputs, same context slice,
    same tools. A defect that reproduces in isolation is fixable; a defect

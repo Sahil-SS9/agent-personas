@@ -1,7 +1,7 @@
 {
   "skill": "pricing-strategy",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "b2c195a9b5e4707b0f8bcbf07a10abab6b4bfe33efcafb61227e46f0d1e1ac99",
+  "release_skill_sha256": "e54e37dd102cf7002900f554ba911c85f2fceae66be4c529c2ca0e6ffa77574c",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

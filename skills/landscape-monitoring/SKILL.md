@@ -1,12 +1,12 @@
 ---
 name: "landscape-monitoring"
-description: "Set up and operate recurring crons that monitor a."
+description: "Set up and run recurring monitoring of a field, technology or market, reporting only meaningful changes. Use when asked to keep watch on a topic over time. For named companies, use competitor-news-monitor."
 license: "MIT"
 ---
 # Landscape Monitoring
 
 ## When to use
-Set up and operate recurring crons that monitor a.
+Watching a field, technology or market on a recurring basis and reporting what changed and why it matters.
 
 ## Method
 1. Define a repeatable question and inclusion criteria before choosing feeds or search terms. Record coverage gaps and an explicit freshness window.

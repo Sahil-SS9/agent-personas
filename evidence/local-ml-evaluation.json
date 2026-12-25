@@ -1,7 +1,7 @@
 {
   "skill": "local-ml-evaluation",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "cf5c70070887f8ab25b2a8878b079dd8475754270535873a4d076356be5d8324",
+  "release_skill_sha256": "9f23987949ee0a333626d89ad59ed76539483532dec53eaabce9fe5b16624e5f",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

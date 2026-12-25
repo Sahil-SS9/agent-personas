@@ -1,8 +1,11 @@
 {
   "skill": "retrieval-and-spacing-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "124bc7f5e17d964efa6d94b9342d6bedaefb993799c0af018a123d0314d2445b",
+  "release_skill_sha256": "35ee501c2b466d116c1b9f11ff5c9f4c7c958f2ee78fbf2dd8c24b65d771262b",
   "source_skill_sha256": "03821c52804026fba9a68d75d3a655d96dd4fd5fdfd5a35b95ef5657f8c179a1",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+  ]
 }

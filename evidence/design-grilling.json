@@ -1,7 +1,7 @@
 {
   "skill": "design-grilling",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "a8b28863ae23a6c31184ec30b58a4b12799ae6295872c16906431f6733f788a5",
+  "release_skill_sha256": "9fd0be06cd6551567f0d164ec9ec4ecac8799afc8e4f8118af84cd498e127c22",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -34,6 +34,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "23/11/2026: author citations removed from the instruction text (no method change). The results above apply to the earlier bytes; this skill needs a fresh test before any current-version claim."
+    "23/11/2026: author citations removed from the instruction text (no method change). The results above apply to the earlier bytes; this skill needs a fresh test before any current-version claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

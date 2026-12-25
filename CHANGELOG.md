@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Corrections. Ten skills had a trigger line that stopped mid-sentence, four used wording that only made sense in one private setup, five numbered or listed the same step twice, and the catalogue tables had their headers at the bottom. All fixed.
+- MCP skills (mcp-spec-reference, mcp-integration-engineering, mcp-client-setup, mcp-troubleshooting) now cover the stateless 2026-07-28 protocol revision alongside older handshake-based servers, and say which rules apply to which.
+- Security skills now follow the current OWASP Top 10 (2025), ATT&CK tactics and detection strategies, and NIST incident-response guidance. Vulnerability ranking names its inputs: known exploitation, EPSS, exposure and CVSS 4.0.
+- Travel skills check the destination's own passport rule and any border registration scheme instead of assuming six months. Accessibility skills no longer quote a fixed share of issues that automated tools find, and ask for a behaviour re-test after fixes. Review spacing depends on when the knowledge is needed. Release metrics include deployment rework rate. The capa adapter requires version 10 or later for untrusted files.
+- These are factual and wording corrections. They have not been benchmarked.
+
 ## 0.11.0 (drafts)
 
 - Persona value test on harder, independently written tasks (details and limits in [docs/evidence.md](docs/evidence.md#persona-value-test-december-2026)). Hard tasks fully right, no persona → persona, out of 12: Supply-Chain Auditor 7 → 12, Rust Porting 7 → 10, LLM Inference 9 → 11 (small, early gain), Orchestrator 12 → 12 (no difference; tasks too easy). Blind reviewers found fewer mistakes with the persona for Auditor, Inference and Rust. Practice half only; the sealed confirmation half has not been run.

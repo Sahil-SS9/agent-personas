@@ -1,12 +1,12 @@
 ---
 name: "architecture-deepening-review"
-description: "Find architectural deepening opportunities in a."
+description: "Find shallow modules whose interfaces leak complexity, and propose deeper ones behind smaller contracts. Use when a codebase feels tangled, small changes touch many files, or callers keep repeating the same steps."
 license: "MIT"
 ---
 # Architecture Deepening Review
 
 ## When to use
-Find architectural deepening opportunities in a.
+Looking for modules that should hide more behind a smaller interface, before a refactor or when small changes keep spreading across files.
 
 ## Method
 1. Look for interfaces that expose too much implementation detail relative to the capability they provide. Inspect concrete callers before recommending consolidation.

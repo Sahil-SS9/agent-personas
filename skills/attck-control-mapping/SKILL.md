@@ -13,7 +13,7 @@ Designing or auditing defensive coverage for an estate.
 1. Inventory the estate: assets, data flows, trust relationships, identities. Unknown assets cannot be defended; inventory is a living control.
 2. For each plausible ATT&CK tactic against this estate (initial access → impact), name: prevention control, detection (which log source, which alert), and response action.
 3. Mark tactics with neither detection nor response as coverage gaps — the gap list is the work plan, ranked by likelihood and impact.
-4. For each detection, verify the log source actually supports it: no log, no detection.
+4. For each detection, start from ATT&CK's detection strategies and analytics for that technique (they replaced the older data-source notes), record the ATT&CK version, and verify your log source actually supports it: no log, no detection.
 5. Layer defences: prevention reduces likelihood, detection reduces dwell time, response reduces impact. Single-control reliance is a finding.
 
 ## Decision rules

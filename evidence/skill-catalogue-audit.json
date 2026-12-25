@@ -1,7 +1,7 @@
 {
   "skill": "skill-catalogue-audit",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "54196a50dc75f6914b98a7afdffbff1fbe166aa78f124df897b5941524d0ad13",
+  "release_skill_sha256": "660a21254ad117a3a9d3a8efb847d51c5f3a593f275f779b03c0e45264d99ada",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

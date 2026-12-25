@@ -1,12 +1,12 @@
 ---
 name: "audit-engine"
-description: "Systematic audit of workflows, services, skills, and."
+description: "Run a systematic, read-only audit of workflows, services, skills or automations and rank evidenced findings. Use when asked to audit, health-check or find what is broken across a set of components."
 license: "MIT"
 ---
 # Audit Engine
 
 ## When to use
-Systematic audit of workflows, services, skills, and.
+Auditing a set of workflows, services, skills or automations and returning ranked, evidenced findings.
 
 ## Method
 1. State the decision the audit supports, approved read scope and time window. Inventory actual components and dependencies before sampling.

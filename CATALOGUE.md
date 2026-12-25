@@ -11,6 +11,8 @@ Owner-directed improvements from a read-only study of three public projects (rec
 
 ## Personas
 
+| Persona | Purpose | Members |
+|---|---|---|
 | [accessibility-engineer](personas/accessibility-engineer/PERSONA.md) | Audit accessibility and verify keyboard and screen-reader flows. | 6 |
 | [adversarial-code-reviewer](personas/adversarial-code-reviewer/PERSONA.md) | Find reproducible correctness and security defects without editing the reviewed code. | 3 |
 | [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) | Turn a goal into a routed, budgeted, verified multi-agent plan and merge the results honestly: decompose, route, scale to complexity, surface disagreement, re-plan on failure with evidence. Short expert checks up front (limits, shared-input costs, exact maths, verification before dependants); skills opened only when needed. | 12 |
@@ -68,11 +70,11 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [travel-expert](personas/travel-expert/PERSONA.md) | Plan, research and present trips with expert pacing, honest trade-offs and current local facts. | 5 |
 | [ux-research](personas/ux-research/PERSONA.md) | Gather user evidence tied to product decisions. | 7 |
 | [video-generation](personas/video-generation/PERSONA.md) | Plan and produce generated video with schema-correct prompts, frame-accurate music alignment, ComfyUI node-stack fluency and budget-aware model routing. | 12 |
-| Persona | Purpose | Members |
-|---|---|---|
 
 ## Bundles
 
+| Bundle | Members |
+|---|---|
 | [accessibility-engineer](bundles/accessibility-engineer/bundle.json) | 6 |
 | [adversarial-code-reviewer](bundles/adversarial-code-reviewer/bundle.json) | 3 |
 | [agent-orchestrator](bundles/agent-orchestrator/bundle.json) | 12 |
@@ -131,18 +133,18 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [travel-expert](bundles/travel-expert/bundle.json) | 5 |
 | [ux-research](bundles/ux-research/bundle.json) | 7 |
 | [video-generation](bundles/video-generation/bundle.json) | 12 |
-| Bundle | Members |
-|---|---|
 
 ## Focused skills
 
+| Skill | Use it to | Evidence |
+|---|---|---|
 | [accessible-dynamic-components](skills/accessible-dynamic-components/SKILL.md) | Make dynamic and JS-driven UI accessible: focus, live regions, and state. | [Card](evidence/accessible-dynamic-components.json) |
 | [agent-artifact-attribution-and-scratch-routing](skills/agent-artifact-attribution-and-scratch-routing/SKILL.md) | Attribute debris to the agent session that created it — with evidence — and route future agent scratch output to a home that will not accumulate. | [Card](evidence/agent-artifact-attribution-and-scratch-routing.json) |
 | [agent-change-governance](skills/agent-change-governance/SKILL.md) | Record agent changes, approvals, handoffs and verified outcomes. | [Card](evidence/agent-change-governance.json) |
 | [agent-config-validation](skills/agent-config-validation/SKILL.md) | Validate agent configuration against its actual runtime schema. | [Card](evidence/agent-config-validation.json) |
 | [agent-dispatch-discipline](skills/agent-dispatch-discipline/SKILL.md) | Brief, dispatch and verify agent work so nothing depends on session memory. | [Card](evidence/agent-dispatch-discipline.json) |
 | [agent-loop-guardrails](skills/agent-loop-guardrails/SKILL.md) | Wrap agent loops in deterministic gates, scoped permissions and stop rules. | [Card](evidence/agent-loop-guardrails.json) |
-| [agent-profile-review](skills/agent-profile-review/SKILL.md) | Weekly independent review of all specialist profiles by. | [Card](evidence/agent-profile-review.json) |
+| [agent-profile-review](skills/agent-profile-review/SKILL.md) | Independently review an agent profile against its actual job: mission, tools, permissions, skills and real outcomes. Use when checking whether an agent or subagent setup is still fit for purpose, over-permissioned or underperforming. | [Card](evidence/agent-profile-review.json) |
 | [ai-systems-agent-and-tool-safety](skills/ai-systems-agent-and-tool-safety/SKILL.md) | AI and LLM systems: design agents and tool use safely: read versus write tools, least privilege, approval gates for irreversible actions, step, token, time and spend budgets, prompt-injection containment and output handling. | [Card](evidence/ai-systems-agent-and-tool-safety.json) |
 | [ai-systems-architecture-patterns](skills/ai-systems-architecture-patterns/SKILL.md) | AI and LLM systems: choose the simplest architecture that works, from a single model call to workflows to agents, and add platform components (retrieval, guardrails, router, gateway, caches, write actions) only when needed. | [Card](evidence/ai-systems-architecture-patterns.json) |
 | [ai-systems-evaluation-and-operations](skills/ai-systems-evaluation-and-operations/SKILL.md) | AI and LLM systems: make AI components measurable and operable: evaluation sets before launch, online quality signals, tracing of model calls, versioned prompts and models, staged rollout of model changes, drift and feedback-loop monitoring. | [Card](evidence/ai-systems-evaluation-and-operations.json) |
@@ -156,7 +158,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [api-security-design](skills/api-security-design/SKILL.md) | Design API security: authentication, authorization, rate limiting and abuse controls. | [Card](evidence/api-security-design.json) |
 | [architecture-characteristics-driven-design](skills/architecture-characteristics-driven-design/SKILL.md) | Elicit the few driving quality attributes and give each a measurable target. | [Card](evidence/architecture-characteristics-driven-design.json) |
 | [architecture-decision-records](skills/architecture-decision-records/SKILL.md) | Capture each irreversible decision as a superseding ADR. | [Card](evidence/architecture-decision-records.json) |
-| [architecture-deepening-review](skills/architecture-deepening-review/SKILL.md) | Find architectural deepening opportunities in a. | [Card](evidence/architecture-deepening-review.json) |
+| [architecture-deepening-review](skills/architecture-deepening-review/SKILL.md) | Find shallow modules whose interfaces leak complexity, and propose deeper ones behind smaller contracts. Use when a codebase feels tangled, small changes touch many files, or callers keep repeating the same steps. | [Card](evidence/architecture-deepening-review.json) |
 | [architecture-documentation](skills/architecture-documentation/SKILL.md) | Produce C4-level diagrams and ADR records that survive review. | [Card](evidence/architecture-documentation.json) |
 | [architecture-layering-review](skills/architecture-layering-review/SKILL.md) | Verify layered-architecture boundaries before commit. | [Card](evidence/architecture-layering-review.json) |
 | [aria-semantic-authoring](skills/aria-semantic-authoring/SKILL.md) | Build accessible UI from semantic HTML first, ARIA only where needed. | [Card](evidence/aria-semantic-authoring.json) |
@@ -166,7 +168,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [async-messaging-and-workflow-design](skills/async-messaging-and-workflow-design/SKILL.md) | Design queues, streams, pub/sub and long-running workflows: delivery guarantees, ordering keys, idempotent consumers, retries and dead letters, backpressure, backlog recovery and fairness. | [Card](evidence/async-messaging-and-workflow-design.json) |
 | [attack-path-modelling](skills/attack-path-modelling/SKILL.md) | Model plausible attack paths across the kill chain and map coverage gaps. | [Card](evidence/attack-path-modelling.json) |
 | [attck-control-mapping](skills/attck-control-mapping/SKILL.md) | Map every plausible attack tactic to a detection and a response; gaps are the work plan. | [Card](evidence/attck-control-mapping.json) |
-| [audit-engine](skills/audit-engine/SKILL.md) | Systematic audit of workflows, services, skills, and. | [Card](evidence/audit-engine.json) |
+| [audit-engine](skills/audit-engine/SKILL.md) | Run a systematic, read-only audit of workflows, services, skills or automations and rank evidenced findings. Use when asked to audit, health-check or find what is broken across a set of components. | [Card](evidence/audit-engine.json) |
 | [automated-a11y-ci](skills/automated-a11y-ci/SKILL.md) | Wire automated accessibility checks into CI to catch regressions early. | [Card](evidence/automated-a11y-ci.json) |
 | [automation-cost-budgeting](skills/automation-cost-budgeting/SKILL.md) | Keep automations within cost and rate-limit budgets so they don't run away. | [Card](evidence/automation-cost-budgeting.json) |
 | [automation-secrets-handling](skills/automation-secrets-handling/SKILL.md) | Handle credentials in automations safely: no plaintext, least privilege, rotation. | [Card](evidence/automation-secrets-handling.json) |
@@ -182,7 +184,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [c4-model-reference](skills/c4-model-reference/SKILL.md) | Apply C4 component diagram concepts accurately. | [Card](evidence/c4-model-reference.json) |
 | [caching-and-cdn-design](skills/caching-and-cdn-design/SKILL.md) | Design caches and CDNs that cut latency and load without becoming the outage: placement, keys, TTLs, invalidation, stampede control, cold starts and cache-failure behaviour. | [Card](evidence/caching-and-cdn-design.json) |
 | [capa-floss-adapter](skills/capa-floss-adapter/SKILL.md) | Use capa capability rules and FLOSS string deobfuscation as triage hypothesis generators, always with manual verification. | [Card](evidence/capa-floss-adapter.json) |
-| [capability-evaluation](skills/capability-evaluation/SKILL.md) | Evaluate existing capabilities during rebuild programmes. | [Card](evidence/capability-evaluation.json) |
+| [capability-evaluation](skills/capability-evaluation/SKILL.md) | Compare existing tools or components and decide keep, repair, replace or retire. Use when consolidating systems, planning a migration, or asking whether something already in place is good enough. | [Card](evidence/capability-evaluation.json) |
 | [capacity-and-load-estimation](skills/capacity-and-load-estimation/SKILL.md) | Size a design with back-of-the-envelope numbers: QPS, peak, storage, bandwidth, IOPS, memory, nodes and LLM tokens, from stated assumptions, with a bundled deterministic calculator. | [Card](evidence/capacity-and-load-estimation.json) |
 | [career-option-prototyping](skills/career-option-prototyping/SKILL.md) | Test career options through small reversible experiments. | [Card](evidence/career-option-prototyping.json) |
 | [career-skill-portfolio-strategist](skills/career-skill-portfolio-strategist/SKILL.md) | Use when testing career paths and skill investments. | [Card](evidence/career-skill-portfolio-strategist.json) |
@@ -194,8 +196,8 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [cleanup-cadence-and-new-debris-monitoring](skills/cleanup-cadence-and-new-debris-monitoring/SKILL.md) | Run hygiene as a recurring service with alerting on new debris, not as an occasional rescue when the disk fills. | [Card](evidence/cleanup-cadence-and-new-debris-monitoring.json) |
 | [code-of-conduct-enforcement](skills/code-of-conduct-enforcement/SKILL.md) | Handle conduct problems proportionally: identify the behaviour and the standard, apply the ladder, record privately — without redistributing a code text you cannot lawfully reprint. | [Card](evidence/code-of-conduct-enforcement.json) |
 | [codebase-simplification-campaign](skills/codebase-simplification-campaign/SKILL.md) | Use when refactoring a module or codebase while preserving behaviour. | [Card](evidence/codebase-simplification-campaign.json) |
-| [comfyui](skills/comfyui/SKILL.md) | Generate images, video, and audio with ComfyUI —. | [Card](evidence/comfyui.json) |
-| [comfyui-video-generation](skills/comfyui-video-generation/SKILL.md) | ComfyUI REST video: Wan 2.2 TI2V, HunyuanVideo, LTX. | [Card](evidence/comfyui-video-generation.json) |
+| [comfyui](skills/comfyui/SKILL.md) | Generate images, video or audio through a running ComfyUI server. Use when a request names ComfyUI, or a ComfyUI workflow must be run, monitored or debugged. | [Card](evidence/comfyui.json) |
+| [comfyui-video-generation](skills/comfyui-video-generation/SKILL.md) | Generate video shots through ComfyUI with whichever video models are installed. Use when making or fixing AI video with ComfyUI. For stills use comfyui; for planning several shots use multi-shot-storytelling. | [Card](evidence/comfyui-video-generation.json) |
 | [comfyui-workflow-management](skills/comfyui-workflow-management/SKILL.md) | Manage ComfyUI workflows through verified execution. | [Card](evidence/comfyui-workflow-management.json) |
 | [competitor-news-monitor](skills/competitor-news-monitor/SKILL.md) | Watch named companies for material news; cited digests. | [Card](evidence/competitor-news-monitor.json) |
 | [component-library-contracts](skills/component-library-contracts/SKILL.md) | Specify components with states, accessibility contracts and documented APIs. | [Card](evidence/component-library-contracts.json) |
@@ -296,23 +298,23 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [keyboard-and-sr-testing](skills/keyboard-and-sr-testing/SKILL.md) | Test every flow by keyboard and screen reader before sign-off. | [Card](evidence/keyboard-and-sr-testing.json) |
 | [lakehouse-architecture-selection](skills/lakehouse-architecture-selection/SKILL.md) | Choose storage/lakehouse architecture from workload needs, not fashion. | [Card](evidence/lakehouse-architecture-selection.json) |
 | [landed-cost-sourcing](skills/landed-cost-sourcing/SKILL.md) | Rank sellers by reliability tier and landed cost; geography and recourse first. | [Card](evidence/landed-cost-sourcing.json) |
-| [landscape-monitoring](skills/landscape-monitoring/SKILL.md) | Set up and operate recurring crons that monitor a. | [Card](evidence/landscape-monitoring.json) |
+| [landscape-monitoring](skills/landscape-monitoring/SKILL.md) | Set up and run recurring monitoring of a field, technology or market, reporting only meaningful changes. Use when asked to keep watch on a topic over time. For named companies, use competitor-news-monitor. | [Card](evidence/landscape-monitoring.json) |
 | [least-privilege-capability-design](skills/least-privilege-capability-design/SKILL.md) | Constrain what an agent can reach by design — capability grants, not instructions — accepting that declared permissions are documentation unless enforced. | [Card](evidence/least-privilege-capability-design.json) |
 | [linked-knowledge-maintenance](skills/linked-knowledge-maintenance/SKILL.md) | Browse, search, and update the structured knowledge. | [Card](evidence/linked-knowledge-maintenance.json) |
 | [llm-as-judge-design](skills/llm-as-judge-design/SKILL.md) | Design LLM-as-judge evaluations with calibration, bias controls and human anchoring. | [Card](evidence/llm-as-judge-design.json) |
 | [llm-call-displacement-audit](skills/llm-call-displacement-audit/SKILL.md) | Audit a live system for calls that should not be LLM calls — where a cheap classifier answers the same question faster and deterministically. | [Card](evidence/llm-call-displacement-audit.json) |
-| [local-ml-evaluation](skills/local-ml-evaluation/SKILL.md) | Evaluate local ML models on the 3090 rig before adoption. | [Card](evidence/local-ml-evaluation.json) |
+| [local-ml-evaluation](skills/local-ml-evaluation/SKILL.md) | Benchmark a machine-learning model on your own hardware before adopting it. Use when asked whether a local model fits, how fast it runs, or whether its output quality is good enough. | [Card](evidence/local-ml-evaluation.json) |
 | [lucidchart-diagram-delivery](skills/lucidchart-diagram-delivery/SKILL.md) | Get process maps into Lucidchart by the right route: BPMN file import, CSV process-diagram import, Standard Import JSON via the API, or a connected Lucid integration. Includes page structure for L1 to L4 and drill-down links. | [Card](evidence/lucidchart-diagram-delivery.json) |
 | [lyric-aligned-video-planning](skills/lyric-aligned-video-planning/SKILL.md) | Plan music videos with WhisperX forced alignment driving shot changes at word level. | [Card](evidence/lyric-aligned-video-planning.json) |
 | [maintainer-communication-crafting](skills/maintainer-communication-crafting/SKILL.md) | Write maintainer replies and review comments that answer the request, cite policy rather than personality, and end with one next step. | [Card](evidence/maintainer-communication-crafting.json) |
 | [market-price-benchmarking](skills/market-price-benchmarking/SKILL.md) | Benchmark fair market price and buy timing before negotiating. | [Card](evidence/market-price-benchmarking.json) |
-| [market-research](skills/market-research/SKILL.md) | Ad-hoc market research, competitive analysis, and idea. | [Card](evidence/market-research.json) |
+| [market-research](skills/market-research/SKILL.md) | Research a market, its customers and the alternatives before committing to an idea. Use when asked who else does this, whether there is demand, how big an opportunity is, or how competitors compare. | [Card](evidence/market-research.json) |
 | [mcp-client-setup](skills/mcp-client-setup/SKILL.md) | MCP client: connect servers, register tools (stdio/HTTP). | [Card](evidence/mcp-client-setup.json) |
 | [mcp-integration-engineering](skills/mcp-integration-engineering/SKILL.md) | Build and validate MCP/ACP integrations across protocol, logic and client layers. | [Card](evidence/mcp-integration-engineering.json) |
-| [mcp-spec-reference](skills/mcp-spec-reference/SKILL.md) | Reference MCP 2025-06-18 basic protocol rules. | [Card](evidence/mcp-spec-reference.json) |
+| [mcp-spec-reference](skills/mcp-spec-reference/SKILL.md) | Check Model Context Protocol behaviour against a named spec revision, including the stateless 2026-07-28 design and older handshake-based servers. Use when judging MCP conformance or reading MCP messages. | [Card](evidence/mcp-spec-reference.json) |
 | [mcp-troubleshooting](skills/mcp-troubleshooting/SKILL.md) | Diagnose MCP startup, transport, discovery and execution failures. | [Card](evidence/mcp-troubleshooting.json) |
 | [meeting-action-items](skills/meeting-action-items/SKILL.md) | Turn meeting notes into cited decisions, owners, tickets. | [Card](evidence/meeting-action-items.json) |
-| [memory-promotion](skills/memory-promotion/SKILL.md) | Weekly ritual that reviews high-confidence Mnemosyne. | [Card](evidence/memory-promotion.json) |
+| [memory-promotion](skills/memory-promotion/SKILL.md) | Review stored agent memories and promote only durable, verified ones to long-term memory. Use when curating what an assistant remembers, on a schedule or when memory is full, noisy or contradictory. | [Card](evidence/memory-promotion.json) |
 | [methodology-selector](skills/methodology-selector/SKILL.md) | Evaluate a project or change request and recommend the best-fit delivery approach. | [Card](evidence/methodology-selector.json) |
 | [migration-handoff-execution](skills/migration-handoff-execution/SKILL.md) | Execute migration handoffs with verified evidence safely. | [Card](evidence/migration-handoff-execution.json) |
 | [model-attestation-probing](skills/model-attestation-probing/SKILL.md) | Test whether the service actually serves the model it claims, rather than inferring it from the catalogue. | [Card](evidence/model-attestation-probing.json) |
@@ -345,7 +347,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [pre-deletion-backup-and-retention-proof](skills/pre-deletion-backup-and-retention-proof/SKILL.md) | Prove an item is genuinely recoverable before removing it: backup exists, is consistent, and is restorable — not merely present. | [Card](evidence/pre-deletion-backup-and-retention-proof.json) |
 | [precision-editing](skills/precision-editing/SKILL.md) | Edit for active voice, consistency, testability and BLUF ordering. | [Card](evidence/precision-editing.json) |
 | [price-claim-sanity-check](skills/price-claim-sanity-check/SKILL.md) | Test a price against the upstream reference: anything materially below wholesale needs an explanation before it becomes a recommendation. | [Card](evidence/price-claim-sanity-check.json) |
-| [pricing-strategy](skills/pricing-strategy/SKILL.md) | Research competitor pricing, analyse market tiers, and. | [Card](evidence/pricing-strategy.json) |
+| [pricing-strategy](skills/pricing-strategy/SKILL.md) | Choose or revise pricing from value, cost, alternatives and willingness to pay. Use when setting a price, designing plans or tiers, comparing competitor pricing, or considering a price change. | [Card](evidence/pricing-strategy.json) |
 | [problem-elimination-loop](skills/problem-elimination-loop/SKILL.md) | Convert recurring tickets into permanent fixes via problem management discipline. | [Card](evidence/problem-elimination-loop.json) |
 | [process-architecture-levels](skills/process-architecture-levels/SKILL.md) | Organise process knowledge into a Level 1 to 4 hierarchy, decide which levels the evidence supports, and keep every child map traceable to its parent with consistent naming and numbering. | [Card](evidence/process-architecture-levels.json) |
 | [process-improvement-opportunity-analysis](skills/process-improvement-opportunity-analysis/SKILL.md) | Analyse as-is maps for handoffs, rework, waits, duplicate entry, control gaps and policy-practice deviations, then build an evidence-linked opportunity register and to-be options without inventing benefits. | [Card](evidence/process-improvement-opportunity-analysis.json) |
@@ -375,10 +377,10 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [reactive-render-verification](skills/reactive-render-verification/SKILL.md) | Verify the built interface against the approved design direction: rendered fidelity, content honesty and live interaction evidence. | [Card](evidence/reactive-render-verification.json) |
 | [recon-enumeration-methodology](skills/recon-enumeration-methodology/SKILL.md) | Run structured reconnaissance and enumeration to map attack surface in scope. | [Card](evidence/recon-enumeration-methodology.json) |
 | [reference-doc-generation](skills/reference-doc-generation/SKILL.md) | Generate accurate reference docs from source so they never drift. | [Card](evidence/reference-doc-generation.json) |
-| [regression-attribution](skills/regression-attribution/SKILL.md) | Classify test failures across two git revisions by. | [Card](evidence/regression-attribution.json) |
+| [regression-attribution](skills/regression-attribution/SKILL.md) | Work out which test failures a change caused by running the same tests on two revisions. Use when tests fail after a merge, upgrade or refactor and it is unclear which failures are new. | [Card](evidence/regression-attribution.json) |
 | [release-notes-and-changelog](skills/release-notes-and-changelog/SKILL.md) | Produce release notes a user can act on: what changed for them, breaking changes first, contributors credited beyond code. | [Card](evidence/release-notes-and-changelog.json) |
 | [release-permission-review](skills/release-permission-review/SKILL.md) | Review changed build, publishing and deployment policies: who may release, what a change authorises, and the approval that separates testing from releasing. | [Card](evidence/release-permission-review.json) |
-| [release-quality-gates](skills/release-quality-gates/SKILL.md) | Use when deciding whether an app, feature, automation. | [Card](evidence/release-quality-gates.json) |
+| [release-quality-gates](skills/release-quality-gates/SKILL.md) | Decide whether a change is ready to ship by checking evidence against each release promise. Use when asked if an app, feature or automation is ready to release, or to define its quality gates. | [Card](evidence/release-quality-gates.json) |
 | [release-readiness-manager](skills/release-readiness-manager/SKILL.md) | Run pre-release checks, release-day execution and post-release verification end to end. | [Card](evidence/release-readiness-manager.json) |
 | [replication-and-consistency-design](skills/replication-and-consistency-design/SKILL.md) | Decide replication topology, quorums and the consistency model per operation, and keep multi-entity changes correct without distributed transactions, using outbox, sagas and idempotent receivers. | [Card](evidence/replication-and-consistency-design.json) |
 | [requirement-spec-matching](skills/requirement-spec-matching/SKILL.md) | Match purchases to real requirements so the cheapest fit wins, not the cheapest item. | [Card](evidence/requirement-spec-matching.json) |
@@ -409,7 +411,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [simplify-swarm](skills/simplify-swarm/SKILL.md) | Use after writing or modifying code to simplify it with three parallel read-only agents (Hygiene, Clarity, Correctness) applied in SAFE→CAREFUL→RISKY order. | [Card](evidence/simplify-swarm.json) |
 | [simplify-swarm-candidate](skills/simplify-swarm-candidate/SKILL.md) | Use when simplifying working changes through hygiene, clarity and correctness analysis. | [Card](evidence/simplify-swarm-candidate.json) |
 | [skill-authoring](skills/skill-authoring/SKILL.md) | Write focused, portable skills with observable verification. | [Card](evidence/skill-authoring.json) |
-| [skill-catalogue-audit](skills/skill-catalogue-audit/SKILL.md) | Weekly audit of all skills (not just provisional). | [Card](evidence/skill-catalogue-audit.json) |
+| [skill-catalogue-audit](skills/skill-catalogue-audit/SKILL.md) | Audit a whole library of agent skills for duplicates, weak triggers, broken links and unproven value. Use when a skill collection has grown and you need to decide what to keep, fix, merge or retire. | [Card](evidence/skill-catalogue-audit.json) |
 | [skill-portfolio-evidence-review](skills/skill-portfolio-evidence-review/SKILL.md) | Link skill investments to demonstrated work and demand. | [Card](evidence/skill-portfolio-evidence-review.json) |
 | [slo-and-error-budget-operations](skills/slo-and-error-budget-operations/SKILL.md) | Define user-side SLOs, operate error budgets, alert on symptoms and burn rates. | [Card](evidence/slo-and-error-budget-operations.json) |
 | [source-discovery-search](skills/source-discovery-search/SKILL.md) | Find candidate sources online and locally, then confirm with the user before proceeding. | [Card](evidence/source-discovery-search.json) |
@@ -472,10 +474,8 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [workspace-convention-and-gitignore-hygiene](skills/workspace-convention-and-gitignore-hygiene/SKILL.md) | Close the source of the mess: define where things belong, make the ignore rules match reality, and stop untracked chatter reaching the index. | [Card](evidence/workspace-convention-and-gitignore-hygiene.json) |
 | [workstream-orchestration](skills/workstream-orchestration/SKILL.md) | Plan and steer multiple agent workstreams with WIP limits and review gates. | [Card](evidence/workstream-orchestration.json) |
 | [writing-plans](skills/writing-plans/SKILL.md) | Write implementation plans: bite-sized tasks, paths, code. | [Card](evidence/writing-plans.json) |
-| [writing-spec](skills/writing-spec/SKILL.md) | Write or revise spec.md and close a council REVISE verdict. | [Card](evidence/writing-spec.json) |
+| [writing-spec](skills/writing-spec/SKILL.md) | Write or revise a technical specification with testable behaviour, contracts and acceptance evidence. Use when a feature needs a spec before building, or review comments on a spec must be resolved. | [Card](evidence/writing-spec.json) |
 | [zdr-retention-verification](skills/zdr-retention-verification/SKILL.md) | Verify zero-data-retention and training-use claims against the actual terms, and hunt the carve-outs that quietly defeat them. | [Card](evidence/zdr-retention-verification.json) |
-| Skill | Use it to | Evidence |
-|---|---|---|
 
 ## New role collection (0.3.0)
 
