@@ -1,7 +1,7 @@
 {
   "skill": "delegation-diagnostics",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "a9b068a417410ab5448738b24f86d19ba5fe865626e4ea58e63f71b5d241c138",
+  "release_skill_sha256": "efb57f22e89bb0886c827a7c4c6dd9546d9374693e952e5b8616454c8c4559d8",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

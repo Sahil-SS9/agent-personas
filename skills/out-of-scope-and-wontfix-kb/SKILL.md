@@ -1,6 +1,6 @@
 ---
 name: "out-of-scope-and-wontfix-kb"
-description: "Record declined and deferred requests as searchable per-concept entries, so the same request is answered once rather than re-litigated."
+description: "Record declined and deferred requests as searchable per-concept entries, so the same request is answered once rather than re-litigated. Use when declining a feature request, or when the same request keeps coming back."
 license: "MIT"
 ---
 

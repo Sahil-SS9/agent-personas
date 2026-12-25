@@ -1,11 +1,12 @@
 {
   "skill": "prompt-injection-defence",
   "release_version": "0.3.0",
-  "release_skill_sha256": "b02f6a9a65f7133fd64a291271bed083c916821f766ecdb255ad3ac890d61fb6",
+  "release_skill_sha256": "81ca752d9fbd7c2b5bfd3b371476438e4bec1c9e1d8b6cf8318bcc1bdd6fb08e",
   "source_skill_sha256": "8c7c3498a75e89ad5a21d80fe5866b5fef6f1a6f11e6fa56140e3cd5069885dc",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

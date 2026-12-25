@@ -1,12 +1,12 @@
 ---
 name: "failing-test-triage"
-description: "Decide if a red test is a real bug or a stale test."
+description: "Decide if a red test is a real bug or a stale test. Use when a test is red and you must decide whether to fix the code or the test. If it broke after a change, use regression-attribution."
 license: "MIT"
 ---
 # Failing Test Triage
 
 ## When to use
-Decide if a red test is a real bug or a stale test.
+When a test is red and you must decide whether to fix the code or the test. If it broke after a change, use regression-attribution.
 
 ## Method
 1. Reproduce the exact failure on the actual revision with the correct interpreter and documented command. Capture the failing assertion and environment.

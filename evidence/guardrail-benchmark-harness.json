@@ -1,7 +1,7 @@
 {
   "skill": "guardrail-benchmark-harness",
   "release_version": "0.9.0",
-  "release_skill_sha256": "463878dff6fa4369b12d7ead1a2c9a9bfdbe1860bf24da2067b17e7ee4f688e0",
+  "release_skill_sha256": "755d357887e4c1c3ecf51d081a033ee8ee6bedfcb4c6c46c2552edf6bbe1a720",
   "source_skill_sha256": "463878dff6fa4369b12d7ead1a2c9a9bfdbe1860bf24da2067b17e7ee4f688e0",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 2,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

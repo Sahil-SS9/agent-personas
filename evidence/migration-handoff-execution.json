@@ -1,7 +1,7 @@
 {
   "skill": "migration-handoff-execution",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "84a8f425b061c1bafe0fd373947f1986a299654957616f167dec78ea13f1f82d",
+  "release_skill_sha256": "0a35de7b5356f1cac5f4fd8b08aebfa48edd25e37ab1a08d12935e52c6a21c36",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

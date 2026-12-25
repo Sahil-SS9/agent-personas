@@ -1,12 +1,12 @@
 ---
 name: "c4-model-reference"
-description: "Apply C4 component diagram concepts accurately."
+description: "Apply C4 component diagram concepts accurately. Use when checking whether a diagram follows C4. To create one use c4-architecture-modelling."
 license: "MIT"
 ---
 # C4 Model Reference
 
 ## When to use
-Apply C4 component diagram concepts accurately.
+When checking whether a diagram follows C4. To create one use c4-architecture-modelling.
 
 ## Method
 1. Choose one C4 zoom level for a diagram: system context, containers, components or code. State audience and question before drawing.

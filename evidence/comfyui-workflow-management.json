@@ -1,7 +1,7 @@
 {
   "skill": "comfyui-workflow-management",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "174ea2e7b266c33faf79de70e96f85356199c7e01e0a5479126bc917d4c9d546",
+  "release_skill_sha256": "5763ea6164c507a0100b90d485c89121975ae0cf7a376024c82ddacb7c6ab9da",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "risk-register-manager"
-description: "Build and maintain project risk registers with owners, triggers and re-scoring cadence."
+description: "Build and maintain project risk registers with owners, triggers and re-scoring cadence. Use when asked what could go wrong on a project, or to track its risks."
 license: "MIT"
 ---
 # Risk Register Manager

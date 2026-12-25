@@ -1,6 +1,6 @@
 ---
 name: "technical-diagramming"
-description: "Communicate systems and flows with clear, purposeful diagrams."
+description: "Communicate systems and flows with clear, purposeful diagrams. Use when a document needs a flow, sequence, state or dependency diagram."
 license: "MIT"
 ---
 

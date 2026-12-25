@@ -1,12 +1,12 @@
 ---
 name: "skill-authoring"
-description: "Write focused, portable skills with observable verification."
+description: "Write focused, portable skills with observable verification. Use when creating or improving a SKILL.md file for an AI agent."
 license: "MIT"
 ---
 # Skill Authoring
 
 ## When to use
-Write focused, portable skills with observable verification.
+When creating or improving a SKILL.md file for an AI agent.
 
 ## Method
 1. Check whether an existing skill already owns the workflow. Extend the smallest appropriate package rather than creating a duplicate role.

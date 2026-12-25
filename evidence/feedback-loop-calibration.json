@@ -1,8 +1,11 @@
 {
   "skill": "feedback-loop-calibration",
   "release_version": "0.3.0",
-  "release_skill_sha256": "c902f7e8a2adf488a9ef7a4013865e1ef36bc81137f4ccfca4878517b961bf2d",
+  "release_skill_sha256": "04c71cf120541b5d7bcb04d03b909e32d4a783a1f36cc379c08500f079f73226",
   "source_skill_sha256": "f54123fb9a62cedaee20a4d9bd3820e05729ed999b224f1445cda15fadef7cbb",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

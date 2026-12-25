@@ -1,6 +1,6 @@
 ---
 name: "release-readiness-manager"
-description: "Run pre-release checks, release-day execution and post-release verification end to end."
+description: "Run pre-release checks, release-day execution and post-release verification end to end. Use when a release date is near and someone must run the checklist and the day itself."
 license: "MIT"
 ---
 # Release Readiness Manager

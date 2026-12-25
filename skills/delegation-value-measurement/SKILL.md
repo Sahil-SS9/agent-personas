@@ -1,6 +1,6 @@
 ---
 name: "delegation-value-measurement"
-description: "Measure AI value including review, rework and setup."
+description: "Measure AI value including review, rework and setup. Use when asked whether using AI for a task really saves time or money."
 license: "MIT"
 ---
 # Delegation Value Measurement

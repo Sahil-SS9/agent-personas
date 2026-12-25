@@ -1,7 +1,7 @@
 {
   "skill": "delegation-value-measurement",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "0e471233dc0c71db953526adcbee4dda91fba4c73469b02b9247d9c3e8bd8e6d",
+  "release_skill_sha256": "9c04ea4897dc04ec2ef6176d79617017094a8a0bde327f64ce90d3114cdfe118",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

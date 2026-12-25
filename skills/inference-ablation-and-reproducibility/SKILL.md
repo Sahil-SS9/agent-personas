@@ -1,6 +1,6 @@
 ---
 name: inference-ablation-and-reproducibility
-description: "Compare serving changes with complete evidence."
+description: "Compare serving changes with complete evidence. Use when testing whether a model-serving change really helped."
 license: "MIT"
 ---
 # Inference Ablation and Reproducibility

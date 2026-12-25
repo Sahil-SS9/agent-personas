@@ -1,6 +1,6 @@
 ---
 name: "wcag-conformance-audit"
-description: "Audit interfaces against WCAG 2.2 AA with POUR structure and named techniques."
+description: "Audit interfaces against WCAG 2.2 AA with POUR structure and named techniques. Use when asked if a site or app is accessible, or for a WCAG, ADA or EAA audit or sign-off."
 license: "MIT"
 ---
 

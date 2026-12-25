@@ -1,6 +1,6 @@
 ---
 name: java-and-dotnet-loader-mods
-description: "Build mods on established loaders: Minecraft Fabric/NeoForge, tModLoader, SMAPI, Everest, Godot, Geode, REFramework."
+description: "Build mods on established loaders: Minecraft Fabric/NeoForge, tModLoader, SMAPI, Everest, Godot, Geode, REFramework. Use when the game already has one of these mod loaders."
 version: 0.1.0
 author: Hermes
 license: MIT

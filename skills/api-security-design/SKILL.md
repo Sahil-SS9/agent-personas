@@ -1,6 +1,6 @@
 ---
 name: "api-security-design"
-description: "Design API security: authentication, authorization, rate limiting and abuse controls."
+description: "Design API security: authentication, authorization, rate limiting and abuse controls. Use when an API needs login, permissions, scopes, rate limits or tenant separation."
 license: "MIT"
 ---
 

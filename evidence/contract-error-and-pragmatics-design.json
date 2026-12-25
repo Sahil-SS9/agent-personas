@@ -1,11 +1,12 @@
 {
   "skill": "contract-error-and-pragmatics-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "2f67d91d3b228b38ffaf22773b9ff0e6f41763e6b968f2caf2e83ca1e3e79076",
+  "release_skill_sha256": "4892c591de002a3857fa1abddb2fc1847ba407cb42ef51156466c0c31c3f88ea",
   "source_skill_sha256": "0a73b64de18b3afda57251cd63ccbc41bd6fc3530f6e9e9cc35594d768d56ba8",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

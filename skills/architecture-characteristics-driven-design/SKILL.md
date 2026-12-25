@@ -1,6 +1,6 @@
 ---
 name: "architecture-characteristics-driven-design"
-description: "Elicit the few driving quality attributes and give each a measurable target."
+description: "Elicit the few driving quality attributes and give each a measurable target. Use when starting an architecture and unsure which qualities matter most."
 license: "MIT"
 ---
 

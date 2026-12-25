@@ -1,6 +1,6 @@
 ---
 name: mod-oracles-and-in-game-verification
-description: "Prove a mod works with a mechanical oracle, keep evidence levels honest and stop drifting builds."
+description: "Prove a mod works with a mechanical oracle, keep evidence levels honest and stop drifting builds. Use when a mod compiles or loads but nobody has shown that it works in the game."
 version: 0.1.0
 author: Hermes
 license: MIT

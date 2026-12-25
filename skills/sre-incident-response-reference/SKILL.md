@@ -1,12 +1,12 @@
 ---
 name: "sre-incident-response-reference"
-description: "Apply Google SRE incident response principles and roles."
+description: "Apply Google SRE incident response principles and roles. Use when running an outage and assigning incident roles."
 license: "MIT"
 ---
 # Sre Incident Response Reference
 
 ## When to use
-Apply Google SRE incident response principles and roles.
+When running an outage and assigning incident roles.
 
 ## Method
 1. Declare incident scope, severity and ownership from observed impact. Establish a shared timeline and communication cadence.

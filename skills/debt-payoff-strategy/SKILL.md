@@ -1,6 +1,6 @@
 ---
 name: "debt-payoff-strategy"
-description: "Prioritise and eliminate debt with a strategy matched to the situation."
+description: "Prioritise and eliminate debt with a strategy matched to the situation. Use when someone has cards, loans or several debts and asks what to pay first."
 license: "MIT"
 ---
 

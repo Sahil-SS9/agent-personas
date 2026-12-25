@@ -1,6 +1,6 @@
 ---
 name: "travel-booking-tracker"
-description: "Track reservations, payment deadlines and pre-departure confirmations in one place."
+description: "Track reservations, payment deadlines and pre-departure confirmations in one place. Use when bookings, references and cancellation dates need keeping straight."
 license: "MIT"
 ---
 # Travel Booking Tracker

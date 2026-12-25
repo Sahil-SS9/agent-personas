@@ -1,6 +1,6 @@
 ---
 name: "direct-practice-projects"
-description: "Learn through direct projects with drills on isolated sub-skills."
+description: "Learn through direct projects with drills on isolated sub-skills. Use when learning a practical skill such as coding, a language or design by doing."
 license: "MIT"
 ---
 

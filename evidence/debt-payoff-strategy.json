@@ -1,11 +1,12 @@
 {
   "skill": "debt-payoff-strategy",
   "release_version": "0.3.0",
-  "release_skill_sha256": "cb64a2b34bb1a1cb02325498213157c7780361282276ff2a1cc5415a5fac97d0",
+  "release_skill_sha256": "01835e0fb69d5026614e208886f5fd435c0f42ae61f36a5fec52c803ee569b0b",
   "source_skill_sha256": "d86f98f734f5cec0a36d5d6c927fcf747bc0a7913f64111cca1b432e6e125d6a",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,9 +1,12 @@
 {
   "skill": "filesystem-inventory-and-provenance",
   "release_version": "0.3.0",
-  "release_skill_sha256": "7ad1ed7e49ef27225f9a184bee5add6bd232d9ae156933890225a0a04dc8f53b",
+  "release_skill_sha256": "f0fad4c9df903ae7c489f5d6ad2bc7c2791a41ab02e95fb831bd0d6286222b34",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

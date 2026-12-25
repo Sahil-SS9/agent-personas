@@ -1,7 +1,7 @@
 {
   "skill": "travel-deal-scout",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "5dc72ced9b03b2d045c305a1a446a27ca034f86a04e21d5fed54bb24ee3926dc",
+  "release_skill_sha256": "dcd5484e6e61dea31634c806188f6bd269847bc1a54be7b7e3fc4c0da11056ff",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

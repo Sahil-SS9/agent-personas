@@ -1,6 +1,6 @@
 ---
 name: "frontend-architecture"
-description: "Structure frontend code: state ownership, data fetching, and component boundaries."
+description: "Structure frontend code: state ownership, data fetching, and component boundaries. Use when structuring a React, Vue or similar app, or when state and data fetching are tangled."
 license: "MIT"
 ---
 

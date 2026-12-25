@@ -1,6 +1,6 @@
 ---
 name: "change-request-evaluator"
-description: "Triage feature requests and change requests into evidence-based recommendations."
+description: "Triage feature requests and change requests into evidence-based recommendations. Use when someone asks for a change mid-project and you must accept, defer or decline."
 license: "MIT"
 ---
 # Change Request Evaluator

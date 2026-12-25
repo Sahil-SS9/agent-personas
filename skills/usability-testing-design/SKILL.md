@@ -1,6 +1,6 @@
 ---
 name: "usability-testing-design"
-description: "Run task-based usability tests that reveal what users actually do."
+description: "Run task-based usability tests that reveal what users actually do. Use when checking whether people can use a product or prototype."
 license: "MIT"
 ---
 

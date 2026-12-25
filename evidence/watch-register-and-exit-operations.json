@@ -1,9 +1,12 @@
 {
   "skill": "watch-register-and-exit-operations",
   "release_version": "0.3.0",
-  "release_skill_sha256": "d8d1307b8eec4a5a726fb28cb7929f6114e31114f6c0fac43494382e2f01ae7e",
+  "release_skill_sha256": "04642af2fb8ad1edff50682e3c02992e78291615132c040d5b8f083917df51e6",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

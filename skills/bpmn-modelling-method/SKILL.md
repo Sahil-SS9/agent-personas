@@ -1,6 +1,6 @@
 ---
 name: "bpmn-modelling-method"
-description: "Model business processes in BPMN 2.0 that business readers and tools both understand: right palette per level, pools versus lanes, labelled gateways and end states, exceptions and drill-down sub-processes."
+description: "Model a business process in BPMN 2.0 that both business readers and tools understand. Use when asked for a BPMN diagram, pools and lanes, gateways or exception paths. For the XML file use bpmn-xml-authoring-and-validation."
 license: "MIT"
 ---
 

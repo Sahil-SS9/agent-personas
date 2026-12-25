@@ -1,6 +1,6 @@
 ---
 name: "travel-logistics-checklist"
-description: "Build the documents, deadlines, health and money checklist for a confirmed trip."
+description: "Build the documents, deadlines, health and money checklist for a confirmed trip. Use when asked about visas, passports, packing or what to do before a trip."
 license: "MIT"
 ---
 # Travel Logistics Checklist

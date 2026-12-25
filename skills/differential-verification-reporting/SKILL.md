@@ -1,6 +1,6 @@
 ---
 name: "differential-verification-reporting"
-description: "Verify reconstructions against ground truth and report evidence-led findings with honest confidence boundaries."
+description: "Verify reconstructions against ground truth and report evidence-led findings with honest confidence boundaries. Use when checking a reverse-engineering result or writing the report."
 license: "MIT"
 ---
 

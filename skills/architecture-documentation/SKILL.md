@@ -1,6 +1,6 @@
 ---
 name: "architecture-documentation"
-description: "Produce C4-level diagrams and ADR records that survive review."
+description: "Produce C4-level diagrams and ADR records that survive review. Use when documenting an existing system for different readers. For one decision use architecture-decision-records."
 license: "MIT"
 ---
 # Architecture Documentation

@@ -1,6 +1,6 @@
 ---
 name: quantisation-engine-and-quality-contract
-description: "Choose quants by kernel support and task quality."
+description: "Choose quants by kernel support and task quality. Use when picking a quantised model version for your hardware."
 license: "MIT"
 ---
 # Quantisation, Engine and Quality Contract

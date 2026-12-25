@@ -1,6 +1,6 @@
 ---
 name: "decision-exam-and-gate-design"
-description: "Design the frozen exam and the gate that decides pass or fail, so a candidate is judged on the decision that matters rather than on accuracy."
+description: "Design the frozen exam and the gate that decides pass or fail, so a candidate is judged on the decision that matters rather than on accuracy. Use when building a labelled test set and pass mark for a classifier."
 license: "MIT"
 ---
 

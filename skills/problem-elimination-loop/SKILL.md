@@ -1,6 +1,6 @@
 ---
 name: "problem-elimination-loop"
-description: "Convert recurring tickets into permanent fixes via problem management discipline."
+description: "Convert recurring tickets into permanent fixes via problem management discipline. Use when the same support issue keeps coming back."
 license: "MIT"
 ---
 # Problem Elimination Loop

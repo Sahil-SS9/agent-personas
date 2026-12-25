@@ -1,7 +1,7 @@
 {
   "skill": "travel-logistics-checklist",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "dc36c363778870077c250312ba63d089b9c36e94482c366cd18face8636cbfd1",
+  "release_skill_sha256": "7f9a5036947589580bd81037a570a31b4882fe79ac95dcc453369f2157b6983f",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -78,6 +78,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

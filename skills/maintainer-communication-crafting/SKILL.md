@@ -1,6 +1,6 @@
 ---
 name: "maintainer-communication-crafting"
-description: "Write maintainer replies and review comments that answer the request, cite policy rather than personality, and end with one next step."
+description: "Write maintainer replies and review comments that answer the request, cite policy rather than personality, and end with one next step. Use when replying to a contributor, saying no, or answering a hostile comment."
 license: "MIT"
 ---
 

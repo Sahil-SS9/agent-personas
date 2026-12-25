@@ -1,6 +1,6 @@
 ---
 name: "trajectory-and-tool-call-eval"
-description: "Evaluate agents from their trajectories: task success measured from tool calls, artifacts and side effects — not from the final answer's tone."
+description: "Evaluate agents from their trajectories: task success measured from tool calls, artifacts and side effects — not from the final answer's tone. Use when an agent says it finished and you must check what it really did."
 license: "MIT"
 ---
 # Trajectory and Tool-Call Eval

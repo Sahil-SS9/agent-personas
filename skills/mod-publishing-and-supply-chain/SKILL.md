@@ -1,6 +1,6 @@
 ---
 name: mod-publishing-and-supply-chain
-description: "Publish mods cleanly (no game files, honest credits) and vet third-party mod and trainer downloads."
+description: "Publish mods cleanly (no game files, honest credits) and vet third-party mod and trainer downloads. Use when releasing a mod, or before installing someone else's."
 version: 0.1.0
 author: Hermes
 license: MIT

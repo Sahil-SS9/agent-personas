@@ -1,8 +1,11 @@
 {
   "skill": "prompt-interface-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "bdb374115980da6bdf59d5121ea982fda23b0fa1cb8f7a9a1add25ca5e21f41e",
+  "release_skill_sha256": "a6dbee11a63a44a6c7576f751f5ed392894c441ae3e0af9c2c58ca94a5f707f1",
   "source_skill_sha256": "cb57a8b176434c37cbf546bd31e83c7b5f0a813c88454e5ea3ef64ce7edbcb30",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "tiered-support-triage"
-description: "Run first/second-line support with precise escalation and tier-appropriate metrics."
+description: "Run first/second-line support with precise escalation and tier-appropriate metrics. Use when sorting support tickets or deciding when to escalate."
 license: "MIT"
 ---
 # Tiered Support Triage

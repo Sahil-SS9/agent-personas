@@ -1,6 +1,6 @@
 ---
 name: "incident-response-lifecycle"
-description: "Run incidents through prepare → detect/analyse → contain/eradicate/recover → learn."
+description: "Run incidents through prepare → detect/analyse → contain/eradicate/recover → learn. Use when a breach, malware, leaked key or suspicious activity is suspected, or to write a response plan. For outages use production-health-ownership."
 license: "MIT"
 ---
 

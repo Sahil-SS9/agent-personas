@@ -1,9 +1,12 @@
 {
   "skill": "policy-to-control-decomposition",
   "release_version": "0.3.0",
-  "release_skill_sha256": "10e504bd74a312d8da92ab1dd629bb65c801941320a9b984800697467f87f0f6",
+  "release_skill_sha256": "499b99b79ce510f6b8dd2bfce147f8b5eac0dacbef871614d64298fabdd1d377",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

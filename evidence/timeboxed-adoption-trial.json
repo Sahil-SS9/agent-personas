@@ -1,8 +1,11 @@
 {
   "skill": "timeboxed-adoption-trial",
   "release_version": "0.3.0",
-  "release_skill_sha256": "c301446a6fe84e83eaa9cba766687b8db006a439cbf3ea101f4afd15ffaca3a0",
+  "release_skill_sha256": "feb7e6bef891de6776eb892aa319d698a049195fc5d5b82ccdf0fab634948e4b",
   "source_skill_sha256": "b9385774b59bde8161ea46914047f5451525abc56c382c91731e192360619e67",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

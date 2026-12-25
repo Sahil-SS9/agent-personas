@@ -1,6 +1,6 @@
 ---
 name: "journey-map-persona-artefacts"
-description: "Build journey maps and personas grounded in evidence, used for decisions."
+description: "Build journey maps and personas grounded in evidence, used for decisions. Use when asked for a customer journey map or user persona."
 license: "MIT"
 ---
 

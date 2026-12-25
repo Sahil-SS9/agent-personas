@@ -1,6 +1,6 @@
 ---
 name: "purposeful-motion"
-description: "Use motion to orient, explain and confirm — within reduced-motion constraints."
+description: "Use motion to orient, explain and confirm — within reduced-motion constraints. Use when adding or reviewing animation, transitions or scroll effects."
 license: "MIT"
 ---
 

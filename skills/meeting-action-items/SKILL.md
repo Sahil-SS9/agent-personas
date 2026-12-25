@@ -1,6 +1,6 @@
 ---
 name: "meeting-action-items"
-description: "Turn meeting notes into cited decisions, owners, tickets."
+description: "Turn meeting notes into cited decisions, owners, tickets. Use when given a transcript or notes and asked for actions, decisions or a follow-up."
 license: "MIT"
 ---
 # Meeting Action Items

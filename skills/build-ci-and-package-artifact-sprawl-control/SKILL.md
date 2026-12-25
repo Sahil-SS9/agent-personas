@@ -1,6 +1,6 @@
 ---
 name: "build-ci-and-package-artifact-sprawl-control"
-description: "Control generated artifacts from builds, CI runs and package managers — the largest and fastest-growing source of reclaimable space."
+description: "Control generated artifacts from builds, CI runs and package managers — the largest and fastest-growing source of reclaimable space. Use when node_modules, build output, caches, containers or CI artefacts are eating disk space."
 license: "MIT"
 ---
 

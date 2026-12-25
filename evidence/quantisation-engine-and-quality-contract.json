@@ -1,15 +1,16 @@
 {
- "skill": "quantisation-engine-and-quality-contract",
- "release_version": "0.10.0-draft",
- "release_skill_sha256": "e074b72e2f176c148691f405cb6c2ac5265def3a5d6c996de98cb6ab8ec67803",
- "source_skill_sha256": null,
- "author_credit": "Sahil Saghir",
- "provenance": "authored-for-release",
- "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
- "behavioural_evidence": "none",
- "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
- "scope_notes": [
-  "No behavioural evidence: instruction text only.",
-  "No universal model or harness performance claim."
- ]
+  "skill": "quantisation-engine-and-quality-contract",
+  "release_version": "0.10.0-draft",
+  "release_skill_sha256": "46bf5aced11ac3772c053d055de75547e4fbb68bb91e7cf84b858d0600a217fc",
+  "source_skill_sha256": null,
+  "author_credit": "Sahil Saghir",
+  "provenance": "authored-for-release",
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "behavioural_evidence": "none",
+  "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
+  "scope_notes": [
+    "No behavioural evidence: instruction text only.",
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

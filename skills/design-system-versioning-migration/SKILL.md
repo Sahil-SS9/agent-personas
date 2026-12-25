@@ -1,6 +1,6 @@
 ---
 name: "design-system-versioning-migration"
-description: "Version, release and migrate the system without breaking consumers."
+description: "Version, release and migrate the system without breaking consumers. Use when renaming, deprecating or removing a token or component that others already use."
 license: "MIT"
 ---
 

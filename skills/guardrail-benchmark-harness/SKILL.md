@@ -1,6 +1,6 @@
 ---
 name: "guardrail-benchmark-harness"
-description: "Build the benchmark that can fail a rail: adversarial surfaces, trajectory-level checks, and claim discipline that penalises fabricated coverage."
+description: "Build the benchmark that can fail a rail: adversarial surfaces, trajectory-level checks, and claim discipline that penalises fabricated coverage. Use when comparing guardrails or testing one before and after a change."
 license: "MIT"
 ---
 

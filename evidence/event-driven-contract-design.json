@@ -1,11 +1,12 @@
 {
   "skill": "event-driven-contract-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "d017ef3d89cd7d6a75b24efb5bf30da6c6c0f61d486ed96ecb6c91542dafd282",
+  "release_skill_sha256": "da4c45ca5fcc8f034a4e988d18945449a4e367678ea1cb93997542bbc74b7ea0",
   "source_skill_sha256": "6a7f9cd9e9d069dc4cc2b3595f1a1c808c8eed28d4ea915ed65a0dd4df8fb404",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

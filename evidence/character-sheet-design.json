@@ -1,7 +1,7 @@
 {
   "skill": "character-sheet-design",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "6a8e58c392f782f12234b6d47b3744a5a7f7c515f51c487dfbdebbba580af30b",
+  "release_skill_sha256": "0fb5b53e1a30ddcbc0d644158808f55f12b8a31dfaa525da4775daf1e08010dc",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

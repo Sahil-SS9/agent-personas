@@ -1,6 +1,6 @@
 ---
 name: "negotiation-batna-discipline"
-description: "Negotiate from a prepared BATNA with objective criteria and a ledger."
+description: "Negotiate from a prepared BATNA with objective criteria and a ledger. Use when haggling over a price, making an offer or answering a counter-offer."
 license: "MIT"
 ---
 

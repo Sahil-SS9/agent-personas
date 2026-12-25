@@ -1,7 +1,7 @@
 {
   "skill": "demo-scenario-design",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "1b90cb75450681737cb5f4e63c9a3def95f534af6ebf56b53a2f8e5331c51a52",
+  "release_skill_sha256": "43776a7ba92d300cfb917e3dd094ea056fc92d64aad9d5e2779d724384e3ae7e",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

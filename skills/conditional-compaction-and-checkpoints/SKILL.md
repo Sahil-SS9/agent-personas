@@ -1,6 +1,6 @@
 ---
 name: "conditional-compaction-and-checkpoints"
-description: "Compact against constraints and verify checkpoints."
+description: "Compact against constraints and verify checkpoints. Use when a long agent session must be summarised, resumed or handed over without losing decisions."
 license: "MIT"
 ---
 # Conditional Compaction and Checkpoints

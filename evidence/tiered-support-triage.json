@@ -1,7 +1,7 @@
 {
   "skill": "tiered-support-triage",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "31e64efa00b4bcd515f9d8e5c95e548a69e516b458294dfea8d8fe437b1a4480",
+  "release_skill_sha256": "e881f25914b2a2e0d5de5531fb39a927b2344fc0c4d0d5ab45506258964372f7",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

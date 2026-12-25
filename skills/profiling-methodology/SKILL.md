@@ -1,6 +1,6 @@
 ---
 name: "profiling-methodology"
-description: "Diagnose performance from measurement, not guesswork: profile, attribute, verify."
+description: "Diagnose performance from measurement, not guesswork: profile, attribute, verify. Use when something is slow and nobody knows why."
 license: "MIT"
 ---
 

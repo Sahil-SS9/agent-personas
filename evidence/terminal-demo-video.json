@@ -1,7 +1,7 @@
 {
   "skill": "terminal-demo-video",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "c37716ac6798538da7f6f2eb26a92a0b09b1b1e9af9ed0e1c130fb30e165459b",
+  "release_skill_sha256": "405182d7cd52f0ea0fdb0a3e171663459b53026621ae1e5f9a7c52c129fd8ace",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

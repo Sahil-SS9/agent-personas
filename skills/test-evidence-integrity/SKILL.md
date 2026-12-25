@@ -1,6 +1,6 @@
 ---
 name: "test-evidence-integrity"
-description: "Produce trustworthy test and release evidence without hidden gaps."
+description: "Produce trustworthy test and release evidence without hidden gaps. Use when test results decide whether a bug is fixed, a change can merge or a release can ship."
 license: "MIT"
 ---
 # Test Evidence Integrity

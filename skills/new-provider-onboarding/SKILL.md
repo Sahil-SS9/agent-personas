@@ -1,6 +1,6 @@
 ---
 name: "new-provider-onboarding"
-description: "Bring a new route into use safely: limit exposure, verify behaviour in place, and confirm the terms you graded still hold once you are a customer."
+description: "Bring a new route into use safely: limit exposure, verify behaviour in place, and confirm the terms you graded still hold once you are a customer. Use when starting to send real traffic to a newly chosen provider."
 license: "MIT"
 ---
 

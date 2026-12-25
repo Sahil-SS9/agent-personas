@@ -1,6 +1,6 @@
 ---
 name: "toil-elimination-sequence"
-description: "Measure toil, then eliminate, simplify, and only then automate — with evidence at each step."
+description: "Measure toil, then eliminate, simplify, and only then automate — with evidence at each step. Use when asked to automate a repetitive task, before writing any script."
 license: "MIT"
 ---
 

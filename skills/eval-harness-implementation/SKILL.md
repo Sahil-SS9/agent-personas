@@ -1,6 +1,6 @@
 ---
 name: "eval-harness-implementation"
-description: "Build reproducible evaluation harnesses that produce trustworthy, comparable results."
+description: "Build reproducible evaluation harnesses that produce trustworthy, comparable results. Use when building an automated test suite or benchmark runner for AI output."
 license: "MIT"
 ---
 

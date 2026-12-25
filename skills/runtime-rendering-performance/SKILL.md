@@ -1,6 +1,6 @@
 ---
 name: "runtime-rendering-performance"
-description: "Fix runtime performance: rendering, main-thread work, and memory."
+description: "Fix runtime performance: rendering, main-thread work, and memory. Use when scrolling, typing or animation stutters, or a page uses more and more memory."
 license: "MIT"
 ---
 

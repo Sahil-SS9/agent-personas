@@ -1,9 +1,12 @@
 {
   "skill": "provider-brief-authoring",
   "release_version": "0.3.0",
-  "release_skill_sha256": "624741597709dc57741c4d071a76771a543a37d0f1d798c0c8f787838f1314df",
+  "release_skill_sha256": "7ec46ddee32a89b1db1f8ed001f99bbf9b231017088c481a39a2470113533767",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

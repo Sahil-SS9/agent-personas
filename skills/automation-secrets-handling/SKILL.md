@@ -1,6 +1,6 @@
 ---
 name: "automation-secrets-handling"
-description: "Handle credentials in automations safely: no plaintext, least privilege, rotation."
+description: "Handle credentials in automations safely: no plaintext, least privilege, rotation. Use when a script or pipeline needs an API key, token or password."
 license: "MIT"
 ---
 

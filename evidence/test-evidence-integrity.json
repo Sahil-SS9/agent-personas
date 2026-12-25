@@ -1,7 +1,7 @@
 {
   "skill": "test-evidence-integrity",
   "release_version": "0.9.0",
-  "release_skill_sha256": "897e171c064b2de2c2d7e0d52d21fab4ae5d1ca0880ee0453082b0124e0ca2af",
+  "release_skill_sha256": "a57c4c18e5f7d63f89c7c54d05250bb5366f8b9f2cf990c6c9ec2ecdc05d406d",
   "source_skill_sha256": "ba100921d96fb610d505580fa5b4b74724d760c71c647e7fa8bcad1e83f6c48b",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 0,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

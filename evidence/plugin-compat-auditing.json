@@ -1,7 +1,7 @@
 {
   "skill": "plugin-compat-auditing",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "107d327740820e46ecf8f4580bf6ef10dd147058342f3739eb800eb5a74362ab",
+  "release_skill_sha256": "b4c769645a0da8d10b3d8e03273e5d483657e6e79a15858475ba6f521e275867",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "story-slicing"
-description: "Split features into thin, vertical, INVEST-shaped stories that deliver value."
+description: "Split features into thin, vertical, INVEST-shaped stories that deliver value. Use when a story or epic is too big, or needs acceptance criteria."
 license: "MIT"
 ---
 # Story Slicing

@@ -1,7 +1,7 @@
 {
   "skill": "linked-knowledge-maintenance",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "64c32301a52ad6731d3e7716975673e15a1d8f62a0a0c789003be514bdf61349",
+  "release_skill_sha256": "2728ccb83a679e289cca8e6440f04c9304201488e150529dcfddaa84a0c2d506",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

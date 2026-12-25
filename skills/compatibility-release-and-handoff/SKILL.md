@@ -1,6 +1,6 @@
 ---
 name: compatibility-release-and-handoff
-description: "Package compatible work with evidence and rollback."
+description: "Package compatible work with evidence and rollback. Use when a compatible rebuild is ready to hand over or release."
 version: 0.2.0
 author: Hermes
 license: MIT

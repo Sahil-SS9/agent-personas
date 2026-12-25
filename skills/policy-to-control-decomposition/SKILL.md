@@ -1,6 +1,6 @@
 ---
 name: "policy-to-control-decomposition"
-description: "Turn a written policy into enforceable controls, marking each one decidable and machine-checkable or explicitly human-only."
+description: "Turn a written policy into enforceable controls, marking each one decidable and machine-checkable or explicitly human-only. Use when a policy, standard or regulation must become something an AI system really enforces."
 license: "MIT"
 ---
 

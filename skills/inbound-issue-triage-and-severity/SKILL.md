@@ -1,6 +1,6 @@
 ---
 name: "inbound-issue-triage-and-severity"
-description: "Triage an incoming issue: find the ask, dedupe against history, classify, set severity from impact and reach, and issue a durable agent brief."
+description: "Triage an incoming issue: find the ask, spot duplicates, classify it, set severity and write a brief. Use when new GitHub or GitLab issues need sorting or a backlog needs clearing."
 license: "MIT"
 ---
 

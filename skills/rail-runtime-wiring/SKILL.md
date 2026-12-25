@@ -1,6 +1,6 @@
 ---
 name: "rail-runtime-wiring"
-description: "Wire rails into the live path so they actually run — with ordering, timeouts, telemetry and a kill switch that works."
+description: "Wire rails into the live path so they actually run — with ordering, timeouts, telemetry and a kill switch that works. Use when putting a guardrail into production, or checking that it really runs."
 license: "MIT"
 ---
 

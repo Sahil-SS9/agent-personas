@@ -1,6 +1,6 @@
 ---
 name: "schema-design-and-evolution"
-description: "Design schemas from access patterns; evolve them without breaking consumers."
+description: "Design schemas from access patterns; evolve them without breaking consumers. Use when creating or altering tables, planning a migration, or asking how to model some data."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "source-legitimacy-grading-and-leeway"
-description: "Assign a defensible verdict to a provider on weighted evidence, and apply graduated leeway so genuinely new providers are admitted provisionally rather than rejected for newness."
+description: "Grade whether an AI provider is trustworthy enough to use, treating new ones fairly. Use when asked if a provider or reseller is legitimate or safe."
 license: "MIT"
 ---
 

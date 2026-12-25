@@ -1,9 +1,12 @@
 {
   "skill": "workspace-convention-and-gitignore-hygiene",
   "release_version": "0.3.0",
-  "release_skill_sha256": "7ae3e45d51aed390e66484c7a1312324a9bdd4dd3ad6730975ba711e35260f83",
+  "release_skill_sha256": "31d47951a530fb4d00502812a451d57a9951e7064198b0a3122fb79d28975dcb",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

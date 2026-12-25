@@ -1,6 +1,6 @@
 ---
 name: "engagement-reporting-remediation"
-description: "Turn findings into a report leadership and engineers can act on."
+description: "Turn findings into a report leadership and engineers can act on. Use when writing up a penetration test or security review."
 license: "MIT"
 ---
 

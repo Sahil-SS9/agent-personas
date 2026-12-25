@@ -1,6 +1,6 @@
 ---
 name: traffic-and-api-surface-mapping
-description: "Map authorised traffic to code and requests."
+description: "Map authorised traffic to code and requests. Use when working out how an app you are authorised to inspect talks to its server."
 version: 0.2.0
 author: Hermes
 license: MIT

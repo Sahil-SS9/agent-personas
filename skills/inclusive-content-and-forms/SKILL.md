@@ -1,6 +1,6 @@
 ---
 name: "inclusive-content-and-forms"
-description: "Make content and forms work for cognitive, motor and situational limits."
+description: "Make content and forms work for cognitive, motor and situational limits. Use when writing or reviewing forms, labels, error messages, instructions or plain-language copy."
 license: "MIT"
 ---
 

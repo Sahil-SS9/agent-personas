@@ -1,6 +1,6 @@
 ---
 name: "architecture-decision-records"
-description: "Capture each irreversible decision as a superseding ADR."
+description: "Capture each irreversible decision as a superseding ADR. Use when a hard-to-reverse technical choice needs an ADR."
 license: "MIT"
 ---
 

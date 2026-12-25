@@ -1,7 +1,7 @@
 {
   "skill": "skill-authoring",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "9077ef4f934d87c163a7649c2015ce474f750f2e6761a62d7d3f0b2b8d3007d6",
+  "release_skill_sha256": "dc9bfce555bacd56385319ee1751cf8a7090f20e311854098851faafd1b9c70d",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

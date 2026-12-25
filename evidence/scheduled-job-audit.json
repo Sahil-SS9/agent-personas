@@ -1,7 +1,7 @@
 {
   "skill": "scheduled-job-audit",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "35844d70bd8cf4f56dacf199b21ac8db6b1c954c6e234353d949765139d1428a",
+  "release_skill_sha256": "f248b3794b81de1bbc653b68012e493a1c33a6f61be5536b050f6fa3d8b1ae56",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "least-privilege-capability-design"
-description: "Constrain what an agent can reach by design — capability grants, not instructions — accepting that declared permissions are documentation unless enforced."
+description: "Constrain what an agent can reach by design — capability grants, not instructions — accepting that declared permissions are documentation unless enforced. Use when deciding what tools, files, network or credentials an agent should have."
 license: "MIT"
 ---
 

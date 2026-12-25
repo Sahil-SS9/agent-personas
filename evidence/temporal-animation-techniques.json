@@ -1,7 +1,7 @@
 {
   "skill": "temporal-animation-techniques",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "4f6767dbb85d0787bd28356c85cf62aeb17a268b6b8831bba3950777892bc99c",
+  "release_skill_sha256": "66b41c586abfb753a79b23ec646effd56d1a152758d86b554e11d08a3b0646b6",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

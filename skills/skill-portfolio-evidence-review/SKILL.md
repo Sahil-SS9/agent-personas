@@ -1,6 +1,6 @@
 ---
 name: "skill-portfolio-evidence-review"
-description: "Link skill investments to demonstrated work and demand."
+description: "Link skill investments to demonstrated work and demand. Use when deciding what to learn next for work, or whether a course or certificate is worth it."
 license: "MIT"
 ---
 # Skill Portfolio Evidence Review

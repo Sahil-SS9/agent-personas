@@ -1,6 +1,6 @@
 ---
 name: "search-acquisition-audit"
-description: "Prioritise search fixes without invented forecasts."
+description: "Prioritise search fixes without invented forecasts. Use when pages are not ranking, not indexed or losing search traffic, or for an SEO audit."
 license: "MIT"
 ---
 # Search Acquisition Audit

@@ -1,6 +1,6 @@
 ---
 name: "component-library-contracts"
-description: "Specify components with states, accessibility contracts and documented APIs."
+description: "Specify components with states, accessibility contracts and documented APIs. Use when adding or changing a shared component such as a button, input or modal."
 license: "MIT"
 ---
 

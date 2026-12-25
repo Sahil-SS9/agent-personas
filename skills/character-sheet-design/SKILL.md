@@ -1,6 +1,6 @@
 ---
 name: "character-sheet-design"
-description: "Build reusable character sheets that keep generated characters on-model across images."
+description: "Build reusable character sheets that keep generated characters on-model across images. Use when the same character must look consistent across several AI images."
 license: "MIT"
 ---
 # Character Sheet Design

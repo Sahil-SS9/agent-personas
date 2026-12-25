@@ -1,6 +1,6 @@
 ---
 name: "attck-control-mapping"
-description: "Map every plausible attack tactic to a detection and a response; gaps are the work plan."
+description: "Map every plausible attack tactic to a detection and a response; gaps are the work plan. Use when asked what attacks you can and cannot detect, or to map defences to ATT&CK."
 license: "MIT"
 ---
 

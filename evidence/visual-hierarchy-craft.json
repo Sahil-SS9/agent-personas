@@ -1,8 +1,11 @@
 {
   "skill": "visual-hierarchy-craft",
   "release_version": "0.3.0",
-  "release_skill_sha256": "a82603bb1cd58bba09735d4b199cbd1bd97d970e3f3ad15d74df047925b05beb",
+  "release_skill_sha256": "1d074f4523aca4bcc96b156614e44ba9cd0ebc34a3674f76a2826c4806e99a95",
   "source_skill_sha256": "2ed4f2448dde9c1978dc4c117cc3c4650ad376331c3dcb10e69c7e5046f962dc",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

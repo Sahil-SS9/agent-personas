@@ -1,9 +1,12 @@
 {
   "skill": "decision-model-monitoring-cost-and-drift",
   "release_version": "0.3.0",
-  "release_skill_sha256": "351b4d771973a9b5ae84ab7c21a98958bc39dd6ec7af080978cda66dd3955fc7",
+  "release_skill_sha256": "a2d60ce06c95176ff1181ec3335a2f3ffed04453cab4f5594036068044353eee",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

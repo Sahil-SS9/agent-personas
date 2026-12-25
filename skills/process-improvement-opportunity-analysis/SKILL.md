@@ -1,6 +1,6 @@
 ---
 name: "process-improvement-opportunity-analysis"
-description: "Analyse as-is maps for handoffs, rework, waits, duplicate entry, control gaps and policy-practice deviations, then build an evidence-linked opportunity register and to-be options without inventing benefits."
+description: "Analyse a current process for handoffs, rework, waits, duplicate entry and control gaps, and build an evidenced list of improvements. Use when asked how to improve, speed up or fix a process."
 license: "MIT"
 ---
 

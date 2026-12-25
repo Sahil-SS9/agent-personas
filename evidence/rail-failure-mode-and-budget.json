@@ -1,9 +1,12 @@
 {
   "skill": "rail-failure-mode-and-budget",
   "release_version": "0.3.0",
-  "release_skill_sha256": "fbad6e3ea07ec4c8a97fcb2b39550f9bac30928684f034c146db7b81aa0654a8",
+  "release_skill_sha256": "27960f282c26ecec8ac71032704d57ad0a091be3eda51b98b74761ceb3e0c139",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "cost-modelling-for-system-design"
-description: "Model what a design costs to run and to change: unit cost per request, user or tenant, dominant drivers such as compute, storage, egress, third-party and model calls, and the first levers, without letting cost become the only goal."
+description: "Model what a design costs to run per request, user or tenant, and find the main drivers. Use when asked what a system will cost, or how to reduce its cloud or model bill."
 license: "MIT"
 ---
 

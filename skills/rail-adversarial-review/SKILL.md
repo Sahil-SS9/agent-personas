@@ -1,6 +1,6 @@
 ---
 name: "rail-adversarial-review"
-description: "Attack the rails themselves: verify the verifier, and produce rail-breach findings rather than exploit reports."
+description: "Attack the rails themselves: verify the verifier, and produce rail-breach findings rather than exploit reports. Use when red-teaming a guardrail you own or are authorised to test."
 license: "MIT"
 ---
 

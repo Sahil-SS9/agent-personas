@@ -1,8 +1,11 @@
 {
   "skill": "design-system-versioning-migration",
   "release_version": "0.3.0",
-  "release_skill_sha256": "2b2fe3f9f5a3cb9571b464634a09f0056f9a302581d106cd29d6a8bb0143dcfc",
+  "release_skill_sha256": "f222ff69b38cbb91f58b8881befecc1059f6ccad9c3b8bc4faceeda33e861e33",
   "source_skill_sha256": "d5ad2d9d0ff7cf72b5418b28d21df1e58c061752202743b3923051b5fce13eac",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "fail-open-gate-and-band-policy"
-description: "Integrate a decision model as a fail-open pre-filter with explicit threshold bands, telemetry and a single rollback switch."
+description: "Integrate a decision model as a fail-open pre-filter with explicit threshold bands, telemetry and a single rollback switch. Use when adding a cheap classifier in front of a slower or costlier step."
 license: "MIT"
 ---
 

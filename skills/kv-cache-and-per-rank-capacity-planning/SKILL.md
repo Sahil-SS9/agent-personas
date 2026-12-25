@@ -1,6 +1,6 @@
 ---
 name: kv-cache-and-per-rank-capacity-planning
-description: "Budget weights, KV and headroom for every rank."
+description: "Budget weights, KV and headroom for every rank. Use when asked if a model and its context will fit across GPUs."
 license: "MIT"
 ---
 # KV Cache and Per-Rank Capacity Planning

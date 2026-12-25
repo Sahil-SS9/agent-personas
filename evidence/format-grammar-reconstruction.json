@@ -3,5 +3,9 @@
   "release_version": "0.6.0-draft",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Benchmarked 19/10/26: two hand-authored decision cases scored deterministically (scorer 2.3.0) against a baseline without the skill, one trial per arm on a frontier model in isolated no-tool sessions: case 1 4/4 without -> 4/4 with; case 2 2/4 without -> 3/4 with. Results at full marks in both arms are ceiling ties, not proof the skill adds nothing; single trials support no consistency claim.",
-  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced."
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "release_skill_sha256": "b1ad70894bc28ea5de021203d3614413a670498a062346d9336f53b098222a9e",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

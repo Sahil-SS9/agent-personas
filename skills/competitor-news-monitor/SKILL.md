@@ -1,12 +1,12 @@
 ---
 name: "competitor-news-monitor"
-description: "Watch named companies for material news; cited digests."
+description: "Watch named companies for material news; cited digests. Use when tracking what specific companies launch, change or announce. For a whole field use landscape-monitoring."
 license: "MIT"
 ---
 # Competitor News Monitor
 
 ## When to use
-Watch named companies for material news; cited digests.
+When tracking what specific companies launch, change or announce. For a whole field use landscape-monitoring.
 
 ## Method
 1. Define competitors, topics, materiality criteria and reporting interval with the user. Monitoring setup is separate from authority to create schedules.

@@ -1,11 +1,12 @@
 {
   "skill": "journey-map-persona-artefacts",
   "release_version": "0.3.0",
-  "release_skill_sha256": "9aac01e6efba9de892adbf5b45407ddaebeb69bf8469a2ab363b05127db147f4",
+  "release_skill_sha256": "2d7760aa80e3c7d72d6c4b3e854035f5d124636e4d8a641cbaa8e9cab4a0db24",
   "source_skill_sha256": "7bd8845f3e833d1605ae2594cf9024e52760a5d6d62f41b461a533aaf36394c7",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

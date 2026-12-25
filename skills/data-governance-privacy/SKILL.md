@@ -1,6 +1,6 @@
 ---
 name: "data-governance-privacy"
-description: "Govern data for privacy, lineage and compliance: classify, minimise, trace."
+description: "Govern data for privacy, lineage and compliance: classify, minimise, trace. Use when data includes personal details, or for retention, deletion, access or lineage questions."
 license: "MIT"
 ---
 

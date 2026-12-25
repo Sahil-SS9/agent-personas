@@ -1,12 +1,12 @@
 ---
 name: "image-generation-workflow"
-description: "Generate and inspect images using an available authorised tool."
+description: "Generate and inspect images using an available authorised tool. Use when asked to create or edit a picture. If ComfyUI is named, use comfyui."
 license: "MIT"
 ---
 # Image Generation Workflow
 
 ## When to use
-Generate and inspect images using an available authorised tool.
+When asked to create or edit a picture. If ComfyUI is named, use comfyui.
 
 ## Method
 1. Confirm subject, composition, visual direction, intended use, image count, rights constraints and budget before generation.

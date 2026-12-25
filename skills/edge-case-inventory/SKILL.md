@@ -1,12 +1,12 @@
 ---
 name: "edge-case-inventory"
-description: "Indexed edge-case checklists across domains; load only what the task needs."
+description: "List the edge cases that matter for a feature: empty, huge, duplicate, late, concurrent, denied. Use when asked what could go wrong or what else to test."
 license: "MIT"
 ---
 # Edge Case Inventory
 
 ## When to use
-Indexed edge-case checklists across domains; load only what the task needs.
+When asked what could go wrong or what else to test.
 
 ## Method
 1. Map the operation’s input space, state transitions, external dependencies and side effects before enumerating edge cases.

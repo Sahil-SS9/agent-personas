@@ -1,6 +1,6 @@
 ---
 name: "aria-semantic-authoring"
-description: "Build accessible UI from semantic HTML first, ARIA only where needed."
+description: "Build accessible UI from semantic HTML first, ARIA only where needed. Use when building buttons, menus, tabs, dialogs or other custom widgets, or fixing ARIA errors."
 license: "MIT"
 ---
 

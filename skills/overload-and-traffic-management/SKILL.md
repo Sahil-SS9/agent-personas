@@ -1,6 +1,6 @@
 ---
 name: "overload-and-traffic-management"
-description: "Keep the system useful under load and partial failure: timeouts from latency percentiles, single-layer retries with backoff, jitter and budgets, idempotency, deadlines, rate limits, admission control, load shedding and metastable-failure avoidance."
+description: "Keep a system useful under overload with timeouts, retry budgets, rate limits, admission control and load shedding. Use when traffic spikes, retries pile up or one slow service drags down others."
 license: "MIT"
 ---
 

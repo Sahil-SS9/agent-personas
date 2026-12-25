@@ -1,6 +1,6 @@
 ---
 name: parity-and-differential-verification
-description: "Measure behavioural parity with safe fixtures."
+description: "Measure behavioural parity with safe fixtures. Use when checking that a rebuild behaves the same as the original."
 version: 0.2.0
 author: Hermes
 license: MIT

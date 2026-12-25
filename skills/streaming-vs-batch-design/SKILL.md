@@ -1,6 +1,6 @@
 ---
 name: "streaming-vs-batch-design"
-description: "Choose streaming or batch by latency need, and design each correctly."
+description: "Choose streaming or batch by latency need, and design each correctly. Use when asked whether data needs to be real time, or designing a stream or batch job."
 license: "MIT"
 ---
 

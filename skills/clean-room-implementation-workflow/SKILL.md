@@ -1,6 +1,6 @@
 ---
 name: clean-room-implementation-workflow
-description: "Build compatibility slices from a reviewed specification."
+description: "Build compatibility slices from a reviewed specification. Use when coding a compatible replacement from an approved specification."
 version: 0.2.0
 author: Hermes
 license: MIT

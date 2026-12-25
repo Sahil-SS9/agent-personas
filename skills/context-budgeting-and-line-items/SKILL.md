@@ -1,6 +1,6 @@
 ---
 name: "context-budgeting-and-line-items"
-description: "Budget context from measured task needs."
+description: "Budget context from measured task needs. Use when an agent runs out of context, slows down or gets worse as prompts and tools grow."
 license: "MIT"
 ---
 # Context Budgeting and Line Items

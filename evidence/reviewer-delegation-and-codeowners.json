@@ -1,9 +1,12 @@
 {
   "skill": "reviewer-delegation-and-codeowners",
   "release_version": "0.3.0",
-  "release_skill_sha256": "22fb00e016dc68ff6e832dd27f81c53769a774307c944e807dd819ce9fca31be",
+  "release_skill_sha256": "625732c05c0945f7cf58e78f2850aef3f6dcc0116bd13e0e9b57b2cb60817e9d",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

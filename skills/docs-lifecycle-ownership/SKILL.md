@@ -1,6 +1,6 @@
 ---
 name: "docs-lifecycle-ownership"
-description: "Own docs as living artefacts: owners, review dates, doc-code co-diffs."
+description: "Own docs as living artefacts: owners, review dates, doc-code co-diffs. Use when documentation is out of date, or nobody owns it."
 license: "MIT"
 ---
 

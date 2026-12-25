@@ -1,9 +1,12 @@
 {
   "skill": "model-attestation-probing",
   "release_version": "0.3.0",
-  "release_skill_sha256": "83df276144307d289ef5a153158c8c3cb674f61c0de35a69fefdff215165151a",
+  "release_skill_sha256": "29a86de4081ce85a8d7e271b523d029e6c682d6920de446de88bd57a4ed23b88",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

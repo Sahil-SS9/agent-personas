@@ -1,6 +1,6 @@
 ---
 name: "requirement-spec-matching"
-description: "Match purchases to real requirements so the cheapest fit wins, not the cheapest item."
+description: "Match purchases to real requirements so the cheapest fit wins, not the cheapest item. Use when unsure which model or spec to buy, or whether a cheaper item will do."
 license: "MIT"
 ---
 

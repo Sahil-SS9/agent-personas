@@ -1,8 +1,11 @@
 {
   "skill": "control-hygiene-basics",
   "release_version": "0.3.0",
-  "release_skill_sha256": "b6406448d9bed77272110869742850bf5667d345f4727033a1dbfb65a72174a9",
+  "release_skill_sha256": "0fe2096153d9d8a0f10a99dd90c37260cd9ff874aa1beba79e62c61611024231",
   "source_skill_sha256": "769729b0d7afe8b3dcd8dfdad3b386908e6d9cc3fbcc35e2aad9094ca3257576",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

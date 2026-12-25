@@ -1,6 +1,6 @@
 ---
 name: pressure-aware-inference-policy
-description: "Shed inference load within explicit user limits."
+description: "Shed inference load within explicit user limits. Use when a local model must give way to other programs using the GPU or memory."
 license: "MIT"
 ---
 # Pressure-Aware Inference Policy

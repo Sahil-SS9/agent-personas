@@ -1,6 +1,6 @@
 ---
 name: "automated-a11y-ci"
-description: "Wire automated accessibility checks into CI to catch regressions early."
+description: "Wire automated accessibility checks into CI to catch regressions early. Use when adding axe, Lighthouse or similar checks to a pipeline. For a full audit use wcag-conformance-audit."
 license: "MIT"
 ---
 

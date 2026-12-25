@@ -1,8 +1,11 @@
 {
   "skill": "backend-api-latency",
   "release_version": "0.3.0",
-  "release_skill_sha256": "744a6d835a50d4780a08a6627e8e4e91aa67bddbbb15e22ec4fd0c2c8c9ae299",
+  "release_skill_sha256": "650a354d274e409462e102d9bb585b7926a2c6e7ad4544c85f278e16f46d30e5",
   "source_skill_sha256": "7e8e4dde34358741dd925d325736759beef64b0a2e9b8f8fd45c3427220e17e3",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

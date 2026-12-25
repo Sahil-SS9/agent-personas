@@ -1,6 +1,6 @@
 ---
 name: "replication-and-consistency-design"
-description: "Decide replication topology, quorums and the consistency model per operation, and keep multi-entity changes correct without distributed transactions, using outbox, sagas and idempotent receivers."
+description: "Choose replication and consistency per operation, and keep multi-step changes correct with outbox, sagas and idempotency. Use when data must survive failures or stay in step across services or regions."
 license: "MIT"
 ---
 

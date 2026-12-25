@@ -1,6 +1,6 @@
 ---
 name: "docset-information-architecture"
-description: "Structure documentation sets so readers find and follow what they need."
+description: "Structure documentation sets so readers find and follow what they need. Use when people cannot find things in the documentation, or a docs site needs restructuring."
 license: "MIT"
 ---
 

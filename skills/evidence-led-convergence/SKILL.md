@@ -1,12 +1,12 @@
 ---
 name: "evidence-led-convergence"
-description: "Drive forks and migrations to mergeable or scrap verdicts."
+description: "Drive forks and migrations to mergeable or scrap verdicts. Use when a long-running fork or branch must be merged or dropped."
 license: "MIT"
 ---
 # Evidence Led Convergence
 
 ## When to use
-Drive forks and migrations to mergeable or scrap verdicts.
+When a long-running fork or branch must be merged or dropped.
 
 ## Method
 1. Inventory competing implementations, branches, dependencies and user-approved behaviour before deciding what to merge or discard.

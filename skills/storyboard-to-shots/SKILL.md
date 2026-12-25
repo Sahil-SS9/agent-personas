@@ -1,6 +1,6 @@
 ---
 name: "storyboard-to-shots"
-description: "Convert a story or script into sequential storyboard panels with generation-ready prompts."
+description: "Convert a story or script into sequential storyboard panels with generation-ready prompts. Use when turning a script or story into comic panels or a storyboard. For video clips use multi-shot-storytelling."
 license: "MIT"
 ---
 # Storyboard to Shots

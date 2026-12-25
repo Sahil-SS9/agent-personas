@@ -1,6 +1,6 @@
 ---
 name: "control-hygiene-basics"
-description: "Enforce the boring fundamentals that stop most real attacks."
+description: "Enforce the boring fundamentals that stop most real attacks. Use when asked where to start with security, or to check patching, MFA, access and backups."
 license: "MIT"
 ---
 

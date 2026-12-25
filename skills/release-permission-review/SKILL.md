@@ -1,6 +1,6 @@
 ---
 name: "release-permission-review"
-description: "Review changed build, publishing and deployment policies: who may release, what a change authorises, and the approval that separates testing from releasing."
+description: "Review changed build, publishing and deployment policies: who may release, what a change authorises, and the approval that separates testing from releasing. Use when a change touches workflow permissions, deploy roles, publish tokens or environment approvals."
 license: "MIT"
 ---
 

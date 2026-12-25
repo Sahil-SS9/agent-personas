@@ -1,6 +1,6 @@
 ---
 name: "ai-systems-agent-and-tool-safety"
-description: "AI and LLM systems: design agents and tool use safely: read versus write tools, least privilege, approval gates for irreversible actions, step, token, time and spend budgets, prompt-injection containment and output handling."
+description: "AI systems: design agents that act safely, with least privilege, approvals, budgets and injection containment. Use when an agent will send, pay, delete or change things."
 license: "MIT"
 ---
 

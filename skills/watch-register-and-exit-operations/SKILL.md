@@ -1,6 +1,6 @@
 ---
 name: "watch-register-and-exit-operations"
-description: "Run the watch register and execute clean exits: track every route, spot decay early, and leave without losing data or breaking a dependency."
+description: "Run the watch register and execute clean exits: track every route, spot decay early, and leave without losing data or breaking a dependency. Use when tracking providers you rely on, or leaving one safely."
 license: "MIT"
 ---
 

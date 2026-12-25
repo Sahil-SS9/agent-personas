@@ -1,9 +1,12 @@
 {
   "skill": "llm-call-displacement-audit",
   "release_version": "0.3.0",
-  "release_skill_sha256": "f3abeca1a130a2996013d61a792c37b4a74b4da048cadd4a4816dbe941614c90",
+  "release_skill_sha256": "3079f7aba08a6e3b836b227bdde503e9cfef4526cee4250b5b10158f30bd2fdc",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

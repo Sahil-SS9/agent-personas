@@ -1,6 +1,6 @@
 ---
 name: "lyric-aligned-video-planning"
-description: "Plan music videos with WhisperX forced alignment driving shot changes at word level."
+description: "Plan music videos with WhisperX forced alignment driving shot changes at word level. Use when making a music video whose cuts must match the words."
 license: "MIT"
 ---
 # Lyric-Aligned Video Planning

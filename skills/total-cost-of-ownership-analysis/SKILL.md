@@ -1,6 +1,6 @@
 ---
 name: "total-cost-of-ownership-analysis"
-description: "Evaluate tools on total cost of ownership, not sticker price."
+description: "Evaluate tools on total cost of ownership, not sticker price. Use when comparing software, or build versus buy, on cost."
 license: "MIT"
 ---
 

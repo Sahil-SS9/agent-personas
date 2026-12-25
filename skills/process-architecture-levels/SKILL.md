@@ -1,6 +1,6 @@
 ---
 name: "process-architecture-levels"
-description: "Organise process knowledge into a Level 1 to 4 hierarchy, decide which levels the evidence supports, and keep every child map traceable to its parent with consistent naming and numbering."
+description: "Organise processes into a Level 1 to 4 hierarchy with consistent names and numbers, each child traceable to its parent. Use when mapping a whole department or business, or deciding how deep to map."
 license: "MIT"
 ---
 

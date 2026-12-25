@@ -1,7 +1,7 @@
 {
   "skill": "prd-authoring",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "7712253ef2f8f5b1da9ca79f7525a12c41c2743a1ab256c05a73e6ebf5d35b57",
+  "release_skill_sha256": "7f07e494dc5f6aba6377f9b079f3ccb75e99bb4d869cc59fb2d8c90edb1588af",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,12 +1,12 @@
 ---
 name: "arxiv"
-description: "Search arXiv papers by keyword, author, category, or ID."
+description: "Search arXiv papers by keyword, author, category, or ID. Use when looking for research papers or preprints in science, maths or computing."
 license: "MIT"
 ---
 # Arxiv
 
 ## When to use
-Search arXiv papers by keyword, author, category, or ID.
+When looking for research papers or preprints in science, maths or computing.
 
 ## Method
 1. Translate the research question into keywords, author names and subject categories. Search the official arXiv interface or API and record the query and date.

@@ -1,6 +1,6 @@
 ---
 name: "timeboxed-adoption-trial"
-description: "Design and run the smallest reversible experiment that produces keep/kill evidence."
+description: "Design and run the smallest reversible experiment that produces keep/kill evidence. Use when trying out a tool before committing to it."
 license: "MIT"
 ---
 

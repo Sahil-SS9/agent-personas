@@ -1,12 +1,12 @@
 ---
 name: "mcp-client-setup"
-description: "MCP client: connect servers, register tools (stdio/HTTP)."
+description: "Connect MCP servers to an agent or app over stdio or HTTP. Use when adding an MCP server to a client. If it already fails, use mcp-troubleshooting."
 license: "MIT"
 ---
 # Mcp Client Setup
 
 ## When to use
-MCP client: connect servers, register tools (stdio/HTTP).
+When adding an MCP server to a client. If it already fails, use mcp-troubleshooting.
 
 ## Method
 1. Check whether the chosen agent supports the required MCP transport and protocol version. Read that client’s configuration documentation rather than copying another client’s schema.

@@ -1,6 +1,6 @@
 ---
 name: "flaky-test-manager"
-description: "Detect, quarantine and fix flaky tests using root-cause taxonomy."
+description: "Detect, quarantine and fix flaky tests using root-cause taxonomy. Use when tests pass and fail at random."
 license: "MIT"
 ---
 # Flaky Test Manager

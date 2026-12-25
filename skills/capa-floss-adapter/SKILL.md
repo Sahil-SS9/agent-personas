@@ -1,6 +1,6 @@
 ---
 name: "capa-floss-adapter"
-description: "Use capa capability rules and FLOSS string deobfuscation as triage hypothesis generators, always with manual verification."
+description: "Use capa capability rules and FLOSS string deobfuscation as triage hypothesis generators, always with manual verification. Use when quickly triaging an unknown executable for capabilities or hidden strings."
 license: "Apache-2.0"
 ---
 

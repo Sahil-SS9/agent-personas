@@ -1,6 +1,6 @@
 ---
 name: "methodology-selector"
-description: "Evaluate a project or change request and recommend the best-fit delivery approach."
+description: "Evaluate a project or change request and recommend the best-fit delivery approach. Use when choosing between agile, waterfall, Kanban, Shape Up or a mix."
 license: "MIT"
 ---
 # Methodology Selector

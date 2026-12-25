@@ -1,6 +1,6 @@
 ---
 name: "accessible-dynamic-components"
-description: "Make dynamic and JS-driven UI accessible: focus, live regions, and state."
+description: "Make dynamic and JS-driven UI accessible: focus, live regions, and state. Use when a modal, toast, menu, live update or single-page route change loses focus or is not announced."
 license: "MIT"
 ---
 

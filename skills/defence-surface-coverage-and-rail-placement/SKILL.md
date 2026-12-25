@@ -1,6 +1,6 @@
 ---
 name: "defence-surface-coverage-and-rail-placement"
-description: "Map defences against every surface an agent touches and place each rail where the harm actually occurs, not where it is easiest to add."
+description: "Map defences against every surface an agent touches and place each rail where the harm actually occurs, not where it is easiest to add. Use when deciding where to put guardrails, or checking an AI system for unprotected gaps."
 license: "MIT"
 ---
 

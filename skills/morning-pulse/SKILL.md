@@ -1,12 +1,12 @@
 ---
 name: "morning-pulse"
-description: "Summarise current commitments, blockers and priority decisions."
+description: "Summarise current commitments, blockers and priority decisions. Use when asked what needs attention today, or for a daily status."
 license: "MIT"
 ---
 # Morning Pulse
 
 ## When to use
-Summarise current commitments, blockers and priority decisions.
+When asked what needs attention today, or for a daily status.
 
 ## Method
 1. Read only the authorised project and commitment sources. Anchor the report to an explicit date and distinguish overdue items from stale records.

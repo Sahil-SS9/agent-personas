@@ -1,6 +1,6 @@
 ---
 name: "career-option-prototyping"
-description: "Test career options through small reversible experiments."
+description: "Test career options through small reversible experiments. Use when considering a career change, a new role or a side path and wanting to test it cheaply first."
 license: "MIT"
 ---
 # Career Option Prototyping

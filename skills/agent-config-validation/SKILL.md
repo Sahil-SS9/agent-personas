@@ -1,12 +1,12 @@
 ---
 name: "agent-config-validation"
-description: "Validate agent configuration against its actual runtime schema."
+description: "Validate agent configuration against its actual runtime schema. Use when an agent setting seems ignored, or before applying a configuration change."
 license: "MIT"
 ---
 # Agent Config Validation
 
 ## When to use
-Validate agent configuration against its actual runtime schema.
+When an agent setting seems ignored, or before applying a configuration change.
 
 ## Method
 1. Identify the installed runtime version and its authoritative configuration schema before inspecting values. Do not infer current support from old examples.

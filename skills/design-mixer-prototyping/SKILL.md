@@ -1,6 +1,6 @@
 ---
 name: "design-mixer-prototyping"
-description: "Give people live design-token controls on a delivered prototype: faders/knobs that retheme instantly, export cleanly, and remove without residue."
+description: "Give people live design-token controls on a delivered prototype: faders/knobs that retheme instantly, export cleanly, and remove without residue. Use when a client should be able to adjust colours, spacing or type on a prototype."
 license: "MIT"
 ---
 

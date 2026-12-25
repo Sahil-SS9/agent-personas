@@ -1,6 +1,6 @@
 ---
 name: "responsive-layout-systems"
-description: "Build layouts that adapt with fluid systems, not fixed breakpoint patches."
+description: "Build layouts that adapt with fluid systems, not fixed breakpoint patches. Use when a layout breaks on mobile, tablets, zoom or long text."
 license: "MIT"
 ---
 

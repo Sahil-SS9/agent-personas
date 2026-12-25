@@ -1,12 +1,12 @@
 ---
 name: "comfyui-workflow-management"
-description: "Manage ComfyUI workflows through verified execution."
+description: "Manage ComfyUI workflows through verified execution. Use when editing, versioning or repairing a ComfyUI workflow file. To run one use comfyui."
 license: "MIT"
 ---
 # Comfyui Workflow Management
 
 ## When to use
-Manage ComfyUI workflows through verified execution.
+When editing, versioning or repairing a ComfyUI workflow file. To run one use comfyui.
 
 ## Method
 1. Treat a workflow as versioned executable configuration with node classes, edges, model dependencies, inputs and expected outputs.

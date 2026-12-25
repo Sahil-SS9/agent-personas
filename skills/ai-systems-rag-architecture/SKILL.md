@@ -1,6 +1,6 @@
 ---
 name: "ai-systems-rag-architecture"
-description: "AI and LLM systems: design retrieval-augmented generation as a system: ingestion and indexing pipeline, permission-aware retrieval, hybrid search and reranking, context assembly, freshness, and the seven RAG failure points."
+description: "AI systems: design retrieval over documents end to end, from ingestion and permissions to search, reranking and freshness. Use when building search or a chatbot over company data. For tuning use rag-retrieval-design."
 license: "MIT"
 ---
 

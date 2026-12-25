@@ -1,6 +1,6 @@
 ---
 name: "temporal-facts-and-conflict-resolution"
-description: "Resolve changing facts with time and provenance."
+description: "Resolve changing facts with time and provenance. Use when stored memories disagree, or facts such as jobs, prices or preferences have changed."
 license: "MIT"
 ---
 # Temporal Facts and Conflict Resolution

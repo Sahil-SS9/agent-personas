@@ -1,6 +1,6 @@
 ---
 name: "system-design-document-and-review"
-description: "Write and review the system design document: the iterative design loop, required sections, diagrams, alternatives and open questions, with a template, a worked example and a completeness checker."
+description: "Write or review a system design document, with a template, worked example and completeness checker. Use when asked for a design doc or RFC, or to review one."
 license: "MIT"
 ---
 

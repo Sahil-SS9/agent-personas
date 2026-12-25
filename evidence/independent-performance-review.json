@@ -1,7 +1,7 @@
 {
   "skill": "independent-performance-review",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "87f4de598633a1ce5c2a706e0ef94880ad93ec12ac7f63a03c8574ec748bac67",
+  "release_skill_sha256": "b9aca9f84f0884ed2d6b0bef1f8e2833386d1d68da40d1a12fe67468903da200",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

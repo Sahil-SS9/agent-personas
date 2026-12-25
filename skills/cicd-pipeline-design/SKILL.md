@@ -1,6 +1,6 @@
 ---
 name: "cicd-pipeline-design"
-description: "Design CI/CD pipelines that ship safely, fast and repeatably."
+description: "Design CI/CD pipelines that ship safely, fast and repeatably. Use when setting up or speeding up build, test and deploy pipelines such as GitHub Actions."
 license: "MIT"
 ---
 

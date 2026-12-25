@@ -1,6 +1,6 @@
 ---
 name: "zdr-retention-verification"
-description: "Verify zero-data-retention and training-use claims against the actual terms, and hunt the carve-outs that quietly defeat them."
+description: "Verify zero-data-retention and training-use claims against the actual terms, and hunt the carve-outs that quietly defeat them. Use when asked if a provider stores prompts or trains on your data."
 license: "MIT"
 ---
 

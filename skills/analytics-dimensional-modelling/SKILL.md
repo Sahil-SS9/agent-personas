@@ -1,6 +1,6 @@
 ---
 name: "analytics-dimensional-modelling"
-description: "Model analytics data dimensionally: facts, dimensions, grain and slowly-changing history."
+description: "Model analytics data dimensionally: facts, dimensions, grain and slowly-changing history. Use when building reporting tables, star schemas or metrics, or tracking how attributes change over time."
 license: "MIT"
 ---
 

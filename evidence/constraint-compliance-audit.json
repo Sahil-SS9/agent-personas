@@ -1,9 +1,12 @@
 {
   "skill": "constraint-compliance-audit",
   "release_version": "0.3.0",
-  "release_skill_sha256": "0a644f7bd1884b83a8d9b1d89eb165714a2094ebd976275bffb28e288250293d",
+  "release_skill_sha256": "903be8ee35eeef464b1e876dd7c3149d65cef7d64c299f2d1ae5866a6f0ad711",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

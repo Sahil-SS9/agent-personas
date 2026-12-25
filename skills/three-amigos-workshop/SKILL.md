@@ -1,6 +1,6 @@
 ---
 name: "three-amigos-workshop"
-description: "Run 3 Amigos sessions that turn stories into example-driven acceptance criteria."
+description: "Run 3 Amigos sessions that turn stories into example-driven acceptance criteria. Use when requirements are vague or disputed before development starts."
 license: "MIT"
 ---
 # Three Amigos Workshop

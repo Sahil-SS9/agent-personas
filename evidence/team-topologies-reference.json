@@ -1,7 +1,7 @@
 {
   "skill": "team-topologies-reference",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "041e8b1e1f9617ac1b3d9af91a8903cde57efed73f90b3ad1c8c0826b108dec5",
+  "release_skill_sha256": "12bcd3cc7fafe5560c0b410273c89587aab0601b563ceda388af92ed61a7ce44",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "skill": "storyboard-to-shots",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "b2a9d3c4d0fa38dc82b3feb51536d27c288e071e10916b4302c9dcece4ba6c20",
+  "release_skill_sha256": "c7cb65983a345ee919eb8f74b13ba744a6f0e9babd2f84e530799c13c7812b39",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

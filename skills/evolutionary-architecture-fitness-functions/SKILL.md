@@ -1,6 +1,6 @@
 ---
 name: "evolutionary-architecture-fitness-functions"
-description: "Keep architecture honest over time with fitness functions and guided change."
+description: "Keep architecture honest over time with fitness functions and guided change. Use when architecture rules keep being broken and should be checked automatically."
 license: "MIT"
 ---
 

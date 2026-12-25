@@ -1,6 +1,6 @@
 ---
 name: "ecosystem-recon-and-pattern-mining"
-description: "Reconnoitre the decision-model ecosystem and deconstruct real projects into named, reusable patterns rather than a link list."
+description: "Reconnoitre the decision-model ecosystem and deconstruct real projects into named, reusable patterns rather than a link list. Use when surveying what classifier and decision-model tools already exist before building."
 license: "MIT"
 ---
 

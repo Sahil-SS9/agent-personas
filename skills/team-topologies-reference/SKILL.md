@@ -1,12 +1,12 @@
 ---
 name: "team-topologies-reference"
-description: "Apply Team Topologies concepts to improve value flow."
+description: "Apply Team Topologies concepts to improve value flow. Use when team structure or ownership is slowing delivery."
 license: "MIT"
 ---
 # Team Topologies Reference
 
 ## When to use
-Apply Team Topologies concepts to improve value flow.
+When team structure or ownership is slowing delivery.
 
 ## Method
 1. Map the value stream, team responsibilities and dependencies before redesigning an organisation or agent group.

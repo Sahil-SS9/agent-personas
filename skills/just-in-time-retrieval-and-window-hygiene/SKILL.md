@@ -1,6 +1,6 @@
 ---
 name: "just-in-time-retrieval-and-window-hygiene"
-description: "Retrieve relevant context without flooding the window."
+description: "Retrieve relevant context without flooding the window. Use when tool results, files or search dumps fill the conversation, or an agent preloads everything."
 license: "MIT"
 ---
 # Just-in-Time Retrieval and Window Hygiene

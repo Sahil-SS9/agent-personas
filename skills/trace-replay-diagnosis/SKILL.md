@@ -1,6 +1,6 @@
 ---
 name: "trace-replay-diagnosis"
-description: "Read the agent run from its trace: walk the span tree call by call, replay the failing step, and let the trace — not the summary — name the failure."
+description: "Read the agent run from its trace: walk the span tree call by call, replay the failing step, and let the trace — not the summary — name the failure. Use when an agent run failed or gave a wrong answer and you have its logs or trace."
 license: "MIT"
 ---
 # Trace-Replay Diagnosis

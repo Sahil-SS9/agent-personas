@@ -1,6 +1,6 @@
 ---
 name: "h3-prompt-crafting"
-description: "Write video-generation prompts as structured schemas; diagnose failures per field. Includes MiniMax H3 notes."
+description: "Write video-generation prompts as structured schemas; diagnose failures per field. Includes MiniMax H3 notes. Use when writing a prompt for an AI video model, or when a clip came out wrong."
 license: "MIT"
 ---
 # Schema-First Video Prompting

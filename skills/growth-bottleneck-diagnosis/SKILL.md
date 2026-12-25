@@ -1,6 +1,6 @@
 ---
 name: "growth-bottleneck-diagnosis"
-description: "Find the next growth constraint from aligned evidence."
+description: "Find the next growth constraint from aligned evidence. Use when sign-ups, conversion, retention or revenue has stalled and you need to know where."
 license: "MIT"
 ---
 # Growth Bottleneck Diagnosis

@@ -1,6 +1,6 @@
 ---
 name: "pipeline-quality-observability"
-description: "Build rerunnable, observable pipelines with data-quality gates and lineage."
+description: "Build rerunnable, observable pipelines with data-quality gates and lineage. Use when building or fixing an ETL or ELT job, a backfill, or data that arrives wrong, late or twice."
 license: "MIT"
 ---
 

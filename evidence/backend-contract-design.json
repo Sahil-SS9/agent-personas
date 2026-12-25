@@ -1,7 +1,7 @@
 {
   "skill": "backend-contract-design",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "003412853f91f4d10c7ec530ec1adc7161ed30b3108c49a5e16e086af19b199a",
+  "release_skill_sha256": "53fa726eb60c684921d7b8825a87e1679e00fe81a0a560d1d33a89a7cdf385e6",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

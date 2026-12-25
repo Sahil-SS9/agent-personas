@@ -1,7 +1,7 @@
 {
   "skill": "lyric-aligned-video-planning",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "5e673ec9a04dec6cf1dda8afa7723dddd5b5ecaeb3ba113ef57ac10777a13b9b",
+  "release_skill_sha256": "ecea01756152d47594e3f2d35ed23c95b55c1440664ce546d30b3a8651cea3b2",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "momtest-interviewing"
-description: "Interview for past behaviour and real practice, not opinions on your idea."
+description: "Interview for past behaviour and real practice, not opinions on your idea. Use when preparing customer or user interviews."
 license: "MIT"
 ---
 

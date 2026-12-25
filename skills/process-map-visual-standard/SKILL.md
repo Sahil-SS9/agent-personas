@@ -1,6 +1,6 @@
 ---
 name: "process-map-visual-standard"
-description: "Apply one visual standard to every process map: shape sizes, grid and spacing, lines and connectors, lanes, fonts, a small accessible colour palette, icons, legend and title blocks, enforced in Lucidchart and checked by script."
+description: "Apply one visual standard to process maps: sizes, spacing, lines, lanes, fonts, accessible colours, legend and titles, with a checking script. Use when maps look messy or inconsistent, or before sharing them."
 license: "MIT"
 ---
 

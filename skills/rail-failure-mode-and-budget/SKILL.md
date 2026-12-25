@@ -1,6 +1,6 @@
 ---
 name: "rail-failure-mode-and-budget"
-description: "Specify how each rail fails, and give it a false-action and latency budget so it cannot silently degrade into either a rubber stamp or a wall."
+description: "Specify how each rail fails, and give it a false-action and latency budget so it cannot silently degrade into either a rubber stamp or a wall. Use before a guardrail goes live, or when it blocks too much, too little or adds delay."
 license: "MIT"
 ---
 

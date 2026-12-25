@@ -3,5 +3,9 @@
   "release_version": "0.5.0",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Structurally authored from the 2026-10-09 designer/reverse-engineer deep research pass (source receipts digest-verified in the private study bay); behaviourally unbenchmarked \u2014 no uplift claimed.",
-  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced."
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "release_skill_sha256": "05ed12010e7d401e1fe6564ba2da276efb545542bcb8c60855127f1acedb476b",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

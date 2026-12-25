@@ -1,6 +1,6 @@
 ---
 name: "decomposition-tradeoff-analysis"
-description: "Earn every split by naming its driver and the tax it imposes."
+description: "Earn every split by naming its driver and the tax it imposes. Use when deciding on a monolith or microservices, or whether to split a service."
 license: "MIT"
 ---
 

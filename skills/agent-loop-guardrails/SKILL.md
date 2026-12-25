@@ -1,6 +1,6 @@
 ---
 name: "agent-loop-guardrails"
-description: "Wrap agent loops in deterministic gates, scoped permissions and stop rules."
+description: "Wrap agent loops in deterministic gates, scoped permissions and stop rules. Use when building an autonomous agent that must know when to stop, ask or give up."
 license: "MIT"
 ---
 

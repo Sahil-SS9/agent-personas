@@ -1,6 +1,6 @@
 ---
 name: bethesda-and-script-extender-mods
-description: "Build Bethesda Creation Engine mods: ESP/ESL plugins, Papyrus, script-extender plugins and load order."
+description: "Build Bethesda Creation Engine mods: ESP/ESL plugins, Papyrus, script-extender plugins and load order. Use for Skyrim, Fallout, Starfield and similar games."
 version: 0.1.0
 author: Hermes
 license: MIT

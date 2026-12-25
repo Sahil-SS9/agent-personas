@@ -1,7 +1,7 @@
 {
   "skill": "h3-audio-dialogue-syntax",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "61c9595143fdb81c0306da36dd8d40873b34d9c3b2ef1bf0163ff9b0f848d880",
+  "release_skill_sha256": "02c74b8ff5949e1636f1b7e59bc180dccc2b7957bd151434bc399865d96dac2c",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

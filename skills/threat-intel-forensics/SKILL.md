@@ -1,6 +1,6 @@
 ---
 name: "threat-intel-forensics"
-description: "Use threat intelligence and forensic basics to investigate and get ahead of threats."
+description: "Trace what an attacker did and how far it spread, and judge whether a threat report affects you. Use when investigating evidence after an attack is contained, or reading threat intelligence. For a live attack use incident-response-lifecycle."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "experiment-feasibility-review"
-description: "Choose a feasible and honest experiment design."
+description: "Choose a feasible and honest experiment design. Use when planning an A/B test, asking how long to run it, or whether a result is real."
 license: "MIT"
 ---
 # Experiment Feasibility Review

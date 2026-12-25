@@ -1,6 +1,6 @@
 ---
 name: "core-web-vitals-optimisation"
-description: "Diagnose and fix LCP, INP and CLS against field p75 targets."
+description: "Diagnose and fix LCP, INP and CLS against field p75 targets. Use when a website is slow to load, laggy or jumpy, or fails Core Web Vitals."
 license: "MIT"
 ---
 

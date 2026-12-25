@@ -1,6 +1,6 @@
 ---
 name: "wire-contract-conformance-and-determinism"
-description: "Verify a model or port against the wire contract it claims to implement — because most ports fail on contract details, not on model quality."
+description: "Verify a model or port against the wire contract it claims to implement — because most ports fail on contract details, not on model quality. Use when swapping in a port or self-hosted copy of a decision-model API."
 license: "MIT"
 ---
 

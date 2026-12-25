@@ -1,9 +1,12 @@
 {
   "skill": "guardrail-change-control-and-drift-monitoring",
   "release_version": "0.3.0",
-  "release_skill_sha256": "3238ddb0e5eba0400efc4155c28b14817d1a6f6792ce44335a80be02eed2ade4",
+  "release_skill_sha256": "2715aa105c4ed1adab9db708793f746242ff545a807a6516cc529358495249b4",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

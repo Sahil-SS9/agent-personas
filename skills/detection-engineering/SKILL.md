@@ -1,6 +1,6 @@
 ---
 name: "detection-engineering"
-description: "Engineer detections: log sources, high-signal rules, and tuned alerts."
+description: "Engineer detections: log sources, high-signal rules, and tuned alerts. Use when writing or tuning SIEM, Sigma or log-based alerts, or when alerts are too noisy."
 license: "MIT"
 ---
 

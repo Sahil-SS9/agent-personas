@@ -1,8 +1,11 @@
 {
   "skill": "frontend-testing",
   "release_version": "0.3.0",
-  "release_skill_sha256": "6cdf4f2cc8f82cc95e40d1daea38abf392fae587b1dda393a24bc24319f0d3b1",
+  "release_skill_sha256": "aa58c2973e3ddb8546d55db70f3792b70606e492b863df5e953d01d8e8613bc5",
   "source_skill_sha256": "253077f8d06025b2fe802c5328fbdc071d451881259852293931f3c489f6e961",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

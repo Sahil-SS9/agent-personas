@@ -1,12 +1,12 @@
 ---
 name: "wiki-automation-llm"
-description: "Automate external data ingestion into the LLM wiki."
+description: "Automatically feed outside sources into a wiki or knowledge base with sources and dates. Use when setting up recurring ingestion of articles, papers or feeds."
 license: "MIT"
 ---
 # Wiki Automation Llm
 
 ## When to use
-Automate external data ingestion into the LLM wiki.
+When setting up recurring ingestion of articles, papers or feeds.
 
 ## Method
 1. Define the authorised source corpus, destination, audience and update policy. Ingestion scope is not permission to publish the source material.

@@ -1,6 +1,6 @@
 ---
 name: "llm-call-displacement-audit"
-description: "Audit a live system for calls that should not be LLM calls — where a cheap classifier answers the same question faster and deterministically."
+description: "Audit a live system for calls that should not be LLM calls — where a cheap classifier answers the same question faster and deterministically. Use when an LLM is being paid to make simple yes/no or routing decisions."
 license: "MIT"
 ---
 

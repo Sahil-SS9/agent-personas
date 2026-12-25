@@ -1,6 +1,6 @@
 ---
 name: "code-of-conduct-enforcement"
-description: "Handle conduct problems proportionally: identify the behaviour and the standard, apply the ladder, record privately — without redistributing a code text you cannot lawfully reprint."
+description: "Handle conduct problems in proportion: name the behaviour and standard, apply the agreed steps, record privately. Use when someone reports harassment, abuse or bad-faith behaviour in a project."
 license: "MIT"
 ---
 

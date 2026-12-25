@@ -1,6 +1,6 @@
 ---
 name: "perf-regression-monitoring"
-description: "Guard performance with CI budgets, RUM alerting and perf-reviewed diffs."
+description: "Guard performance with CI budgets, RUM alerting and perf-reviewed diffs. Use when a site got slower after a release, or to catch that automatically."
 license: "MIT"
 ---
 

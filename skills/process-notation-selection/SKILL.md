@@ -1,6 +1,6 @@
 ---
 name: "process-notation-selection"
-description: "Choose and draw the right non-BPMN map for the question: value-chain landscape, SIPOC, flowchart, cross-functional swimlane, value stream map, or diagrams-as-code, without mixing notations."
+description: "Choose and draw the right non-BPMN map: value chain, SIPOC, flowchart, swimlane, value stream map or diagram as code. Use when unsure which diagram suits the question, or asked for a swimlane or flowchart."
 license: "MIT"
 ---
 

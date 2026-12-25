@@ -1,12 +1,12 @@
 ---
 name: "migration-handoff-execution"
-description: "Execute migration handoffs with verified evidence safely."
+description: "Execute migration handoffs with verified evidence safely. Use when finishing a migration that someone else planned."
 license: "MIT"
 ---
 # Migration Handoff Execution
 
 ## When to use
-Execute migration handoffs with verified evidence safely.
+When finishing a migration that someone else planned.
 
 ## Method
 1. Verify the handoff’s source revision, destination, acceptance criteria, known gaps and approved cutover scope before executing commands.

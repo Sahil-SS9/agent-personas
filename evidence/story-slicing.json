@@ -1,7 +1,7 @@
 {
   "skill": "story-slicing",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "a983b75a1c9deca17531bbe408d056fa1aef29157d24fe029aa32871a2f9ff1d",
+  "release_skill_sha256": "90369f0c22890ba7612a83c42410eda40469a8439add4ae122eb12f8b656fb33",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

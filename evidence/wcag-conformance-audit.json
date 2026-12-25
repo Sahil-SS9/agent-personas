@@ -1,11 +1,12 @@
 {
   "skill": "wcag-conformance-audit",
   "release_version": "0.3.0",
-  "release_skill_sha256": "93060c4271c6e2dd02e3e2e5baa8c01d2f4dc07581df4d07204685f1b996e7ed",
+  "release_skill_sha256": "3f1001ed5368f970e585744ae1aedf8983c84b1de7f7938a3df17bfbcc307812",
   "source_skill_sha256": "32f560dbbce452d7d4b4218e393a2b39f1d0c657bd3f41f74992366cf6a938c2",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

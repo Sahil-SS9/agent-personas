@@ -1,7 +1,7 @@
 {
   "skill": "concept-development-session",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "e1e173fd457e52ac6d6d1dc1cc2d590b05169a46494a1cb5b71df1a1bda4762a",
+  "release_skill_sha256": "7f0f4efaf20301e38b6ec027464a575b2c80440b1c7bae542b1912d836801d1c",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

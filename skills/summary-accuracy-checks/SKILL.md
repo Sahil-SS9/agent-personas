@@ -1,6 +1,6 @@
 ---
 name: "summary-accuracy-checks"
-description: "Independently check a written summary, digest or handoff against its source for lost, contradicted or overstated claims."
+description: "Independently check a written summary, digest or handoff against its source for lost, contradicted or overstated claims. Use when asked if a summary is accurate or missing something."
 license: "MIT"
 ---
 

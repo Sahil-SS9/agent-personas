@@ -1,6 +1,6 @@
 ---
 name: mashup-and-cross-game-bridges
-description: "Design cross-game mashups: choose the route, write the bridge contract and build the smallest proven slice."
+description: "Design cross-game mashups: choose the route, write the bridge contract and build the smallest proven slice. Use when combining characters, items or mechanics from two games you own."
 version: 0.1.0
 author: Hermes
 license: MIT

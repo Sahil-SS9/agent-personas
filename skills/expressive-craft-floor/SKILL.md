@@ -1,6 +1,6 @@
 ---
 name: "expressive-craft-floor"
-description: "Verify built interfaces against the expressive quality floor: hierarchy, craft signals, browser-default theming and contextual refusal list."
+description: "Verify built interfaces against the expressive quality floor: hierarchy, craft signals, browser-default theming and contextual refusal list. Use when checking that a finished interface does not look like a default template."
 license: "MIT"
 ---
 

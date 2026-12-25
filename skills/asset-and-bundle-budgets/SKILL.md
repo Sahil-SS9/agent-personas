@@ -1,6 +1,6 @@
 ---
 name: "asset-and-bundle-budgets"
-description: "Enforce asset, bundle and delivery budgets; ship less by default."
+description: "Enforce asset, bundle and delivery budgets; ship less by default. Use when JavaScript, images or fonts are too large, or to stop pages growing."
 license: "MIT"
 ---
 

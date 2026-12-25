@@ -1,6 +1,6 @@
 ---
 name: "insight-to-action-synthesis"
-description: "Convert research evidence into decisions, actions and explicit unknowns."
+description: "Convert research evidence into decisions, actions and explicit unknowns. Use when interviews or tests are done and someone asks what they mean."
 license: "MIT"
 ---
 

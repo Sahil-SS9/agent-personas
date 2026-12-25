@@ -1,6 +1,6 @@
 ---
 name: "provider-discovery-and-model-sourcing"
-description: "Sweep for every route to a model — direct, aggregator, reseller, free tier, credit grant — and map a required model to the routes that serve it."
+description: "Sweep for every route to a model — direct, aggregator, reseller, free tier, credit grant — and map a required model to the routes that serve it. Use when asked where to get access to an AI model, or for a cheaper route."
 license: "MIT"
 ---
 

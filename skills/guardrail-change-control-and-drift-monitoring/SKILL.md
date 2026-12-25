@@ -1,6 +1,6 @@
 ---
 name: "guardrail-change-control-and-drift-monitoring"
-description: "Gate changes to the rail estate and watch for quiet decay once they ship: traffic drift, adaptive attackers, provider changes and silent non-compliance."
+description: "Gate changes to the rail estate and watch for quiet decay once they ship: traffic drift, adaptive attackers, provider changes and silent non-compliance. Use when changing a live guardrail, or checking that old ones still work."
 license: "MIT"
 ---
 

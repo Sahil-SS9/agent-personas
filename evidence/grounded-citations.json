@@ -1,7 +1,7 @@
 {
   "skill": "grounded-citations",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "639386648efca146b0a96c1804dbb39aaa7547beff628f3b5b15fe74c69d730d",
+  "release_skill_sha256": "ccf40ddcdfd029c0d65cb96e13e55293ad0f3d66915586c90116a7387611282f",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -78,6 +78,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,9 +1,12 @@
 {
   "skill": "classifier-candidate-benchmark",
   "release_version": "0.3.0",
-  "release_skill_sha256": "f93d9a2bfca863516a380ebd45383f97381c4cbf15562c5a01168e615c83cdd4",
+  "release_skill_sha256": "c649d35d9ca8fcd1d14ab6e494a8212cad17e0411f634a07ddc0cd01f5b03d6c",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

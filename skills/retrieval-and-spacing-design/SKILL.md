@@ -1,6 +1,6 @@
 ---
 name: "retrieval-and-spacing-design"
-description: "Build learning plans around retrieval practice and spaced intervals."
+description: "Build learning plans around retrieval practice and spaced intervals. Use when making a revision or study plan, flashcards, or asking how to remember something."
 license: "MIT"
 ---
 

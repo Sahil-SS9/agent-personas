@@ -1,12 +1,12 @@
 ---
 name: "delegation-diagnostics"
-description: "Diagnose dispatch routing failures in agent systems."
+description: "Diagnose dispatch routing failures in agent systems. Use when work goes to the wrong agent, or never arrives."
 license: "MIT"
 ---
 # Delegation Diagnostics
 
 ## When to use
-Diagnose dispatch routing failures in agent systems.
+When work goes to the wrong agent, or never arrives.
 
 ## Method
 1. Trace the full route from user request to dispatcher, selected worker, context, tools, execution and return delivery.

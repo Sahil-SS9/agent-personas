@@ -1,6 +1,6 @@
 ---
 name: "evidence-synthesis"
-description: "Synthesise multiple sources into graded, citation-carrying research findings."
+description: "Synthesise multiple sources into graded, citation-carrying research findings. Use when several sources must become one answer, briefing or literature summary."
 license: "MIT"
 ---
 # Evidence Synthesis

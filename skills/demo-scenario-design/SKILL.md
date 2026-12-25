@@ -1,6 +1,6 @@
 ---
 name: "demo-scenario-design"
-description: "Design and rehearse buyer-decision demos with show-tell-ask structure and safe environments."
+description: "Design and rehearse buyer-decision demos with show-tell-ask structure and safe environments. Use when preparing a sales or stakeholder demo. For recording one use demo-production-workflow."
 license: "MIT"
 ---
 # Demo Scenario Design

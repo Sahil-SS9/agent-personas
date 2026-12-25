@@ -1,6 +1,6 @@
 ---
 name: "automation-cost-budgeting"
-description: "Keep automations within cost and rate-limit budgets so they don't run away."
+description: "Keep automations within cost and rate-limit budgets so they don't run away. Use when an automation calls paid or rate-limited services, or a bill is climbing."
 license: "MIT"
 ---
 

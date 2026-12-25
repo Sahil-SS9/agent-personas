@@ -1,6 +1,6 @@
 ---
 name: "constraint-compliance-audit"
-description: "Prove compliance from what the system actually did — tool-call logs and side effects — because text-level compliance is undetectable and meaningless."
+description: "Prove compliance from what the system actually did — tool-call logs and side effects — because text-level compliance is undetectable and meaningless. Use when someone claims an agent followed the rules and you need proof from logs."
 license: "MIT"
 ---
 

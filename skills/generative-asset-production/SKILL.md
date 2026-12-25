@@ -1,6 +1,6 @@
 ---
 name: "generative-asset-production"
-description: "Plan, route and verify generated image and video assets for a design, matched to the generation tools the user can actually access."
+description: "Plan, route and verify generated image and video assets for a design, matched to the generation tools the user can actually access. Use when a design needs AI-made images, illustration, texture or video."
 license: "MIT"
 ---
 

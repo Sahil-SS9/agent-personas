@@ -1,6 +1,6 @@
 ---
 name: "llm-as-judge-design"
-description: "Design LLM-as-judge evaluations with calibration, bias controls and human anchoring."
+description: "Design LLM-as-judge evaluations with calibration, bias controls and human anchoring. Use when one model will grade another's answers. To check an existing judge use judge-calibration-and-tripwires."
 license: "MIT"
 ---
 

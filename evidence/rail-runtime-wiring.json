@@ -1,9 +1,12 @@
 {
   "skill": "rail-runtime-wiring",
   "release_version": "0.3.0",
-  "release_skill_sha256": "78af3ae47e4aaa108c5503009b0c5037686882f7f75e0f6740bebf2095d6bbe6",
+  "release_skill_sha256": "bfe02305b644f8580ae581056b81fcc712ebcce4a667e7c4d68f6fd7a2c45c61",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

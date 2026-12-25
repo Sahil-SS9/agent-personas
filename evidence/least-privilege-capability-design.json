@@ -1,9 +1,12 @@
 {
   "skill": "least-privilege-capability-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "eeef79d2c848eca10ffc24e7f6023e696223c04ce61b6c541d6f32d2a46e9c40",
+  "release_skill_sha256": "6f5f7f847f04e44becf63250e86bf1a2666da5fdb6d3aaa2e8697dccb5debe6c",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

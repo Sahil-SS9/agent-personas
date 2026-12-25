@@ -1,6 +1,6 @@
 ---
 name: "risk-protection-review"
-description: "Protect against catastrophic risk; review net worth and cover on a rhythm."
+description: "Protect against catastrophic risk; review net worth and cover on a rhythm. Use when asking about insurance, emergency funds or what happens if income stops."
 license: "MIT"
 ---
 

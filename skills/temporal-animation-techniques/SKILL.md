@@ -1,6 +1,6 @@
 ---
 name: "temporal-animation-techniques"
-description: "Translate traditional animation timing vocabulary into H3 temporal behaviour."
+description: "Translate traditional animation timing vocabulary into H3 temporal behaviour. Use when AI video should look hand-drawn, or move on twos or threes."
 license: "MIT"
 ---
 # Temporal Animation Techniques

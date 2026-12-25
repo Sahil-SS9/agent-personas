@@ -1,8 +1,11 @@
 {
   "skill": "agent-loop-guardrails",
   "release_version": "0.3.0",
-  "release_skill_sha256": "65ee707d357eb37a293ad7c949c1c20b3aa4ef2b5e5e831c5cd198264ad32769",
+  "release_skill_sha256": "f39dfe376043c48c4cec5f56fa0715f3609b62bc1d20bc35ea08ae6a819b6c6b",
   "source_skill_sha256": "3da13ee53652537e3f2e66dc1529b1c5faa3a4c4b06f65f7a1d778d3f3a4c3e6",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

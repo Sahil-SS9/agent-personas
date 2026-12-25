@@ -1,15 +1,16 @@
 {
- "skill": "context-budgeting-and-line-items",
- "release_version": "0.10.0-draft",
- "release_skill_sha256": "01e9ee45ae6ab7892595165b100202dc96f833be516dd7d517de884ba17d0c58",
- "source_skill_sha256": null,
- "author_credit": "Sahil Saghir",
- "provenance": "authored-for-release",
- "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
- "behavioural_evidence": "none",
- "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
- "scope_notes": [
-  "No behavioural evidence: instruction text only.",
-  "No universal model or harness performance claim."
- ]
+  "skill": "context-budgeting-and-line-items",
+  "release_version": "0.10.0-draft",
+  "release_skill_sha256": "f2fbe4b88b5bf3d8d8dec5c5def17eef6963986f1909bef2107b5baac1566a97",
+  "source_skill_sha256": null,
+  "author_credit": "Sahil Saghir",
+  "provenance": "authored-for-release",
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "behavioural_evidence": "none",
+  "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
+  "scope_notes": [
+    "No behavioural evidence: instruction text only.",
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

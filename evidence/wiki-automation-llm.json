@@ -1,7 +1,7 @@
 {
   "skill": "wiki-automation-llm",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "0ed112d12f7c0d1835d1dbe776c8903468fd87bfc8f74bfdad7a9b2525b88865",
+  "release_skill_sha256": "6c9877d02e8c51b49536d6461cce9e5cc8a05d9ebad046f7fffe3a4d65ec79fa",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

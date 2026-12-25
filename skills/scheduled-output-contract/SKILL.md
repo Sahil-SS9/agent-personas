@@ -1,12 +1,12 @@
 ---
 name: "scheduled-output-contract"
-description: "Produce concise, verifiable output from scheduled tasks."
+description: "Produce concise, verifiable output from scheduled tasks. Use when a scheduled job sends reports or alerts that are noisy, empty or unclear."
 license: "MIT"
 ---
 # Scheduled Output Contract
 
 ## When to use
-Produce concise, verifiable output from scheduled tasks.
+When a scheduled job sends reports or alerts that are noisy, empty or unclear.
 
 ## Method
 1. Define output mode and recipient before running a scheduled task: silent bookkeeping, actionable alert or human-facing digest.

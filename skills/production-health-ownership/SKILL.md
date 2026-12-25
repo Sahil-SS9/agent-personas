@@ -1,6 +1,6 @@
 ---
 name: "production-health-ownership"
-description: "Own production health: capacity, incident command, blameless postmortems."
+description: "Own production health: capacity, incident command, blameless postmortems. Use when a service is down or degraded, for on-call, capacity planning or a postmortem. For security breaches use incident-response-lifecycle."
 license: "MIT"
 ---
 

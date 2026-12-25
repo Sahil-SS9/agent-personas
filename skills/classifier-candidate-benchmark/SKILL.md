@@ -1,6 +1,6 @@
 ---
 name: "classifier-candidate-benchmark"
-description: "Run candidates through the frozen exam and report each verdict with its gates, utility, calibration, determinism and latency — including the candidates that fail."
+description: "Run candidate classifiers through one frozen test and report every verdict, including failures. Use when comparing classification models for a decision."
 license: "MIT"
 ---
 

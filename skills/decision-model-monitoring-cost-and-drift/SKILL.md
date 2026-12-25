@@ -1,6 +1,6 @@
 ---
 name: "decision-model-monitoring-cost-and-drift"
-description: "Watch a deployed decision model for drift, latency and unit economics, and treat silent quality decay as the primary failure."
+description: "Watch a deployed decision model for drift, latency and unit economics, and treat silent quality decay as the primary failure. Use when a classifier is live and you must know if it still works."
 license: "MIT"
 ---
 

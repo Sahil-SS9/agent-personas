@@ -1,6 +1,6 @@
 ---
 name: "prompt-injection-defence"
-description: "Defend agents and prompts against injection and untrusted-content attacks."
+description: "Defend agents and prompts against injection and untrusted-content attacks. Use when an agent reads web pages, emails, files or other untrusted text."
 license: "MIT"
 ---
 

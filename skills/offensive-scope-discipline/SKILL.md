@@ -1,6 +1,6 @@
 ---
 name: "offensive-scope-discipline"
-description: "Enforce scope, evidence-handling and legal boundaries through the whole engagement."
+description: "Enforce scope, evidence-handling and legal boundaries through the whole engagement. Use when starting or running any authorised security test."
 license: "MIT"
 ---
 

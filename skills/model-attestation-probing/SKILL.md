@@ -1,6 +1,6 @@
 ---
 name: "model-attestation-probing"
-description: "Test whether the service actually serves the model it claims, rather than inferring it from the catalogue."
+description: "Test whether the service actually serves the model it claims, rather than inferring it from the catalogue. Use when a provider may be serving a smaller or different model than it says."
 license: "MIT"
 ---
 

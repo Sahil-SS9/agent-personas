@@ -1,12 +1,12 @@
 ---
 name: "obsidian"
-description: "Read, search, and create notes in the Obsidian vault."
+description: "Read, search and create notes in an Obsidian vault. Use only when the user mentions Obsidian or their vault. For any other wiki or notes system use linked-knowledge-maintenance."
 license: "MIT"
 ---
 # Obsidian
 
 ## When to use
-Read, search, and create notes in the Obsidian vault.
+When the user mentions Obsidian or their vault.
 
 ## Method
 1. Identify the authorised vault and its existing folders, templates and naming rules. Read related notes before creating a new one.

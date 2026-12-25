@@ -1,6 +1,6 @@
 ---
 name: "security-binary-investigation"
-description: "Investigate binaries for security-relevant behaviour: launch chains, injection, persistence, obfuscation and qualified impact."
+description: "Investigate binaries for security-relevant behaviour: launch chains, injection, persistence, obfuscation and qualified impact. Use when asked whether a program is malicious or what a suspicious file does."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "travel-itinerary-builder"
-description: "Build paced day-by-day itineraries with anchors, backups and honest trade-offs."
+description: "Build paced day-by-day itineraries with anchors, backups and honest trade-offs. Use when asked to plan a trip day by day."
 license: "MIT"
 ---
 # Travel Itinerary Builder

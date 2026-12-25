@@ -1,6 +1,6 @@
 ---
 name: "landed-cost-sourcing"
-description: "Rank sellers by reliability tier and landed cost; geography and recourse first."
+description: "Rank sellers by reliability tier and landed cost; geography and recourse first. Use when asked where to buy something, or comparing sellers with shipping, duty and returns included."
 license: "MIT"
 ---
 

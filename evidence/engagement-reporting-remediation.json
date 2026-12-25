@@ -1,7 +1,7 @@
 {
   "skill": "engagement-reporting-remediation",
   "release_version": "0.9.0",
-  "release_skill_sha256": "810215a2d44ae00ad7600e87e33cfee2dfee34b97416e3ec5e7bb0bd9ad09733",
+  "release_skill_sha256": "d64144eaaad0c23e5544081ea528ecac3f10e173669e6801d5d76f010b54e469",
   "source_skill_sha256": "557f4375d9f49636936a0130fcf84ee27f1d0c6351a5d2ebfe90cca135720459",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 0,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

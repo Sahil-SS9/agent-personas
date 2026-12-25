@@ -1,12 +1,12 @@
 ---
 name: "grounded-citations"
-description: "Ground answers and documents in cited, verifiable sources."
+description: "Ground answers and documents in cited, verifiable sources. Use when an answer or document needs references a reader can check."
 license: "MIT"
 ---
 # Grounded Citations
 
 ## When to use
-Ground answers and documents in cited, verifiable sources.
+When an answer or document needs references a reader can check.
 
 ## Method
 1. Identify the claims that affect the decision and find primary sources for them. Open the relevant passage rather than citing search snippets.

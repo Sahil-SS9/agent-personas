@@ -1,6 +1,6 @@
 ---
 name: "mcp-integration-engineering"
-description: "Build and validate MCP/ACP integrations across protocol, logic and client layers."
+description: "Build and validate MCP/ACP integrations across protocol, logic and client layers. Use when building, testing or hardening an MCP server or connector."
 license: "MIT"
 ---
 # MCP Integration Engineering

@@ -1,6 +1,6 @@
 ---
 name: "system-security-design"
-description: "Build security into the system design: trust boundaries, identities, authorisation model, secrets, encryption, tenant isolation, abuse limits and personal data handling, with threats tied to concrete controls."
+description: "Build security into a system design: trust boundaries, identity, permissions, secrets, encryption and tenant isolation. Use when designing a new system or threat-modelling one."
 license: "MIT"
 ---
 

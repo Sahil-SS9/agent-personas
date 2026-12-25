@@ -1,11 +1,12 @@
 {
   "skill": "goal-retirement-projection",
   "release_version": "0.3.0",
-  "release_skill_sha256": "337b6bbb9785f63bb4376dee9b7ad9499b2ffc326ee756a420fb50e12b85e4ed",
+  "release_skill_sha256": "d76db703f85410ec20bd06096667f74d5343e43f933139b96b0b605bb3c07a6d",
   "source_skill_sha256": "3c260573b2005d85256dc13ed7397e1978e3dc7f08b4207fa80bf013530c90fc",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

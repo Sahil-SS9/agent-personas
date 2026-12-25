@@ -1,6 +1,6 @@
 ---
 name: "lucidchart-diagram-delivery"
-description: "Get process maps into Lucidchart by the right route: BPMN file import, CSV process-diagram import, Standard Import JSON via the API, or a connected Lucid integration. Includes page structure for L1 to L4 and drill-down links."
+description: "Get process maps into Lucidchart by the right route: BPMN file, CSV import, Standard Import JSON or a connected integration. Use when the finished diagram must be editable in Lucidchart."
 license: "MIT"
 ---
 

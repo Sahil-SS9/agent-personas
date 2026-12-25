@@ -1,7 +1,7 @@
 {
   "skill": "obsidian",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "585f354044639e3f8cc7de9f7d41bd8056f48616106f3323ee84726357412a72",
+  "release_skill_sha256": "43029bdd18170121ae3f2e76a39c0d0abf4a3d7e87cd745d30a50d301bf8963b",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

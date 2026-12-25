@@ -1,12 +1,12 @@
 ---
 name: "linked-knowledge-maintenance"
-description: "Browse, search, and update the structured knowledge."
+description: "Keep a linked knowledge base accurate: find, update, merge and connect notes. Use when adding to or tidying a wiki or knowledge base."
 license: "MIT"
 ---
 # Linked Knowledge Maintenance
 
 ## When to use
-Browse, search, and update the structured knowledge.
+When adding to or tidying a wiki or knowledge base.
 
 ## Method
 1. Use the user’s authorised knowledge store and inspect its structure before adding files or links. Avoid assuming a product-specific CLI.

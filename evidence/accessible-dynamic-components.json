@@ -1,8 +1,11 @@
 {
   "skill": "accessible-dynamic-components",
   "release_version": "0.3.0",
-  "release_skill_sha256": "783044a4c3016563aa5114e132e0981e200d986a421aeb2d5bab1dc52c4c09a6",
+  "release_skill_sha256": "56fa47423bcb3053d61a1cabaea8c3adcd35835bc958d2c5e945cf5b12c1254f",
   "source_skill_sha256": "10407b9f6a2f93e80cd6d1a2cf11c25ce889bd9adae4b498d7be8bed382c1998",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "release-notes-and-changelog"
-description: "Produce release notes a user can act on: what changed for them, breaking changes first, contributors credited beyond code."
+description: "Produce release notes a user can act on: what changed for them, breaking changes first, contributors credited beyond code. Use when preparing a release or updating a changelog."
 license: "MIT"
 ---
 

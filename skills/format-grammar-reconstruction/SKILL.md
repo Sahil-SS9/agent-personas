@@ -1,6 +1,6 @@
 ---
 name: format-grammar-reconstruction
-description: "Recover and validate a file or message grammar."
+description: "Recover and validate a file or message grammar. Use when decoding an unknown file format or message structure."
 version: 0.2.0
 author: Hermes
 license: MIT

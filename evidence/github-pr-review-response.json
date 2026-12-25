@@ -1,7 +1,7 @@
 {
   "skill": "github-pr-review-response",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "f4b63d3eabfad3ba7573b9852455f0dd96ccb81ad6cd9c2457be5e969029fd60",
+  "release_skill_sha256": "17f8f040cd295b6d95e89ab3fd343a0d0ff4560556ad79564240c7da60ccd4e1",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

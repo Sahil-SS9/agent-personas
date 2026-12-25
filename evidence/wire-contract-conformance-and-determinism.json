@@ -1,9 +1,12 @@
 {
   "skill": "wire-contract-conformance-and-determinism",
   "release_version": "0.3.0",
-  "release_skill_sha256": "10320d298fa2b561670bf520decaa5945b7e7c7067ef2c0834a43ae5bc1f7fde",
+  "release_skill_sha256": "d4d98bf95b98dd13adebd805d15d3afee563b7d0e740803c350306a110900b52",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

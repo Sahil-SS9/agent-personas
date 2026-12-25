@@ -1,12 +1,12 @@
 ---
 name: "session-librarian"
-description: "Organize sessions by prompt: find, rename, archive, prune."
+description: "Find, rename, archive or tidy past agent conversations. Use when looking for an earlier chat or cleaning up session history."
 license: "MIT"
 ---
 # Session Librarian
 
 ## When to use
-Organize sessions by prompt: find, rename, archive, prune.
+When looking for an earlier chat or cleaning up session history.
 
 ## Method
 1. Use the chosen agent’s documented session search and export interfaces. Identify the exact session by metadata and content before acting.

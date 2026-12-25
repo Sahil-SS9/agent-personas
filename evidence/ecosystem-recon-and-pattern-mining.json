@@ -1,9 +1,12 @@
 {
   "skill": "ecosystem-recon-and-pattern-mining",
   "release_version": "0.3.0",
-  "release_skill_sha256": "e1d3b196c4b91e71c7c28bd25a874bfe3682ceb116dd7e4e4dd3f5f1b2343bb2",
+  "release_skill_sha256": "708d3d26ff3312334a7439c8c181f7dd8c7080f46688fb1e11b16d998ceaa891",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

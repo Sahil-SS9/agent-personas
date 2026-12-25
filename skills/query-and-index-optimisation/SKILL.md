@@ -1,6 +1,6 @@
 ---
 name: "query-and-index-optimisation"
-description: "Optimise queries from measured plans; index by selectivity and cost."
+description: "Optimise queries from measured plans; index by selectivity and cost. Use when a database query is slow, CPU is high, or you are choosing an index."
 license: "MIT"
 ---
 

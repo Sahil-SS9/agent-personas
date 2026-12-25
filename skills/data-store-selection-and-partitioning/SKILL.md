@@ -1,6 +1,6 @@
 ---
 name: "data-store-selection-and-partitioning"
-description: "Choose data stores from access patterns, then design keys, indexes, partitioning, hot-key handling, rebalancing and retention, with the trade-offs written down."
+description: "Choose data stores from access patterns, then design keys, partitions, rebalancing and retention. Use when asked which database to use, or how to shard or scale one."
 license: "MIT"
 ---
 

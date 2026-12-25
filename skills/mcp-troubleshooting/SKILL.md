@@ -1,12 +1,12 @@
 ---
 name: "mcp-troubleshooting"
-description: "Diagnose MCP startup, transport, discovery and execution failures."
+description: "Diagnose MCP startup, transport, discovery and execution failures. Use when an MCP server will not connect, shows no tools, or errors when a tool is called."
 license: "MIT"
 ---
 # Mcp Troubleshooting
 
 ## When to use
-Diagnose MCP startup, transport, discovery and execution failures.
+When an MCP server will not connect, shows no tools, or errors when a tool is called.
 
 ## Method
 1. Establish which protocol revision each side speaks; a mismatch looks like a broken server. Then separate server process startup, transport connectivity, version errors, tool discovery, authentication and tool execution failures.

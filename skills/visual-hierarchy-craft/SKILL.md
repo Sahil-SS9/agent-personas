@@ -1,6 +1,6 @@
 ---
 name: "visual-hierarchy-craft"
-description: "Build screens with clear hierarchy, deliberate spacing and confident, context-appropriate colour."
+description: "Build screens with clear hierarchy, deliberate spacing and confident, context-appropriate colour. Use when a screen looks cluttered, flat or confusing, or needs better layout, type or colour."
 license: "MIT"
 ---
 

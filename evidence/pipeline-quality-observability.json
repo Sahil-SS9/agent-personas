@@ -1,8 +1,11 @@
 {
   "skill": "pipeline-quality-observability",
   "release_version": "0.3.0",
-  "release_skill_sha256": "7d3477acc7d07589cca2e107dcb422c1634c1fd66c08be633cabdeacb41bfa1c",
+  "release_skill_sha256": "2967b28ec3a637393df0fe1c0eabd04a75ecb856a0811a17539e22360995ad5b",
   "source_skill_sha256": "0d3ca7bc9d3737a73f2035c77aed66d7791cba50ac62d2b6308603c5acd3486a",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "skill": "feature-prioritisation",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "4212eef15a9893125ba9baf7e75c8103e6acc3f7cd34da729dcc3fe756a9006f",
+  "release_skill_sha256": "2492d81825c56f67963cf574e81a3e9be2eaa7c19e22646696fc5742ed2cc07d",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

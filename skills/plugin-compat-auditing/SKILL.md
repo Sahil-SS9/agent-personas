@@ -1,6 +1,6 @@
 ---
 name: "plugin-compat-auditing"
-description: "Audit plugin/tool surfaces for compat, permission and lifecycle safety across harnesses."
+description: "Audit plugin/tool surfaces for compat, permission and lifecycle safety across harnesses. Use when adding a plugin, or when plugins break after an upgrade."
 license: "MIT"
 ---
 # Plugin Compat Auditing

@@ -1,6 +1,6 @@
 ---
 name: "ringed-technology-recommendation"
-description: "Output Adopt/Trial/Assess/Caution rings with rationale, expiry and re-assessment triggers."
+description: "Output Adopt/Trial/Assess/Caution rings with rationale, expiry and re-assessment triggers. Use when asked whether to adopt a tool, library or framework."
 license: "MIT"
 ---
 

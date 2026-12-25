@@ -1,7 +1,7 @@
 {
   "skill": "competitor-news-monitor",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "9078811d433ee645e44b553c4ba41532b79a51ce7dfae966275b28042adaa2be",
+  "release_skill_sha256": "107278e91d81742c6e62f01538b26b3851c0eef5ada8f80a59bdf1d904b09c45",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

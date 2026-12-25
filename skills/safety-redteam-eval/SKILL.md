@@ -1,6 +1,6 @@
 ---
 name: "safety-redteam-eval"
-description: "Evaluate model safety and robustness with adversarial and red-team testing."
+description: "Evaluate model safety and robustness with adversarial and red-team testing. Use when testing a model or assistant for jailbreaks, harmful output or misuse."
 license: "MIT"
 ---
 

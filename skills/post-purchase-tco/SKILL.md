@@ -1,6 +1,6 @@
 ---
 name: "post-purchase-tco"
-description: "Weigh running cost, warranty and resale, not just purchase price."
+description: "Weigh running cost, warranty and resale, not just purchase price. Use when comparing what items cost to own over time. For business software use total-cost-of-ownership-analysis."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "backlog-refinement"
-description: "Order and keep the backlog ready by outcome contribution within refinement capacity."
+description: "Order and keep the backlog ready by outcome contribution within refinement capacity. Use when a backlog is messy, stale or needs ordering before planning."
 license: "MIT"
 ---
 # Backlog Refinement

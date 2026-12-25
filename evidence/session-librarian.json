@@ -1,7 +1,7 @@
 {
   "skill": "session-librarian",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "b2b6dab5e7d7d0d0bd5bdc6a5b60fb567cebe82c83d2e56d040123afb5d8de29",
+  "release_skill_sha256": "57fd9ef344c5910e50d78211ba254ac3767f74c46929e22f05a95da17f8181f5",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

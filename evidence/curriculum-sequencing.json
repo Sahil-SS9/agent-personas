@@ -1,8 +1,11 @@
 {
   "skill": "curriculum-sequencing",
   "release_version": "0.3.0",
-  "release_skill_sha256": "8923e900d8c3bbb9c86b84597f708149b6ec6862f76bfbcc0fe956852278f845",
+  "release_skill_sha256": "cfc2e39edd90cc0724cdc3bfed83d8007d51aec84d128dd70c7c712132d57e48",
   "source_skill_sha256": "1a7ee90218825455143e6a9c43c8e8b947f07edd61bb6c0bb9d1ab91f09ce8a9",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

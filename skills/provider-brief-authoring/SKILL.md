@@ -1,6 +1,6 @@
 ---
 name: "provider-brief-authoring"
-description: "Write the brief a decision-maker can act on: the requirement, the ranked routes, the verdicts, the rejected routes, and the recommendation with its residual risk."
+description: "Write a provider recommendation with ranked routes, verdicts, rejected options and remaining risk. Use when a decision-maker needs one clear answer on which AI provider to use."
 license: "MIT"
 ---
 

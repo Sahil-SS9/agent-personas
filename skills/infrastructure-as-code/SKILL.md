@@ -1,6 +1,6 @@
 ---
 name: "infrastructure-as-code"
-description: "Provision infrastructure as version-controlled, reproducible, reviewed code."
+description: "Provision infrastructure as version-controlled, reproducible, reviewed code. Use when writing, reviewing or fixing Terraform, OpenTofu, Pulumi, CloudFormation or Kubernetes configuration."
 license: "MIT"
 ---
 

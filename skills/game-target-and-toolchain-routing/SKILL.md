@@ -1,6 +1,6 @@
 ---
 name: game-target-and-toolchain-routing
-description: "Route game targets by engine and platform."
+description: "Route game targets by engine and platform. Use when identifying a game's engine and picking modding tools."
 version: 0.2.0
 author: Hermes
 license: MIT

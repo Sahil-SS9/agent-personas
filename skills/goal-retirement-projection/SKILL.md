@@ -1,6 +1,6 @@
 ---
 name: "goal-retirement-projection"
-description: "Project goals and retirement with honest assumptions and course-correction."
+description: "Project goals and retirement with honest assumptions and course-correction. Use when asked how much to save, or whether a goal or retirement date is realistic."
 license: "MIT"
 ---
 

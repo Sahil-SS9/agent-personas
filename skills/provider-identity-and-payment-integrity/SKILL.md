@@ -1,6 +1,6 @@
 ---
 name: "provider-identity-and-payment-integrity"
-description: "Establish who you are actually transacting with and how the money moves — because an unknown operator and an undefined payment path are the real risk surface."
+description: "Establish who runs an AI provider and how payment moves. Use before paying an unfamiliar provider, or when a service looks like a scam."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "contribution-policy-authoring"
-description: "Write or repair CONTRIBUTING so a stranger can get from I-found-a-bug to here-is-my-PR without asking a question the file does not answer."
+description: "Write or repair CONTRIBUTING so a stranger can get from I-found-a-bug to here-is-my-PR without asking a question the file does not answer. Use when a project needs contribution rules, including a policy on AI-written code."
 license: "MIT"
 ---
 

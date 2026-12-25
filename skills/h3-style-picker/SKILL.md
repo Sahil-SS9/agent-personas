@@ -1,6 +1,6 @@
 ---
 name: "h3-style-picker"
-description: "Select coherent aesthetic packs (visual/motion/finish/audio) for video shots from intent and references."
+description: "Select coherent aesthetic packs (visual/motion/finish/audio) for video shots from intent and references. Use when a video shot needs one coherent look before prompting."
 license: "MIT"
 ---
 # Aesthetic Pack Coherence

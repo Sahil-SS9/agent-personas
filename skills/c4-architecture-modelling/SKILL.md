@@ -1,6 +1,6 @@
 ---
 name: "c4-architecture-modelling"
-description: "Model and communicate system structure top-down with the C4 ladder."
+description: "Model and communicate system structure top-down with the C4 ladder. Use when asked for an architecture diagram of a system and its parts."
 license: "MIT"
 ---
 

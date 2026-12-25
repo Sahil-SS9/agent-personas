@@ -1,6 +1,6 @@
 ---
 name: "frontend-testing"
-description: "Test UI at the right level: component behaviour, integration flows, and e2e critical paths."
+description: "Test UI at the right level: component behaviour, integration flows, and e2e critical paths. Use when writing or repairing component, integration or end-to-end interface tests."
 license: "MIT"
 ---
 

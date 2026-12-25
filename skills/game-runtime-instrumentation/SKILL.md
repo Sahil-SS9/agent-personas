@@ -1,6 +1,6 @@
 ---
 name: game-runtime-instrumentation
-description: "Observe game behaviour in authorised local tests."
+description: "Observe game behaviour in authorised local tests. Use when you need to see what an offline game is doing while it runs."
 version: 0.2.0
 author: Hermes
 license: MIT

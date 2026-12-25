@@ -1,6 +1,6 @@
 ---
 name: "ai-task-suitability-review"
-description: "Choose bounded AI roles without expanding authority."
+description: "Choose bounded AI roles without expanding authority. Use when asked whether AI should do a task, assist with it or stay out of it."
 license: "MIT"
 ---
 # Ai Task Suitability Review

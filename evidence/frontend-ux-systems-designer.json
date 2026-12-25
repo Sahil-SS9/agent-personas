@@ -1,7 +1,7 @@
 {
   "skill": "frontend-ux-systems-designer",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "81be5860f69ed5d305a43f9490df15631650f1ca70a8f192f16fda9e471fb4ba",
+  "release_skill_sha256": "6f6534fbcf60db4b950e40a4df1c36cc7d627673672396d539cbe19fc347024f",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

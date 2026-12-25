@@ -1,7 +1,7 @@
 {
   "skill": "api-security-design",
   "release_version": "0.9.0",
-  "release_skill_sha256": "f6689083728ec8243fd28f1af1ccb54d2998e16e669c38ce6d32d63c4f2183df",
+  "release_skill_sha256": "4e5c8d34ef992693fd1f7a6ee0143560d95425c59dfd607c8552c05e92f5e4fe",
   "source_skill_sha256": "b2f442de2fb1b8a95ea6361c951db5f102d14ca3f4101d6c2777d95af4b78a9a",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 2,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

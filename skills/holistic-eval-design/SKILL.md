@@ -1,6 +1,6 @@
 ---
 name: "holistic-eval-design"
-description: "Design multi-dimensional model evaluations with task-valid metrics and stated conditions."
+description: "Design multi-dimensional model evaluations with task-valid metrics and stated conditions. Use when choosing how to test a model, prompt or AI feature before using it."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: mod-test-and-rollback
-description: "Test mods with controls and reversible rollback."
+description: "Test mods with controls and reversible rollback. Use when testing a mod or undoing one safely."
 version: 0.2.0
 author: Hermes
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: "ghidra-workflow-adapter"
-description: "Drive Ghidra (GUI/headless/version tracking) as the reverse engineering specialist's static-analysis workbench, with an analysis-quality correction loop."
+description: "Drive Ghidra for static analysis, scripted or interactive, with a quality-correction loop. Use when Ghidra is installed and a binary needs disassembling, decompiling or comparing."
 license: "Apache-2.0"
 ---
 

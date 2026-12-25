@@ -1,6 +1,6 @@
 ---
 name: native-hooks-and-proxy-dlls
-description: "Mod native C/C++ games with no loader: proxy DLLs, signature scans, function hooks and in-game overlays."
+description: "Mod native C/C++ games with no loader: proxy DLLs, signature scans, function hooks and in-game overlays. Use when a game has no mod loader or known engine tools, for offline or self-hosted play."
 version: 0.1.0
 author: Hermes
 license: MIT

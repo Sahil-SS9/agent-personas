@@ -1,6 +1,6 @@
 ---
 name: "api-compatibility-analysis"
-description: "Classify every proposed API change as compatible or breaking across all three dimensions."
+description: "Classify every proposed API change as compatible or breaking across all three dimensions. Use when changing a published API and asking whether it will break existing clients."
 license: "MIT"
 ---
 

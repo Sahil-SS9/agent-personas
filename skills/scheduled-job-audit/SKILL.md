@@ -1,12 +1,12 @@
 ---
 name: "scheduled-job-audit"
-description: "Audit scheduled jobs from intent through verified delivery."
+description: "Audit scheduled jobs from intent through verified delivery. Use when checking whether cron or scheduled jobs really run, deliver and are still needed."
 license: "MIT"
 ---
 # Scheduled Job Audit
 
 ## When to use
-Audit scheduled jobs from intent through verified delivery.
+When checking whether cron or scheduled jobs really run, deliver and are still needed.
 
 ## Method
 1. Inventory enabled schedules, timezones, overlap policies, inputs, credentials, output destinations and the reason each job exists.

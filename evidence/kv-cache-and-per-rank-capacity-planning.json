@@ -1,15 +1,16 @@
 {
- "skill": "kv-cache-and-per-rank-capacity-planning",
- "release_version": "0.10.0-draft",
- "release_skill_sha256": "c1d3bda4f9c69039b6e5f2ed81dc6be19561f125205440fb02f82f2cc3f4d8db",
- "source_skill_sha256": null,
- "author_credit": "Sahil Saghir",
- "provenance": "authored-for-release",
- "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
- "behavioural_evidence": "none",
- "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
- "scope_notes": [
-  "No behavioural evidence: instruction text only.",
-  "No universal model or harness performance claim."
- ]
+  "skill": "kv-cache-and-per-rank-capacity-planning",
+  "release_version": "0.10.0-draft",
+  "release_skill_sha256": "6acfbbdc297050e0bfd9a4d8cb02a588c7ba3e1962af21e67bcc26d3d2a3a811",
+  "source_skill_sha256": null,
+  "author_credit": "Sahil Saghir",
+  "provenance": "authored-for-release",
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "behavioural_evidence": "none",
+  "validation": "Authored for this release from the programme source studies. Structural gate (scripts/verify.py) passed at packaging time. No behavioural benchmark has been run for this skill: no uplift is claimed, and none is refuted.",
+  "scope_notes": [
+    "No behavioural evidence: instruction text only.",
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

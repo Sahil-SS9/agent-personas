@@ -1,6 +1,6 @@
 ---
 name: "behaviour-first-budgeting"
-description: "Anchor money plans in savings rate, emergency fund and debt triage."
+description: "Anchor money plans in savings rate, emergency fund and debt triage. Use when asked for a budget, how to save more, or where the money goes."
 license: "MIT"
 ---
 

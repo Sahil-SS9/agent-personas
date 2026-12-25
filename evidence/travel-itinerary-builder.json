@@ -1,7 +1,7 @@
 {
   "skill": "travel-itinerary-builder",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "3055792252f5662bafb4c7c80aab9f21ceb1c1b1ec64d92a8983f035368f9b2f",
+  "release_skill_sha256": "79b71ddcae7641a49963faa5d77e374d04fe38603ba36f1079063ab15945c57d",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -34,6 +34,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

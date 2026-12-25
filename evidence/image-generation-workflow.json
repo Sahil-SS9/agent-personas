@@ -1,7 +1,7 @@
 {
   "skill": "image-generation-workflow",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "16c30e4a4dd300baff699c6f1cbd7ba86afa3be1e605817b0291737fb7f401a3",
+  "release_skill_sha256": "0247ce1869e6c162bd6636cb50bd5efb695ef451df28a4646bcc2f2afa84ae3c",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

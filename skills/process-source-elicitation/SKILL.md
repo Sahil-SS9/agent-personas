@@ -1,6 +1,6 @@
 ---
 name: "process-source-elicitation"
-description: "Extract a cited process-fact ledger from transcripts, workshop notes, SOPs, policies and tickets: actors, steps, decisions, rules, exceptions, conflicts and the questions still open."
+description: "Extract a cited list of process facts from transcripts, notes, SOPs and tickets: actors, steps, decisions, exceptions, conflicts and open questions. Use when starting a process map from interviews or documents."
 license: "MIT"
 ---
 

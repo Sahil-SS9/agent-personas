@@ -1,12 +1,12 @@
 ---
 name: "backend-contract-design"
-description: "Design backend-neutral contracts that real backends satisfy."
+description: "Design backend-neutral contracts that real backends satisfy. Use when several databases, providers or storage engines must sit behind one interface."
 license: "MIT"
 ---
 # Backend Contract Design
 
 ## When to use
-Design backend-neutral contracts that real backends satisfy.
+When several databases, providers or storage engines must sit behind one interface.
 
 ## Method
 1. Define the caller-visible contract before choosing an implementation: inputs, outputs, ordering, consistency, errors, cancellation and resource ownership.

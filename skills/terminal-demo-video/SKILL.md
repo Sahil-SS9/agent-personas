@@ -1,12 +1,12 @@
 ---
 name: "terminal-demo-video"
-description: "Record real CLI demo videos as MP4 for feature demos."
+description: "Record real CLI demo videos as MP4 for feature demos. Use when showing a command-line tool working on video."
 license: "MIT"
 ---
 # Terminal Demo Video
 
 ## When to use
-Record real CLI demo videos as MP4 for feature demos.
+When showing a command-line tool working on video.
 
 ## Method
 1. Choose a real command-line workflow and script its meaningful states: setup, command, observable result and cleanup. Use synthetic inputs without credentials.

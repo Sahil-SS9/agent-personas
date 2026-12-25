@@ -1,6 +1,6 @@
 ---
 name: "test-strategy-shapes"
-description: "Choose test distribution and advanced techniques by architecture."
+description: "Choose test distribution and advanced techniques by architecture. Use when planning what to test, or when a slow suite still misses bugs."
 license: "MIT"
 ---
 # Test Strategy Shapes

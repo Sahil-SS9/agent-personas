@@ -1,7 +1,7 @@
 {
   "skill": "qfs-authoring",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "b02c397056f5d8446674c92fb1ae05446a16015cc277351784553b9d71735ef7",
+  "release_skill_sha256": "cea6ad8f8b922d8a0c94db8a530e2936a4e820a3f7dc5f21054c9e7121d6e3a6",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

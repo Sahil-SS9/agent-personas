@@ -1,6 +1,6 @@
 ---
 name: "orchestration-scheduling-design"
-description: "Orchestrate multi-step workflows with dependencies, retries and idempotency."
+description: "Orchestrate multi-step workflows with dependencies, retries and idempotency. Use when jobs must run in order, on a schedule or after each other, or cron jobs collide."
 license: "MIT"
 ---
 

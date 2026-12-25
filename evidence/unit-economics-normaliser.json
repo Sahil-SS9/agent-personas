@@ -1,9 +1,12 @@
 {
   "skill": "unit-economics-normaliser",
   "release_version": "0.3.0",
-  "release_skill_sha256": "c2236acd73c4ae3e9152e571d39eccdeef362b733b27f260cfea1801c7d56865",
+  "release_skill_sha256": "40dce7797722ffa2f8b0c86a8ead71b9b13376488ef95c4fecd6fece0b85e1ce",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "skill": "mcp-integration-engineering",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "c9efb46263758493dde70327e075e69e4cec0b1c749f1f7eccca3259a5d00502",
+  "release_skill_sha256": "a939276319473521667a5fbfb6fffe19dc20065c9835d837522e3eb12a3bcd2b",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -56,6 +56,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

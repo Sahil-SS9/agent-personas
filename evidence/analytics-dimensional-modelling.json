@@ -1,8 +1,11 @@
 {
   "skill": "analytics-dimensional-modelling",
   "release_version": "0.3.0",
-  "release_skill_sha256": "7882dfd9594aaa1632fe6ca2e29eaa1f8aedf476ccba2f7de736c7085510c4d4",
+  "release_skill_sha256": "59566ba84911894e2b6748f584414014c2ee7ab2825528ed4f0cd58bda575c8b",
   "source_skill_sha256": "f5980d7cdacd2bb1747b1e70d3cb6728a73027d3651d96358d18f4c8ca0455d2",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

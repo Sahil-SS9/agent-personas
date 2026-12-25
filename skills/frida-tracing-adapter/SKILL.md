@@ -1,6 +1,6 @@
 ---
 name: "frida-tracing-adapter"
-description: "Use Frida for authorised dynamic instrumentation: hooking, tracing and memory inspection under containment and anti-analysis awareness."
+description: "Use Frida for authorised dynamic instrumentation: hooking, tracing and memory inspection under containment and anti-analysis awareness. Use when Frida is available and a running program's calls or memory must be seen."
 license: "Apache-2.0"
 ---
 

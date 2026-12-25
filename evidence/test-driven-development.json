@@ -1,7 +1,7 @@
 {
   "skill": "test-driven-development",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "acb04f68f7a96c2b08810a6fe05b8b99afc88b9c674a304f92aa9398feb1c6aa",
+  "release_skill_sha256": "3f21c5b5cba3075188b201ca8fe9a6855244e385829b7543ad341adcab7f566c",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Hermes Agent",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

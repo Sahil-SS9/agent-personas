@@ -1,7 +1,7 @@
 {
   "skill": "travel-booking-tracker",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "58c1c256d89f127e72848d0050ade803a6818170e93c7f34f60baac302d9fffa",
+  "release_skill_sha256": "4af29dfabb87c6ebd7273c8ea87c5d7ebae78d397fbc3ef6920f31b157743499",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

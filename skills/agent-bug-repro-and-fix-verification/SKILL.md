@@ -1,6 +1,6 @@
 ---
 name: "agent-bug-repro-and-fix-verification"
-description: "Turn an agent finding into a fixed defect: minimal replayable case, one verified fix at the diagnosed seam, and a regression case that guards it."
+description: "Turn an agent finding into a fixed defect: minimal replayable case, one verified fix at the diagnosed seam, and a regression case that guards it. Use when a cause is known and an agent fix must be proven before it ships."
 license: "MIT"
 ---
 # Agent Bug Repro and Fix Verification

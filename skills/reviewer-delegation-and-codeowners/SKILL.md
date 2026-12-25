@@ -1,6 +1,6 @@
 ---
 name: "reviewer-delegation-and-codeowners"
-description: "Delegate review authority with CODEOWNERS and reviewer expectations, so the maintainer stops being the bottleneck on every path."
+description: "Delegate review authority with CODEOWNERS and reviewer expectations, so the maintainer stops being the bottleneck on every path. Use when one person reviews everything, or a CODEOWNERS file needs writing or fixing."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "feedback-loop-calibration"
-description: "Wire fast honest feedback per attempt and keep the learner in productive struggle."
+description: "Wire fast honest feedback per attempt and keep the learner in productive struggle. Use when a learner is stuck, bored or not improving."
 license: "MIT"
 ---
 

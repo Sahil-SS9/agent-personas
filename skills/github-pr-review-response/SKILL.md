@@ -1,12 +1,12 @@
 ---
 name: "github-pr-review-response"
-description: "Triage and respond to PR review comments on upstream repos."
+description: "Triage and respond to PR review comments on upstream repos. Use when a reviewer has commented on your pull request."
 license: "MIT"
 ---
 # Github Pr Review Response
 
 ## When to use
-Triage and respond to PR review comments on upstream repos.
+When a reviewer has commented on your pull request.
 
 ## Method
 1. Read the pull request, current branch and every unresolved review thread. Distinguish actionable defects, questions, preferences and obsolete comments.

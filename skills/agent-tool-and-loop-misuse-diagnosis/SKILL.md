@@ -1,6 +1,6 @@
 ---
 name: "agent-tool-and-loop-misuse-diagnosis"
-description: "Diagnose tool misuse and runaway loops at the correct seam — schema, selection, loop condition or budget — and fix exactly one."
+description: "Diagnose tool misuse and runaway loops at the correct seam — schema, selection, loop condition or budget — and fix exactly one. Use when an agent calls the wrong tool, passes bad arguments, repeats itself or burns money without progress."
 license: "MIT"
 ---
 # Agent Tool and Loop Misuse Diagnosis

@@ -1,6 +1,6 @@
 ---
 name: "motion-notation-prompting"
-description: "Use Laban effort notation in video prompts for smoother, more expressive movement."
+description: "Use Laban effort notation in video prompts for smoother, more expressive movement. Use when AI video movement looks stiff, floaty or lifeless."
 license: "MIT"
 ---
 # Motion Notation Prompting

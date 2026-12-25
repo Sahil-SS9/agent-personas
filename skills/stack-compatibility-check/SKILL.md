@@ -1,6 +1,6 @@
 ---
 name: "stack-compatibility-check"
-description: "Check whether a tool fits the existing stack, skills and constraints."
+description: "Check whether a tool fits the existing stack, skills and constraints. Use when asked whether a tool will work with what you already run."
 license: "MIT"
 ---
 

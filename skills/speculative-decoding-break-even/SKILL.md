@@ -1,6 +1,6 @@
 ---
 name: speculative-decoding-break-even
-description: "Verify draft gains without changing target quality."
+description: "Verify draft gains without changing target quality. Use when asked whether a draft model or speculative decoding is worth it."
 license: "MIT"
 ---
 # Speculative Decoding Break-Even

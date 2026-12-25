@@ -1,6 +1,6 @@
 ---
 name: inference-workload-and-bottleneck-diagnosis
-description: "Diagnose prefill, decode and queueing bottlenecks."
+description: "Diagnose prefill, decode and queueing bottlenecks. Use when a self-hosted model is slow and you need to know why."
 license: "MIT"
 ---
 # Inference Workload and Bottleneck Diagnosis

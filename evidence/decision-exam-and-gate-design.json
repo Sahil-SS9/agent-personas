@@ -1,9 +1,12 @@
 {
   "skill": "decision-exam-and-gate-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "8ef7a701899782bbd63007d909ae759d661eb8fc109c8bd3a3c0f59c4ddd5a6d",
+  "release_skill_sha256": "723cc3681badd4243d79b11125251276bdfb5bcf84375bd65a98ba221ff209fc",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

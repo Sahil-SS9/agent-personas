@@ -1,6 +1,6 @@
 ---
 name: "contributor-vetting-and-spam-gate"
-description: "Decide whether an inbound contribution is worth review time — vetting for spend-worthiness and risk, never attempting to classify authorship."
+description: "Decide whether an inbound contribution is worth review time — vetting for spend-worthiness and risk, never attempting to classify authorship. Use when a project gets spam, low-effort or risky pull requests or issues."
 license: "MIT"
 ---
 

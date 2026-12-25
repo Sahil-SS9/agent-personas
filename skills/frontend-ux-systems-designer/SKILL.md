@@ -1,6 +1,6 @@
 ---
 name: "frontend-ux-systems-designer"
-description: "Discover design intent, compare visual directions, and build coherent accessible frontends."
+description: "Discover design intent, compare visual directions, and build coherent accessible frontends. Use when a frontend needs design choices as well as code, in one skill."
 license: "MIT"
 ---
 # Frontend UX Systems Designer

@@ -1,7 +1,7 @@
 {
   "skill": "methodology-selector",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "9f30aee4203be4f9a80e2f1df023c9f8b68fe18146bd12619a404af01a68bd66",
+  "release_skill_sha256": "216bfd8515d9262661af746166b359ea1f478d95e9eb5ee046bfcb41e5b081e6",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -34,6 +34,7 @@
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
     "No universal model or harness performance claim.",
-    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

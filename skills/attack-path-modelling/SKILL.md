@@ -1,6 +1,6 @@
 ---
 name: "attack-path-modelling"
-description: "Model plausible attack paths across the kill chain and map coverage gaps."
+description: "Model plausible attack paths across the kill chain and map coverage gaps. Use when planning an authorised penetration test, or asking how an attacker could get in."
 license: "MIT"
 ---
 

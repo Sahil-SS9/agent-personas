@@ -1,8 +1,11 @@
 {
   "skill": "threat-intel-forensics",
   "release_version": "0.3.0",
-  "release_skill_sha256": "96e0119f1a846cef1016c0435a7d4a5ac7ca9d766610bd4d3b24739e859482a7",
+  "release_skill_sha256": "79a14402e915f2421287e093fe925a19aabc1a9896308ebbc0c48b4bbc5e648b",
   "source_skill_sha256": "ade2d7ebb1d586ef97a9c4e50ab5693f93294a8a4931e9a3627b8ac9da77fb2e",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

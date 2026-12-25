@@ -1,6 +1,6 @@
 ---
 name: "memory-tier-architecture"
-description: "Place working and durable memory deliberately."
+description: "Place working and durable memory deliberately. Use when designing how an agent remembers things between sessions."
 license: "MIT"
 ---
 # Memory Tier Architecture

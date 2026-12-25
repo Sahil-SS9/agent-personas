@@ -1,7 +1,7 @@
 {
   "skill": "demo-production-workflow",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "037a1ac7b0f71d99177dcf01c0e8d8a9144fd1460c83b03555889bade5b5dc64",
+  "release_skill_sha256": "0585890221db40f5b7adfdd804082a89c1921cde57826488d68051698dfeb84b",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

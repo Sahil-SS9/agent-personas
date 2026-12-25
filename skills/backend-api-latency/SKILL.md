@@ -1,6 +1,6 @@
 ---
 name: "backend-api-latency"
-description: "Reduce API and backend latency: queries, N+1, payloads and caching."
+description: "Reduce API and backend latency: queries, N+1, payloads and caching. Use when an endpoint or server response is slow. For one database query use query-and-index-optimisation."
 license: "MIT"
 ---
 

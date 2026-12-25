@@ -1,6 +1,6 @@
 ---
 name: "third-party-api-integration"
-description: "Integrate external APIs handling auth lifecycles, webhook verification and environment parity."
+description: "Integrate external APIs handling auth lifecycles, webhook verification and environment parity. Use when connecting to Stripe, a CRM or any outside API, or when a webhook signature or token refresh fails."
 license: "MIT"
 ---
 # Third-Party API Integration

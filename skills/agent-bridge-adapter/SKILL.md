@@ -1,6 +1,6 @@
 ---
 name: agent-bridge-adapter
-description: "Use bounded, local bridges to analysis tools."
+description: "Use bounded, local bridges to analysis tools. Use when connecting an AI agent to Ghidra, IDA or another analysis tool."
 version: 0.2.0
 author: Hermes
 license: MIT

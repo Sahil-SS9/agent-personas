@@ -1,8 +1,11 @@
 {
   "skill": "responsive-layout-systems",
   "release_version": "0.3.0",
-  "release_skill_sha256": "085685404f2119744032c1c8de3d40c865ead1a23989892f90509b0c1b8761fe",
+  "release_skill_sha256": "80d855c9a10cc15aa9a5184b5e35e0b448b7cded9dd40111d5e359350000dc11",
   "source_skill_sha256": "1b15146b73fb90d4ff4f490d13440a6234528d0e743f50266bd9f7e824ec13a0",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

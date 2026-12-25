@@ -1,9 +1,12 @@
 {
   "skill": "source-legitimacy-grading-and-leeway",
   "release_version": "0.3.0",
-  "release_skill_sha256": "de2b25d25175d889e92c1b6aecf3e71a9202ce04cb5e32e010e2efbe20a2ae87",
+  "release_skill_sha256": "048a26ba74bac7ce7356c882255c259eb03f533d5147e275d591994ca5a411b5",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

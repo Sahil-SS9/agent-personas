@@ -1,6 +1,6 @@
 ---
 name: "h3-audio-dialogue-syntax"
-description: "Place audio content correctly in H3 prompts; master dialogue syntax and the quote rule."
+description: "Place audio content correctly in H3 prompts; master dialogue syntax and the quote rule. Use when a MiniMax H3 prompt includes speech, music or sound, or unwanted subtitles appear."
 license: "MIT"
 ---
 # H3 Audio & Dialogue Syntax

@@ -1,6 +1,6 @@
 ---
 name: "interactive-style-refinement"
-description: "Iterate style with the user through compare-and-choose rounds instead of blind re-rolls."
+description: "Iterate style with the user through compare-and-choose rounds instead of blind re-rolls. Use when generated images are not quite right and the user cannot say why."
 license: "MIT"
 ---
 # Interactive Style Refinement

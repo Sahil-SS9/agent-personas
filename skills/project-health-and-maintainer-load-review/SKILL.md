@@ -1,6 +1,6 @@
 ---
 name: "project-health-and-maintainer-load-review"
-description: "Run a recurring health and load review: backlog age, attention distribution, community-health files, open-source health scorecard, and maintainer capacity."
+description: "Run a health and workload review of an open-source project. Use when a maintainer is overwhelmed, the backlog is growing, or for a monthly or quarterly check."
 license: "MIT"
 ---
 

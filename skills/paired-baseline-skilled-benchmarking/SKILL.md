@@ -1,6 +1,6 @@
 ---
 name: "paired-baseline-skilled-benchmarking"
-description: "Show whether a skill, persona or bundle makes a real difference: red/green authoring, held-out paired trials, and outcome, quality, misses and harm scored separately."
+description: "Test whether a skill or persona really helps, using held-out paired runs with and without it. Use when asked if a skill works, is worth keeping or beats its previous version."
 license: "MIT"
 ---
 # Paired Baseline-Skilled Benchmarking

@@ -1,6 +1,6 @@
 ---
 name: behaviour-specification-from-observation
-description: "Turn observed behaviour into a compatibility contract."
+description: "Turn observed behaviour into a compatibility contract. Use when writing down exactly what an existing program does so someone else can rebuild it."
 version: 0.2.0
 author: Hermes
 license: MIT

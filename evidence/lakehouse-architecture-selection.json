@@ -1,11 +1,12 @@
 {
   "skill": "lakehouse-architecture-selection",
   "release_version": "0.3.0",
-  "release_skill_sha256": "97dd81893794a2ca0ecce77f43d85f6f9671944357afd20df5a6bdf8a3e759ab",
+  "release_skill_sha256": "95fecde54f60e9d02829e111641bee003bd563242dab62309f2b57335029fba9",
   "source_skill_sha256": "b69bfe00dfa7fc98fc712f45ffa1ae04fc884c1909efcea236187d1283f71097",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

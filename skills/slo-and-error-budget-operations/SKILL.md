@@ -1,6 +1,6 @@
 ---
 name: "slo-and-error-budget-operations"
-description: "Define user-side SLOs, operate error budgets, alert on symptoms and burn rates."
+description: "Define user-side SLOs, operate error budgets, alert on symptoms and burn rates. Use when setting uptime or latency targets, defining SLOs, or fixing noisy alerts."
 license: "MIT"
 ---
 

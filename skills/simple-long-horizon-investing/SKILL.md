@@ -1,6 +1,6 @@
 ---
 name: "simple-long-horizon-investing"
-description: "Invest the gap simply: low-cost, diversified, tax-wrapped, on schedule."
+description: "Invest the gap simply: low-cost, diversified, tax-wrapped, on schedule. Use when asked how to start investing, or whether a fund or fee is sensible."
 license: "MIT"
 ---
 

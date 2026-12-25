@@ -1,7 +1,7 @@
 {
   "skill": "practice-loop-design",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "236a92aa5b9d096c86038a2e325b884407e3c7de5c6bc8c0ebd046738d64dc6d",
+  "release_skill_sha256": "a4b978dfda93a5b8a39f6e97d52c1007fe3242a866949fff14f95341c38110b5",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "independent-performance-review"
-description: "Distinguish independent progress from assisted delivery."
+description: "Distinguish independent progress from assisted delivery. Use when asked whether a learner can now do something without help."
 license: "MIT"
 ---
 # Independent Performance Review

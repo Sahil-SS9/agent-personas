@@ -1,7 +1,7 @@
 {
   "skill": "multi-shot-storytelling",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "2d90138a94ab9f67f96b22764522d3954ad45c5c35240df7dc92179d2aa12dce",
+  "release_skill_sha256": "1d960478de5e95d76dd0d05b2f2e048aa85f535ecbe0ea31875e590d52dccaf5",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "critical-path-planning"
-description: "From task durations and dependencies, find which delays actually move the finish date and how far other tasks can slip."
+description: "From task durations and dependencies, find which delays actually move the finish date and how far other tasks can slip. Use when asked what will delay a project, or how long it will take."
 license: "MIT"
 ---
 

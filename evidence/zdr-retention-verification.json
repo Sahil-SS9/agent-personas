@@ -1,9 +1,12 @@
 {
   "skill": "zdr-retention-verification",
   "release_version": "0.3.0",
-  "release_skill_sha256": "c5f3b4c310a528f30fbf584071bfdd30392193c84853308d08fa3caeb16522fe",
+  "release_skill_sha256": "d6a2e0f7d09c3cb917f00f7ecfba85a359f065279bcb0164e8d95668a85a350d",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

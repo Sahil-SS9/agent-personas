@@ -1,6 +1,6 @@
 ---
 name: "theming-multibrand"
-description: "Support theming, dark mode and multi-brand from one token architecture."
+description: "Support theming, dark mode and multi-brand from one token architecture. Use when adding dark mode, themes or a second brand."
 license: "MIT"
 ---
 

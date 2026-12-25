@@ -1,6 +1,6 @@
 ---
 name: "travel-destination-research"
-description: "Research destinations against traveller needs with seasonality and advisory checks."
+description: "Research destinations against traveller needs with seasonality and advisory checks. Use when asked where to go, or when is the best time to visit."
 license: "MIT"
 ---
 # Travel Destination Research

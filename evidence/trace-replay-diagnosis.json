@@ -1,7 +1,7 @@
 {
   "skill": "trace-replay-diagnosis",
   "release_version": "0.10.0-draft",
-  "release_skill_sha256": "9641fc4b8b7df4bb9be492d2ddda06738c8ec0d90f9332427cd1b721535bd61f",
+  "release_skill_sha256": "d2bbfa2112ff16f9bddf22a4c53b787ea6145f653d9a2caed2887058aed3d97e",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir",
   "provenance": "authored-for-release",
@@ -11,6 +11,7 @@
   "scope_notes": [
     "No behavioural evidence: instruction text only.",
     "No universal model or harness performance claim.",
-    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 correction: outdated, cut-off or private wording fixed. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

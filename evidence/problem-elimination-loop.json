@@ -1,7 +1,7 @@
 {
   "skill": "problem-elimination-loop",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "075220322ea5f254fdaed847bd3e5bf894a27824251c3dff75045a3fd0cce91d",
+  "release_skill_sha256": "ecc76618b5f335cc764d9b38f4f023e492372d33f0fd19e7b1a597881183398b",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

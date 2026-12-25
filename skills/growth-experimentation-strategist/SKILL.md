@@ -1,6 +1,6 @@
 ---
 name: "growth-experimentation-strategist"
-description: "Find growth bottlenecks and design valid experiments."
+description: "Find growth bottlenecks and design valid experiments. Use when one skill should cover growth diagnosis and test design. For one step use the focused growth skills."
 license: "MIT"
 ---
 # Growth Experimentation Strategist

@@ -1,6 +1,6 @@
 ---
 name: "ui-component-composition"
-description: "Build UI from the design system's tokens and components; compose, don't invent."
+description: "Build UI from the design system's tokens and components; compose, don't invent. Use when building interface screens from an existing component library."
 license: "MIT"
 ---
 

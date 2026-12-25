@@ -1,6 +1,6 @@
 ---
 name: "observability-instrumentation"
-description: "Instrument systems with metrics, logs and traces to answer questions in production."
+description: "Instrument systems with metrics, logs and traces to answer questions in production. Use when adding metrics, logs or traces, or when nobody can tell why a service is slow. For AI agents use agent-observability-instrumentation."
 license: "MIT"
 ---
 

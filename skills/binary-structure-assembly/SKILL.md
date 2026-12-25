@@ -1,6 +1,6 @@
 ---
 name: "binary-structure-assembly"
-description: "Read binary structure and assembly fluently: formats, disassembly quality loops and decompiler-correction technique."
+description: "Read binary structure and assembly fluently: formats, disassembly quality loops and decompiler-correction technique. Use when reading disassembly or decompiled code, or when a decompiler's output looks wrong."
 license: "MIT"
 ---
 

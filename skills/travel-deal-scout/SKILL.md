@@ -1,6 +1,6 @@
 ---
 name: "travel-deal-scout"
-description: "Find, fetch and compare live travel deals and quotes against requirements."
+description: "Find, fetch and compare live travel deals and quotes against requirements. Use when looking for flights, hotels or packages, or comparing quotes."
 license: "MIT"
 ---
 # Travel Deal Scout

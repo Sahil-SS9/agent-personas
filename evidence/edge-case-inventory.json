@@ -1,7 +1,7 @@
 {
   "skill": "edge-case-inventory",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "8b35040035024e4b85912c229c25b366f62e7a312c5fc55aa3fa519934e1deb8",
+  "release_skill_sha256": "be9bb50ab87344689e03d6bfed75d421c49cc057ee3cbcd52a62d70fca06e3af",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

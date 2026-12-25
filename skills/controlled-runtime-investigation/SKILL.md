@@ -1,6 +1,6 @@
 ---
 name: "controlled-runtime-investigation"
-description: "Observe program behaviour under authorised, isolated control: sandboxing, dynamic analysis, emulation and evidence capture."
+description: "Observe program behaviour under authorised, isolated control: sandboxing, dynamic analysis, emulation and evidence capture. Use when you must run an unknown program safely to see what it does."
 license: "MIT"
 ---
 

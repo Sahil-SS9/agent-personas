@@ -1,6 +1,6 @@
 ---
 name: "safe-deletion-proposal-and-gate"
-description: "Propose deletions behind an explicit human gate, with confidence, reason and a restore reference for anything destructive."
+description: "Propose deletions behind an explicit human gate, with confidence, reason and a restore reference for anything destructive. Use when asked to delete, clean up or free space and a person must approve the list first."
 license: "MIT"
 ---
 

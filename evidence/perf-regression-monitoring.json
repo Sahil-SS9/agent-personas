@@ -1,8 +1,11 @@
 {
   "skill": "perf-regression-monitoring",
   "release_version": "0.3.0",
-  "release_skill_sha256": "1ee02967ba6aad436505565e35915712c8cab2f7884c6deff10e2949c04cc980",
+  "release_skill_sha256": "f1e5a4c48f55652468c119689c2ef94f060beb80706cd6f4f1f4ffd21ae5c100",
   "source_skill_sha256": "5875d9131af4f5b4be044ca0ad6c7b4f6fd37a6c11021c73f97471aaeb4558a5",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

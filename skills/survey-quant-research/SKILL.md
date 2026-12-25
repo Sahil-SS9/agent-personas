@@ -1,6 +1,6 @@
 ---
 name: "survey-quant-research"
-description: "Design surveys and quant research that measure without misleading."
+description: "Design surveys and quant research that measure without misleading. Use when writing or reviewing a questionnaire or survey."
 license: "MIT"
 ---
 

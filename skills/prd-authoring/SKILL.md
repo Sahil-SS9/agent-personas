@@ -1,6 +1,6 @@
 ---
 name: "prd-authoring"
-description: "Write outcome-first product requirement docs with pre-committed success metrics."
+description: "Write outcome-first product requirement docs with pre-committed success metrics. Use when asked for a PRD, product brief or feature requirements."
 license: "MIT"
 ---
 # PRD Authoring

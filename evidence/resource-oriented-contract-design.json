@@ -1,8 +1,11 @@
 {
   "skill": "resource-oriented-contract-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "c05fa627468c154215895368f49e443514e35f83ef8df5a22daa2553905facab",
+  "release_skill_sha256": "cea2d691948c188099ab80e5c81340160b6cfe9f65e2c7d474fcc3761506d8cd",
   "source_skill_sha256": "0ef96e3f35b39140c7ae6ee656742a0ace88b3adc3d4994a8821c11f45d1c6a2",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

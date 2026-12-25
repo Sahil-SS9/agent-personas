@@ -1,6 +1,6 @@
 ---
 name: "qfs-authoring"
-description: "Turn demo promises into qualification functional specifications with traceable evidence."
+description: "Turn demo promises into qualification functional specifications with traceable evidence. Use when promises made in a demo must become testable scope."
 license: "MIT"
 ---
 # QFS Authoring

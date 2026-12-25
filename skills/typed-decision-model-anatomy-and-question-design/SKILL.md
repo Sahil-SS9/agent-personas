@@ -1,6 +1,6 @@
 ---
 name: "typed-decision-model-anatomy-and-question-design"
-description: "Explain how typed-decision models actually work, and design the question and option set that determines whether they can work at all."
+description: "Explain how small decision models work, and design the question and options they answer. Use when considering a classifier for a yes/no or pick-one decision, or when option wording changes results."
 license: "MIT"
 ---
 

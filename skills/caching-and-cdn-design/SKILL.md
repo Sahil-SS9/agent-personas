@@ -1,6 +1,6 @@
 ---
 name: "caching-and-cdn-design"
-description: "Design caches and CDNs that cut latency and load without becoming the outage: placement, keys, TTLs, invalidation, stampede control, cold starts and cache-failure behaviour."
+description: "Design caches and CDNs that cut load without serving wrong data or causing outages. Use when adding Redis, a CDN or caching, or when stale data or cache stampedes appear."
 license: "MIT"
 ---
 

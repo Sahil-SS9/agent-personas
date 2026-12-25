@@ -1,9 +1,12 @@
 {
   "skill": "pr-disposition-and-salvage",
   "release_version": "0.3.0",
-  "release_skill_sha256": "fff106830524b35bc7d82d0c8d37f572fe0359bfa2dde9088dbff4a609e2967a",
+  "release_skill_sha256": "49866100a0d1d613f230b6fa04028a8bf2101fb53671a7056030cc155d37d544",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "workflow-incident-readiness"
-description: "Design automations to be operable during incidents: ownership, runbooks, drills."
+description: "Design automations to be operable during incidents: ownership, runbooks, drills. Use when an automation that people depend on needs an owner, runbook, alerts or kill switch."
 license: "MIT"
 ---
 

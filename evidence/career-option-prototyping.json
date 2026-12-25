@@ -1,7 +1,7 @@
 {
   "skill": "career-option-prototyping",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "2aacd5071034beb0f69c6658b8cf6465cf752c05554e6ac77aa1d361fd799818",
+  "release_skill_sha256": "7d610b5f033dcc533b0e2fcd079c364e00cb3a63c50905e74de18f14319ed975",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "duplicate-and-hardlink-dedup-safety"
-description: "Resolve duplicates and content-addressed stores by picking a canonical copy without breaking links, mounts or ownership boundaries."
+description: "Resolve duplicates and content-addressed stores by picking a canonical copy without breaking links, mounts or ownership boundaries. Use when removing duplicate files or folders, or when copies may be links to the same data."
 license: "MIT"
 ---
 

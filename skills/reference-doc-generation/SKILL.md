@@ -1,6 +1,6 @@
 ---
 name: "reference-doc-generation"
-description: "Generate accurate reference docs from source so they never drift."
+description: "Generate accurate reference docs from source so they never drift. Use when documenting an API, command line or configuration options."
 license: "MIT"
 ---
 

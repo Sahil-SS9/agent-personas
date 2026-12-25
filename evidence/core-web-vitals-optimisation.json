@@ -1,11 +1,12 @@
 {
   "skill": "core-web-vitals-optimisation",
   "release_version": "0.3.0",
-  "release_skill_sha256": "424f8bf7790cb84282d197e5e3fff093d1e721f2ce6e6f9accfce7f1f92f8d13",
+  "release_skill_sha256": "d3ec8315a8522a0c9565895db81dc3f4a39863d593d18bde1ddfb1f4f6d7ea5b",
   "source_skill_sha256": "657b616da8671209144a834f8cb89d0d96d9229ae597ea58ee51999a473c40fe",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

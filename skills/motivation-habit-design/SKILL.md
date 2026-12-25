@@ -1,6 +1,6 @@
 ---
 name: "motivation-habit-design"
-description: "Sustain learning with motivation, habit design and realistic pacing."
+description: "Sustain learning with motivation, habit design and realistic pacing. Use when someone keeps quitting, procrastinating or missing study sessions."
 license: "MIT"
 ---
 

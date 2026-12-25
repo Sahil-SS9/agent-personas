@@ -1,6 +1,6 @@
 ---
 name: "openapi-spec-authoring"
-description: "Author precise API specifications as the single source of truth."
+description: "Author precise API specifications as the single source of truth. Use when writing, reviewing or validating an OpenAPI or Swagger file."
 license: "MIT"
 ---
 

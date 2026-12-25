@@ -1,7 +1,7 @@
 {
   "skill": "h3-style-picker",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "65ae4a24e1b90d0578906c60c68e9320675a8ce115942c32193f202dc9c66003",
+  "release_skill_sha256": "eb6b1912a638f080189845a0888d1fc1da48c04f454a630b57f210669886e5d7",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

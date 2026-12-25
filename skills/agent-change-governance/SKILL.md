@@ -1,12 +1,12 @@
 ---
 name: "agent-change-governance"
-description: "Record agent changes, approvals, handoffs and verified outcomes."
+description: "Record agent changes, approvals, handoffs and verified outcomes. Use when changing agents, skills or permissions and needing a record of who approved what."
 license: "MIT"
 ---
 # Agent Change Governance
 
 ## When to use
-Record agent changes, approvals, handoffs and verified outcomes.
+When changing agents, skills or permissions and needing a record of who approved what.
 
 ## Method
 1. Keep an append-only decision record for consequential agent changes: request, rationale, alternatives, owner, scope, approval and evidence.

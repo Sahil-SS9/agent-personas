@@ -1,6 +1,6 @@
 ---
 name: "honest-eval-reporting"
-description: "Report evaluation evidence with conditions, variance and explicit unknowns."
+description: "Report evaluation evidence with conditions, variance and explicit unknowns. Use when writing up or presenting AI test results."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: unreal-mod-building
-description: "Build Unreal Engine 4/5 mods with UE4SS Lua or C++, pak/IoStore packaging and blueprint mods."
+description: "Build Unreal Engine 4/5 mods with UE4SS Lua or C++, pak/IoStore packaging and blueprint mods. Use when the game runs on Unreal Engine."
 version: 0.1.0
 author: Hermes
 license: MIT

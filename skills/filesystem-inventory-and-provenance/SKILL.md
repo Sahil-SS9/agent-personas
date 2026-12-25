@@ -1,6 +1,6 @@
 ---
 name: "filesystem-inventory-and-provenance"
-description: "Build an inventory where every file carries its provenance: size, allocated blocks, inode and link count, owner, all four timestamps, git state, and chain of custody."
+description: "Build an inventory of files with size, owner, timestamps, links and git state. Use when asked what is on a disk or in a folder, or before any clean-up."
 license: "MIT"
 ---
 

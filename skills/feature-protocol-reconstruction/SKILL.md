@@ -1,6 +1,6 @@
 ---
 name: "feature-protocol-reconstruction"
-description: "Rebuild how software works: recover features, algorithms and wire protocols into documentation a developer can use."
+description: "Rebuild how software works: recover features, algorithms and wire protocols into documentation a developer can use. Use when documenting an undocumented feature, algorithm, file format or network protocol."
 license: "MIT"
 ---
 

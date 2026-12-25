@@ -1,6 +1,6 @@
 ---
 name: "workspace-convention-and-gitignore-hygiene"
-description: "Close the source of the mess: define where things belong, make the ignore rules match reality, and stop untracked chatter reaching the index."
+description: "Close the source of the mess: define where things belong, make the ignore rules match reality, and stop untracked chatter reaching the index. Use when a project folder is messy, or git shows files that should be ignored."
 license: "MIT"
 ---
 

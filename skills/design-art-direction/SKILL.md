@@ -1,6 +1,6 @@
 ---
 name: "design-art-direction"
-description: "Form a content-specific visual thesis and maintain committed art direction from brief through implementation."
+description: "Form a content-specific visual thesis and maintain committed art direction from brief through implementation. Use when starting a new site, page or redesign that must not look generic."
 license: "MIT"
 ---
 

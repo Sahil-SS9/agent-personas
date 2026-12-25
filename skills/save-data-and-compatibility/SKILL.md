@@ -1,6 +1,6 @@
 ---
 name: save-data-and-compatibility
-description: "Protect saves and manage mod compatibility."
+description: "Protect saves and manage mod compatibility. Use before a mod touches saves, or when a save breaks after adding or removing mods."
 version: 0.2.0
 author: Hermes
 license: MIT

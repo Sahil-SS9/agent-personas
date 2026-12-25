@@ -1,6 +1,6 @@
 ---
 name: "lakehouse-architecture-selection"
-description: "Choose storage/lakehouse architecture from workload needs, not fashion."
+description: "Choose storage/lakehouse architecture from workload needs, not fashion. Use when choosing between a warehouse, lake or lakehouse, or a table format such as Iceberg."
 license: "MIT"
 ---
 

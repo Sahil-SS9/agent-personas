@@ -1,6 +1,6 @@
 ---
 name: "capacity-and-load-estimation"
-description: "Size a design with back-of-the-envelope numbers: QPS, peak, storage, bandwidth, IOPS, memory, nodes and LLM tokens, from stated assumptions, with a bundled deterministic calculator."
+description: "Estimate traffic, storage, bandwidth, memory, nodes and LLM tokens from stated assumptions, with a bundled calculator. Use when asked how big a system must be or how many servers it needs."
 license: "MIT"
 ---
 

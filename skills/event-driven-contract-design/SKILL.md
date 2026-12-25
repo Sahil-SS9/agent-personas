@@ -1,6 +1,6 @@
 ---
 name: "event-driven-contract-design"
-description: "Design async and event-driven contracts: events, webhooks and delivery guarantees."
+description: "Design async and event-driven contracts: events, webhooks and delivery guarantees. Use when designing webhooks, events or message formats that other systems consume."
 license: "MIT"
 ---
 

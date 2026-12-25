@@ -1,7 +1,7 @@
 {
   "skill": "test-strategy-shapes",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "eb9126562e4b6ec4a9fd2e7f5170b0e06a59f032c9be04f35c8fb3242bf2b339",
+  "release_skill_sha256": "85a5e7765a0e75ce4aa4fc56c0deba3a5963251bb26edb62348f01b5a451e424",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

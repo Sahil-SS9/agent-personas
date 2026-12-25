@@ -1,6 +1,6 @@
 ---
 name: "multi-shot-storytelling"
-description: "Plan multi-shot generated video with continuity, shot grammar and block-boundary management."
+description: "Plan multi-shot generated video with continuity, shot grammar and block-boundary management. Use when an AI video needs several connected shots. For still panels use storyboard-to-shots."
 license: "MIT"
 ---
 # Multi-Shot Storytelling

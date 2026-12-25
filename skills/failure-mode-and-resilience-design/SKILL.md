@@ -1,6 +1,6 @@
 ---
 name: "failure-mode-and-resilience-design"
-description: "Find every way the design can fail and design containment: failure-mode table per component and dependency, redundancy across failure domains, bulkheads and cells, static stability, degradation and tested recovery."
+description: "Find how a design can fail and contain it with redundancy, isolation, degradation and tested recovery. Use when asked what happens if something goes down, or to design for high availability."
 license: "MIT"
 ---
 

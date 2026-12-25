@@ -1,6 +1,6 @@
 ---
 name: "pr-disposition-and-salvage"
-description: "Choose and record what happens to a reviewed pull request — accept, accept with changes, take over, supersede or decline — with accurate credit."
+description: "Choose and record what happens to a reviewed pull request — accept, accept with changes, take over, supersede or decline — with accurate credit. Use when deciding whether to merge, rework, take over or close someone's pull request."
 license: "MIT"
 ---
 

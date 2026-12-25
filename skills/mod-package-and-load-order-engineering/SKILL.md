@@ -1,6 +1,6 @@
 ---
 name: mod-package-and-load-order-engineering
-description: "Build reproducible mods with dependencies and load order."
+description: "Build reproducible mods with dependencies and load order. Use when packaging a mod, or when mods conflict or load in the wrong order."
 version: 0.2.0
 author: Hermes
 license: MIT

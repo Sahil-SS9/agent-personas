@@ -1,7 +1,7 @@
 {
   "skill": "three-amigos-workshop",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "4ccf117e58d91cf7c4a30030ba5516df5266db75d97950245f41f81abc388ebb",
+  "release_skill_sha256": "1e8eec227ede3a99cbaeed36b4d62dd4e4e4c4c33da79ed79541655fd82421a3",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

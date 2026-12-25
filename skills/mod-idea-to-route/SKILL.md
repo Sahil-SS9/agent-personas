@@ -1,6 +1,6 @@
 ---
 name: mod-idea-to-route
-description: "Turn a game-mod idea into a recon-backed build plan and the cheapest route that delivers it."
+description: "Turn a game-mod idea into a recon-backed build plan and the cheapest route that delivers it. Use when someone wants to mod a game and does not know how, or whether it is possible."
 version: 0.1.0
 author: Hermes
 license: MIT

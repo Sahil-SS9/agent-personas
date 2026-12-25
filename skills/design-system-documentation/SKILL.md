@@ -1,6 +1,6 @@
 ---
 name: "design-system-documentation"
-description: "Document the system so it is discoverable, usable and adopted."
+description: "Document the system so it is discoverable, usable and adopted. Use when writing component pages, usage guidance or a Storybook."
 license: "MIT"
 ---
 

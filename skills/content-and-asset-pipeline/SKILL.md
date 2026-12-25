@@ -1,6 +1,6 @@
 ---
 name: content-and-asset-pipeline
-description: "Create new mod content and assets that match the game, using the end user's chosen local or paid tools."
+description: "Create new mod content and assets that match the game, using the end user's chosen local or paid tools. Use when a mod needs new models, textures, sounds, voices or text."
 version: 0.1.0
 author: Hermes
 license: MIT

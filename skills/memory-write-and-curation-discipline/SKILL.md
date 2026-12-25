@@ -1,6 +1,6 @@
 ---
 name: "memory-write-and-curation-discipline"
-description: "Curate scoped memories and honour deletion policy."
+description: "Curate scoped memories and honour deletion policy. Use when deciding what an agent should store, merge, correct or forget."
 license: "MIT"
 ---
 # Memory Write and Curation Discipline

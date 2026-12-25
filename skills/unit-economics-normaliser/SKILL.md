@@ -1,6 +1,6 @@
 ---
 name: "unit-economics-normaliser"
-description: "Normalise every price onto one comparable basis, so token, seat, credit and subscription pricing can be compared honestly."
+description: "Normalise every price onto one comparable basis, so token, seat, credit and subscription pricing can be compared honestly. Use when comparing AI provider prices, plans or credits."
 license: "MIT"
 ---
 

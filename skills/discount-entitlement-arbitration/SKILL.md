@@ -1,6 +1,6 @@
 ---
 name: "discount-entitlement-arbitration"
-description: "Find and arbitrate legitimate discounts — student, research, startup, open-source, regional — against eligibility and the cost of maintaining them."
+description: "Find and arbitrate legitimate discounts — student, research, startup, open-source, regional — against eligibility and the cost of maintaining them. Use when looking for AI or cloud credits, student, startup or open-source discounts."
 license: "MIT"
 ---
 

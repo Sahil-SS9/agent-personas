@@ -1,6 +1,6 @@
 ---
 name: "self-host-and-serving-stack"
-description: "Stand a decision model up locally and prove the deployment matches the benchmark, including which conversion path puts the decision head where."
+description: "Stand a decision model up locally and prove the deployment matches the benchmark, including which conversion path puts the decision head where. Use when running a small classifier on your own hardware. For large language models use engine-configuration-and-boot-verification."
 license: "MIT"
 ---
 

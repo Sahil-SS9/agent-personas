@@ -1,6 +1,6 @@
 ---
 name: "curriculum-sequencing"
-description: "Sequence what to learn and in what order for efficient mastery."
+description: "Sequence what to learn and in what order for efficient mastery. Use when asked for a learning roadmap, or what to study first."
 license: "MIT"
 ---
 

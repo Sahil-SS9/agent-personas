@@ -1,6 +1,6 @@
 ---
 name: "safe-automation-delivery"
-description: "Deliver automations that are idempotent, observable, rollback-safe, and failure-bounded."
+description: "Deliver automations that are idempotent, observable, rollback-safe, and failure-bounded. Use when building or changing a script, scheduled job or workflow that changes real data."
 license: "MIT"
 ---
 

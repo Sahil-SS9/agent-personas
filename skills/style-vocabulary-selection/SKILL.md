@@ -1,12 +1,12 @@
 ---
 name: "style-vocabulary-selection"
-description: "Choose named styles from curated libraries instead of ad-hoc adjective soup."
+description: "Choose named styles from curated libraries instead of ad-hoc adjective soup. Use when an image style is vague and needs naming before generating."
 license: "MIT"
 ---
 # Style Vocabulary Selection
 
 ## When to use
-Choose named styles from curated libraries instead of ad-hoc adjective soup.
+When an image style is vague and needs naming before generating.
 
 ## Method
 1. Translate vague adjectives into named visual references and concrete traits. Style names are not universally superior or single-token representations.

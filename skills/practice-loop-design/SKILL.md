@@ -1,6 +1,6 @@
 ---
 name: "practice-loop-design"
-description: "Turn a target task into bounded corrective practice."
+description: "Turn a target task into bounded corrective practice. Use when someone wants to get better at a task themselves, not just have it done."
 license: "MIT"
 ---
 # Practice Loop Design

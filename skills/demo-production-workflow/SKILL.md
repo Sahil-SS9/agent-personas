@@ -1,6 +1,6 @@
 ---
 name: "demo-production-workflow"
-description: "Produce demos end to end — browser automation, screen recording, editing, walkthroughs, delivery."
+description: "Produce demos end to end — browser automation, screen recording, editing, walkthroughs, delivery. Use when making a recorded or interactive product demo. For command-line tools use terminal-demo-video."
 license: "MIT"
 ---
 # Demo Production Workflow

@@ -1,6 +1,6 @@
 ---
 name: "agent-artifact-attribution-and-scratch-routing"
-description: "Attribute debris to the agent session that created it — with evidence — and route future agent scratch output to a home that will not accumulate."
+description: "Attribute debris to the agent session that created it — with evidence — and route future agent scratch output to a home that will not accumulate. Use when an AI agent has left stray files behind, or needs a safe place for temporary output."
 license: "MIT"
 ---
 

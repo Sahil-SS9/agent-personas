@@ -1,6 +1,6 @@
 ---
 name: "finding-verification-and-chaining"
-description: "Verify and chain findings into reproducible, severity-scored, ATT&CK-mapped evidence."
+description: "Verify and chain findings into reproducible, severity-scored, ATT&CK-mapped evidence. Use when a scanner or tester reports a security issue and you must confirm it is real."
 license: "MIT"
 ---
 

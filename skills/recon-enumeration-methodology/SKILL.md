@@ -1,6 +1,6 @@
 ---
 name: "recon-enumeration-methodology"
-description: "Run structured reconnaissance and enumeration to map attack surface in scope."
+description: "Run structured reconnaissance and enumeration to map attack surface in scope. Use when an authorised test needs a list of hosts, services and entry points."
 license: "MIT"
 ---
 

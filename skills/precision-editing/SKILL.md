@@ -1,6 +1,6 @@
 ---
 name: "precision-editing"
-description: "Edit for active voice, consistency, testability and BLUF ordering."
+description: "Edit for active voice, consistency, testability and BLUF ordering. Use when asked to tighten, proofread or clarify technical writing."
 license: "MIT"
 ---
 

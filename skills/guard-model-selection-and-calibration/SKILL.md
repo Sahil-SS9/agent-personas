@@ -1,6 +1,6 @@
 ---
 name: "guard-model-selection-and-calibration"
-description: "Choose and calibrate the model that powers a rail, and prove the operating point on your own data rather than trusting a leaderboard."
+description: "Choose and calibrate the model that powers a rail, and prove the operating point on your own data rather than trusting a leaderboard. Use when choosing a moderation, PII or injection-detection model, or setting its threshold."
 license: "MIT"
 ---
 

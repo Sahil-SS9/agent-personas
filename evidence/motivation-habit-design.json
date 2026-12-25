@@ -1,8 +1,11 @@
 {
   "skill": "motivation-habit-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "8638b43f0cdd7c7bfb36a27ec66aa1a4ffa144aaf0cdc905a2c1224118bf9072",
+  "release_skill_sha256": "21a1dce53a5738e4defce5a1b95616001953921b0fd77226805dc4737a3cfdd2",
   "source_skill_sha256": "2136bd6002243a75a69da32677742f140f755aefda1449a99ba833d053b7f67e",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

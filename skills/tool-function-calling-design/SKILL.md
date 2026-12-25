@@ -1,6 +1,6 @@
 ---
 name: "tool-function-calling-design"
-description: "Design agent tools and function calling for reliable, bounded execution."
+description: "Design agent tools and function calling for reliable, bounded execution. Use when defining tools or functions for an AI agent, or when it picks the wrong one."
 license: "MIT"
 ---
 

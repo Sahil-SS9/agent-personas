@@ -1,6 +1,6 @@
 ---
 name: clean-room-boundary-and-provenance
-description: "Separate observation, specification and implementation."
+description: "Separate observation, specification and implementation. Use when starting a compatible rebuild of software whose code you must not copy."
 version: 0.2.0
 author: Hermes
 license: MIT

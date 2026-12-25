@@ -1,6 +1,6 @@
 ---
 name: "concept-development-session"
-description: "Interactive session that turns a vague creative idea into an agreed visual concept."
+description: "Interactive session that turns a vague creative idea into an agreed visual concept. Use when someone has a vague idea for an image, cover or scene."
 license: "MIT"
 ---
 # Concept Development Session

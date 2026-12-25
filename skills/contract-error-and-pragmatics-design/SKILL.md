@@ -1,6 +1,6 @@
 ---
 name: "contract-error-and-pragmatics-design"
-description: "Design errors, pagination, idempotency and field behaviour as first-class contract parts."
+description: "Design errors, pagination, idempotency and field behaviour as first-class contract parts. Use when defining API error responses, paging, filtering, retries or partial updates."
 license: "MIT"
 ---
 

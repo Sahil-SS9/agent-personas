@@ -1,6 +1,6 @@
 ---
 name: "system-governance-and-adoption"
-description: "Govern contributions, lint drift, and track adoption as the success metric."
+description: "Govern contributions, lint drift, and track adoption as the success metric. Use when teams ignore or bypass a design system, or contributions need rules."
 license: "MIT"
 ---
 

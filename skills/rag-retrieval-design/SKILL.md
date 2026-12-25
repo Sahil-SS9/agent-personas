@@ -1,6 +1,6 @@
 ---
 name: "rag-retrieval-design"
-description: "Design retrieval-augmented generation: chunking, retrieval quality and grounding."
+description: "Design retrieval-augmented generation: chunking, retrieval quality and grounding. Use when a chatbot over documents gives wrong, missing or made-up answers. For the whole system use ai-systems-rag-architecture."
 license: "MIT"
 ---
 

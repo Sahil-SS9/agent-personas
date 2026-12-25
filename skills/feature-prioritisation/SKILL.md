@@ -1,6 +1,6 @@
 ---
 name: "feature-prioritisation"
-description: "Score and sequence features with RICE/WSJF plus explicit confidence levels."
+description: "Score and sequence features with RICE/WSJF plus explicit confidence levels. Use when there are more ideas than capacity, or asked what to build first."
 license: "MIT"
 ---
 # Feature Prioritisation

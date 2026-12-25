@@ -3,5 +3,9 @@
   "release_version": "0.5.0",
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Structurally authored 2026-10-09 from the hotel design-ceiling study (Claude-built pages rejected for CSS-drawn illustration beside generated photography); behaviourally unbenchmarked - no uplift claimed.",
-  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced."
+  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+  "release_skill_sha256": "e6a2e59b845aa1a29f75ebde906017b34da4e78ccc181bd276c7cf8b6c736f8f",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: unity-mod-building
-description: "Build Unity game mods with BepInEx or MelonLoader, Harmony patches and IL2CPP interop."
+description: "Build Unity game mods with BepInEx or MelonLoader, Harmony patches and IL2CPP interop. Use when the game runs on Unity."
 version: 0.1.0
 author: Hermes
 license: MIT

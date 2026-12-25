@@ -1,6 +1,6 @@
 ---
 name: "ux-flow-and-heuristics"
-description: "Design flows that never make users think; apply usability heuristics systematically."
+description: "Design flows that never make users think; apply usability heuristics systematically. Use when designing or fixing sign-up, checkout, onboarding or any multi-step flow."
 license: "MIT"
 ---
 

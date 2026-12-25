@@ -1,9 +1,12 @@
 {
   "skill": "build-ci-and-package-artifact-sprawl-control",
   "release_version": "0.3.0",
-  "release_skill_sha256": "a090883008c6dd1f0e676dc33925b27f5b58165614bdb5a3dec3b0c0c926af74",
+  "release_skill_sha256": "8e32b529f076df49db8fa13e8f4d22f6e5ce67d8bdf72eb04ca066f3a5081db4",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

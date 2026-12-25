@@ -1,6 +1,6 @@
 ---
 name: "reactive-render-verification"
-description: "Verify the built interface against the approved design direction: rendered fidelity, content honesty and live interaction evidence."
+description: "Verify the built interface against the approved design direction: rendered fidelity, content honesty and live interaction evidence. Use when a page is built and you must confirm it matches the approved design."
 license: "MIT"
 ---
 

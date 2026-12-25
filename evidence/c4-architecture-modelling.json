@@ -1,7 +1,7 @@
 {
   "skill": "c4-architecture-modelling",
   "release_version": "0.9.0",
-  "release_skill_sha256": "e1f2eb728595e6d393a3ae945cf6a60832f32554ab2057c5007cbfdcdfa00d3d",
+  "release_skill_sha256": "94c90a06138b4f420dd9d99ae9bc25df148647e8983a070a56852c18159140dd",
   "source_skill_sha256": "2d0127228079caeae9f5f29ad45e9c8795efc2fcbbf4823a85c9982381d68224",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 5,
     "delta": 2,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

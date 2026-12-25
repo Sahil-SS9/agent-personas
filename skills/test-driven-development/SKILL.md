@@ -1,6 +1,6 @@
 ---
 name: "test-driven-development"
-description: "Build production behaviour through witnessed RED, minimal GREEN and safe refactoring."
+description: "Build production behaviour through witnessed RED, minimal GREEN and safe refactoring. Use when adding or changing behaviour in code, or when asked for TDD."
 license: "MIT"
 ---
 # Test-Driven Development

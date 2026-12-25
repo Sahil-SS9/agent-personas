@@ -1,6 +1,6 @@
 ---
 name: "confidence-and-calibration-mechanics"
-description: "Read a model is confidence distribution correctly, and tell a genuinely discriminative model from one that scores everything the same."
+description: "Read a model's confidence scores correctly, and spot one that scores everything the same. Use when setting a threshold, or when a classifier looks accurate but filters nothing."
 license: "MIT"
 ---
 

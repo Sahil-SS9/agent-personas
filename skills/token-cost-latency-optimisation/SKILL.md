@@ -1,6 +1,6 @@
 ---
 name: "token-cost-latency-optimisation"
-description: "Optimise prompt and agent loops for token cost and latency without losing quality."
+description: "Optimise prompt and agent loops for token cost and latency without losing quality. Use when an AI feature is too slow or expensive."
 license: "MIT"
 ---
 

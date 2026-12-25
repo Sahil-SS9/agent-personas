@@ -1,6 +1,6 @@
 ---
 name: "design-token-architecture"
-description: "Define and govern semantic tokens layered over primitives."
+description: "Define and govern semantic tokens layered over primitives. Use when setting up or restructuring colours, spacing and type as tokens or variables."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "service-blueprinting"
-description: "Map a customer journey onto the service system behind it: frontstage, backstage, support, owners and wait points."
+description: "Map a customer journey onto the service system behind it: frontstage, backstage, support, owners and wait points. Use when a service breaks down between teams, or handoffs and waits need mapping."
 license: "MIT"
 ---
 

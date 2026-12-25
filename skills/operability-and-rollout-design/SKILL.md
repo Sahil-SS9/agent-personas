@@ -1,6 +1,6 @@
 ---
 name: "operability-and-rollout-design"
-description: "Design for running the system: SLIs and alerts, the four golden signals, dashboards, logs and traces, safe staged rollout and rollback, migrations and runbooks."
+description: "Design for running the system: SLIs and alerts, the four golden signals, dashboards, logs and traces, safe staged rollout and rollback, migrations and runbooks. Use when planning how a new system will be monitored, deployed and rolled back."
 license: "MIT"
 ---
 

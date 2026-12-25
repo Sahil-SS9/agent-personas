@@ -1,7 +1,7 @@
 {
   "skill": "search-acquisition-audit",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "a9e57201d43b667df511b33a358da45d13e3d3fe6c48ba24a2ec3737614302ee",
+  "release_skill_sha256": "544272c825753986125cf12717be6ac44b1860daa420c613d8cb4550cc1edd13",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

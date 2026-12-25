@@ -1,7 +1,7 @@
 {
   "skill": "service-blueprinting",
   "release_version": "0.9.0",
-  "release_skill_sha256": "cfb70f2e2ae563cbdda1c672cb6fa6110b7a2cb0478c110184cd475e8b7aede5",
+  "release_skill_sha256": "5a589f0f2d23a2a0005fbf401ce093a2fced11b20475c287b94ede97426ecd75",
   "source_skill_sha256": "52aa5ccf683d4246d5d56065f7d8533341596d33cdc41d7bcee234486418c374",
   "author_credit": "Sahil Saghir",
   "validation": "Structural catalogue gate passed; paired diagnostic benchmark on one model (concept-presence rubric), not a sealed multi-model efficacy estimate. Verify behaviour in your own harness.",
@@ -15,5 +15,8 @@
     "max_score": 8,
     "delta": 0,
     "limit": "Diagnostic on one model; concept presence, not deep efficacy. No cross-model generalisation claimed."
-  }
+  },
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

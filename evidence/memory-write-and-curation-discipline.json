@@ -1,7 +1,7 @@
 {
   "skill": "memory-write-and-curation-discipline",
   "release_version": "0.10.0-draft",
-  "release_skill_sha256": "80d87533ae3385512aae8745b093010c66aa97509cc3de01d086bb7c14b8bf2d",
+  "release_skill_sha256": "b2f72942e0494e393161d82de8e51664ca0e5ce7cbed6bc91e50a3c97235fd45",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir",
   "provenance": "authored-for-release",
@@ -11,6 +11,7 @@
   "scope_notes": [
     "No behavioural evidence: instruction text only.",
     "No universal model or harness performance claim.",
-    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }

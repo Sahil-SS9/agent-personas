@@ -1,9 +1,12 @@
 {
   "skill": "defence-surface-coverage-and-rail-placement",
   "release_version": "0.3.0",
-  "release_skill_sha256": "e8b6d0d43ed2ff15f8fd356728476096e6fda7c85e309e39f78c60506dc69a3b",
+  "release_skill_sha256": "d1c515137160703ff1c474adfba09a3d688aa03ca6fae2fea8bba9dc21f1bbab",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

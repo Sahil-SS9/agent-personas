@@ -1,8 +1,11 @@
 {
   "skill": "automation-cost-budgeting",
   "release_version": "0.3.0",
-  "release_skill_sha256": "8268599a710d35339de04319737b82375af6d7b76ef219da1537f7e668434439",
+  "release_skill_sha256": "2fca43112dd5ea1c958615cf4ecf2e5fb6a5633a362533a3c9d7b21730e82da6",
   "source_skill_sha256": "534c2505532336e5bf659ea4ad60cb33bba376ff0e4be2a2ac23dd4321646a93",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

@@ -1,9 +1,12 @@
 {
   "skill": "agent-artifact-attribution-and-scratch-routing",
   "release_version": "0.3.0",
-  "release_skill_sha256": "97dd65b51d39ddcb4ba15f24f1168ac88e8d026502e9931093b0d08ed4f656ad",
+  "release_skill_sha256": "45bc384105981d16ca7f3f6819e4693de58ad14cee8f9d322743dafd46a96ef6",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
+  ]
 }

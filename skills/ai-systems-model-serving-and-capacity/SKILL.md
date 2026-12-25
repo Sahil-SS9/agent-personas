@@ -1,6 +1,6 @@
 ---
 name: "ai-systems-model-serving-and-capacity"
-description: "AI and LLM systems: plan model access and serving: hosted API versus self-hosted, token-based capacity and latency (time to first token, per-token time), GPU memory and batching, rate limits, provider failover, caching and cost per request."
+description: "AI systems: plan hosted or self-hosted model access, token capacity, latency, rate limits, failover and cost. Use when choosing between an API and your own GPUs, or sizing an AI feature."
 license: "MIT"
 ---
 

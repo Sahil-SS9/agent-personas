@@ -1,6 +1,6 @@
 ---
 name: "prompt-interface-design"
-description: "Design prompts as versioned, structured interfaces with stated contracts."
+description: "Design prompts as versioned, structured interfaces with stated contracts. Use when writing or improving a system prompt or reusable prompt."
 license: "MIT"
 ---
 

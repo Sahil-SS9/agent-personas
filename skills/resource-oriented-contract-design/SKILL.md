@@ -1,6 +1,6 @@
 ---
 name: "resource-oriented-contract-design"
-description: "Design API contracts around resources and standard methods, not internal schemas."
+description: "Design API contracts around resources and standard methods, not internal schemas. Use when designing or reviewing REST-style endpoints, resources or methods."
 license: "MIT"
 ---
 

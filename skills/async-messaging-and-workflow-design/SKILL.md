@@ -1,6 +1,6 @@
 ---
 name: "async-messaging-and-workflow-design"
-description: "Design queues, streams, pub/sub and long-running workflows: delivery guarantees, ordering keys, idempotent consumers, retries and dead letters, backpressure, backlog recovery and fairness."
+description: "Design queues, streams and long-running workflows with safe retries, ordering and dead letters. Use when work should happen in the background, or a queue backs up, loses or repeats messages."
 license: "MIT"
 ---
 

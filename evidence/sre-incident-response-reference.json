@@ -1,7 +1,7 @@
 {
   "skill": "sre-incident-response-reference",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "aeb0a2fb25161de709dd20c1b6f4b7af9fa5c04f6016851fecd3306c142bed47",
+  "release_skill_sha256": "2c4fb6f824552d6f2a113cba326c2e2b0f2d9ed9a76bd3a146960ba03a2c6b78",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [],
@@ -10,6 +10,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Earlier results apply to earlier bytes."
   ]
 }
