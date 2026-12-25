@@ -24,7 +24,10 @@ license: "MIT"
    corroboration), medium (credible secondary only), low (single unverified
    source). State the grade inline in output.
 3. Conflicting sources: report the conflict with both positions cited;
-   never average them into false consensus.
+   never average them into false consensus. Be most careful with the page
+   that states the answer outright: check it against the underlying
+   records (filings, data, original documents) before preferring it, and
+   follow the records when they disagree.
 4. Numeric claims get the statistics lens: sample size and selection,
    denominator, baseline, absolute-vs-relative framing, and who funded the
    underlying measurement (Huff/Spiegelhalter checklist).

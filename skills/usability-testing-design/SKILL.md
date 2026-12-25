@@ -13,7 +13,8 @@ Watch what people do, don't ask if they liked it.
 - Don't lead or rescue; let them struggle so you see the real friction.
 
 ## 2. Small n, big signal
-- A handful of users surfaces most usability issues; you don't need statistical scale to find broken flows.
+- A handful of users per distinct user group surfaces the common problems in one flow; you don't need statistical scale to find broken flows. It does not measure how often a problem happens, and rarer problems need more people or another round.
+- AI reviews of a screen can list candidate issues. Have a person set the severity, because repeated AI severity ratings disagree.
 - Test early and often on prototypes, not just finished products.
 
 ## 3. Capture the friction

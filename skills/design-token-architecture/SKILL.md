@@ -14,7 +14,7 @@ Building or evolving any design system.
 2. Name by purpose, not appearance (danger-red not #ff0000-dark): names survive rebrands and theming.
 3. Document every token: name, value, usage rule, do-not-use-with. A token without governance rots into two.
 4. Theme support from day one: light/dark/high-contrast mapped at the semantic layer; primitives untouched.
-5. Version and publish token sets like code: changelog, semver, breaking-change policy.
+5. Store tokens in the Design Tokens Community Group format (stable since 2025.10: `$value`, `$type`, aliases in braces) so design tools and build tools read the same file; convert to CSS or native formats as a build step. Version and publish token sets like code: changelog, semver, breaking-change policy.
 
 ## Decision rules
 - One value, one token: duplicated values get consolidated before they diverge.

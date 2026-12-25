@@ -10,7 +10,7 @@ license: "MIT"
 Finalising any API contract: errors and client-facing mechanics are part of the contract, not afterthoughts.
 
 ## Procedure
-1. Design the error structure with stable codes and consistent shape; document every error with the same rigour as success paths.
+1. Design the error structure with stable codes and consistent shape; document every error with the same rigour as success paths. For HTTP APIs default to problem details (RFC 9457, `application/problem+json`): `type`, `title`, `status`, `detail`, `instance`, plus your own extension fields. Clients should branch on `type`, never on the human-readable text.
 2. Distinguish client-fault (fix the request) from server-fault (retry with backoff) in the error semantics; clients will build retry logic on this — make it reliable.
 3. Treat as first-class: pagination (default page sizes that don't silently change old-client assumptions), filtering, field masks for partial updates, long-running operations for slow work, request identification for deduplication.
 4. Make Create idempotent (client-supplied IDs or idempotency keys) so network retries converge instead of duplicating.

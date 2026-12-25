@@ -18,6 +18,8 @@ Used-goods, one-off, or bulk purchases where negotiation applies.
 
 ## Decision rules
 - Walk away at BATNA: a deal slightly better than a bad one is still bad.
+- Before the first message, write a trade sheet: opening offer, target, walk-away, and what each concession must buy, with a value beside each item. Check every counter against the sheet, not against the seller's opening number.
+- When the other side is an automated agent, share only what this deal needs. Longer chats leak more: decline questions about budget, urgency or personal circumstances.
 - Never reveal the budget ceiling; negotiate against criteria, not against feelings.
 - Time pressure cuts both ways: if the seller is rushed, so is the deal quality.
 

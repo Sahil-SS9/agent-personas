@@ -1,9 +1,12 @@
 {
   "skill": "rail-adversarial-review",
   "release_version": "0.3.0",
-  "release_skill_sha256": "8d4538c1603f08348b1b3d8913c39982dc212824db71235461d06906f7240316",
+  "release_skill_sha256": "fb4ba604342cf72fd53797851ccf80161d278f44a32e6bb4006e11e941c33ee3",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+  ]
 }

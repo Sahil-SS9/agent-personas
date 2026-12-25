@@ -13,7 +13,7 @@ Designing the data platform or adding a workload class.
 1. Characterise the workload: BI/analytics (SQL, concurrent scans), ML (raw scale, schema-light), real-time (seconds), archival (cheap, rare).
 2. Match architecture: warehouse for governed BI; lake/table formats (iceberg-style) for flexible scale with ACID; streaming only when latency genuinely demands; object storage for raw/archive with lifecycle rules.
 3. Layer medallion-style: raw (immutable, cheap) → cleaned (validated, deduplicated) → modelled (dimensional, served). Contracts between layers; cost tracked per layer.
-4. Design for the failure modes: small files (compaction), schema drift (evolution policy), late data (watermarks), deletion (GDPR-ready design).
+4. Pin the table-format version every engine must read and write (for Iceberg, version 3 is adopted and version 4 is still in development) and check reader support before upgrading: older readers may misread newer tables. Design for the failure modes: small files (compaction), schema drift (evolution policy), late data (watermarks), deletion (GDPR-ready design).
 5. Reassess when workloads change; architectures follow requirements, not conferences.
 
 ## Decision rules

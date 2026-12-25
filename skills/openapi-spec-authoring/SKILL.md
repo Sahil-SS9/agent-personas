@@ -18,6 +18,8 @@ The spec is the contract; write it first and keep it true.
 
 ## 3. Keep it honest
 - Validate the running API against the spec in CI; drift is a bug.
+- Compare each spec change with the published version using a breaking-change checker, and fail the build on an unapproved break.
+- State the OpenAPI version and confirm every tool in the chain (linter, generator, gateway, docs) supports it before adopting newer 3.2 features.
 - Generate docs and clients from the spec so they can't disagree.
 
 ## Voice

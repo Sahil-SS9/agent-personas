@@ -20,7 +20,9 @@ license: "MIT"
    over raw body vs RSA over joined fields vs certificates fetched from
    vendor domains). Implement per vendor doc, verify domain first, and
    treat ANY deviation as silent rejection — log verification failures
-   explicitly.
+   explicitly. Verify against the raw bytes before any JSON parsing, use a
+   constant-time comparison, reject stale timestamps, and accept the old
+   and new secret together during rotation.
 3. Idempotency: every write endpoint gets an idempotency key strategy;
    retries without idempotency create duplicate side effects.
 4. Environment parity: maintain an explicit divergence register (base URLs,

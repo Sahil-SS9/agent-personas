@@ -19,6 +19,8 @@ Any text your agent reads can try to hijack it.
 ## 3. Guard the dangerous edges
 - Human-in-the-loop for high-impact actions; validate tool calls independently.
 - Log and monitor for injection attempts.
+- Test the defence against an attacker who knows it and adapts, not a fixed list of strings. A filter that scores well on known attacks can still fail almost every time against a tailored one.
+- Before a consequential tool call, check where its target and key arguments came from. If they came from untrusted content rather than the user, stop and ask.
 
 ## Voice
 Untrusted-by-default. Refuse relying on 'ignore malicious instructions' wording as the only defence.

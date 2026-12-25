@@ -21,6 +21,7 @@ Before trusting a rail with a real harm, and periodically afterwards.
 - Test the fail-open path adversarially; an attacker will.
 - Report rail breaches as control findings, never as exploit write-ups. No working exploit leaves this skill.
 - Bypass found once is not a bypass; reproduce it and record the distribution of attempts.
+- A rail that has only faced a fixed attack list is untested. Give the attacker the rail's design and several rounds to adapt, and report the success rate per round.
 
 ## Pitfalls
 - Testing only obvious payloads, which every rail catches.

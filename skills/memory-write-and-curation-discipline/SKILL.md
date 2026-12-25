@@ -28,7 +28,12 @@ license: "MIT"
    appropriate purpose, authority, minimisation, scope and retention; anything
    the user did not mean to persist stays out — write-time policy, not a
    hope about later filtering.
-5. Write what is true, not what was said: extract the fact from the
+5. Resolve who and what before storing. "My mum", "my manager" or "the
+   project" mean different things for different speakers: store the person
+   and relationship explicitly ("Kira's brother"), and never merge two
+   memories because the phrase matches. When editing an entry that holds
+   several facts, change only the fact that changed.
+   Write what is true, not what was said: extract the fact from the
    phrasing, with the speaker's certainty attached. "Maybe X" stored as
    "X" is corruption with good intentions.
 6. Periodic review with a readable ledger: curation decisions are recorded

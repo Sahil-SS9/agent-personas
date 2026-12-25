@@ -1,7 +1,7 @@
 {
   "skill": "third-party-api-integration",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "3b479e1d65ad0fd7f8d839ffd2af88d2971a8c252b29fe2288cc6ec48b360d34",
+  "release_skill_sha256": "f80d43f53f0bfefd54d565f326c958a8dcc56536f72183690b493b51a22b872b",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
   ]
 }

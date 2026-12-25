@@ -1,8 +1,11 @@
 {
   "skill": "negotiation-batna-discipline",
   "release_version": "0.3.0",
-  "release_skill_sha256": "358be4eff9d6765a28487afd2e729a58e69b467c7c035d9bd2a45455a99c22ff",
+  "release_skill_sha256": "07c54d8aeaad985a755a6c7f88e995bf857eff107ff45ec66a5974940f0bbe9d",
   "source_skill_sha256": "91564d04d531e7d2dfced3ddc8ebfcf8243b282330ddcc3096a86dada2e37ed6",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026 update: small method addition. Not benchmarked; earlier results apply to earlier bytes."
+  ]
 }

@@ -15,6 +15,7 @@ Plan backwards from the goal, with numbers that don't lie to you.
 ## 2. Honest assumptions
 - Use realistic real (inflation-adjusted) returns; don't plan on optimistic nominal numbers.
 - Model a range, not a single line; markets don't return the average every year.
+- Compute with a short script or spreadsheet and show the formula, never by mental arithmetic. State the inflation, fee and return assumptions beside the result, and show at least a poor, middle and good case.
 
 ## 3. Review and adjust
 - Check progress on a schedule and adjust contributions, not panic on volatility.

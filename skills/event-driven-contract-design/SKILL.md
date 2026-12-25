@@ -18,6 +18,7 @@ Async contracts are promises too — with harder failure modes.
 
 ## 3. Webhooks need a contract
 - Retries with backoff, signatures for authenticity, and a replay/dead-letter path.
+- Prefer the Standard Webhooks shape over inventing one: a unique message ID, a timestamp and a signature computed over ID, timestamp and raw body. Receivers reject old timestamps to stop replays and use the ID to ignore duplicates. Allow several signatures at once so secrets can be rotated without downtime.
 - Document expected consumer response and timeout.
 
 ## Voice

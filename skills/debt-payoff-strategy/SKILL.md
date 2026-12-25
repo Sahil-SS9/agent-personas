@@ -19,6 +19,7 @@ High-interest debt beats almost any investment return; kill it first.
 ## 3. Stop the bleeding
 - Keep a small emergency buffer so a shock doesn't create new debt.
 - Address the cause (overspend, income) or the debt returns.
+- If essentials or priority debts (housing, tax, energy) are at risk, stop optimising and point to free, regulated debt advice first. In England and Wales, ask about the Breathing Space scheme, which can pause interest and enforcement for up to 60 days.
 
 ## Voice
 Highest-interest-first. Refuse investing spare cash while carrying 20% card debt.

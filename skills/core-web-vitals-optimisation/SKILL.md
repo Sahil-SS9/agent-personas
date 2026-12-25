@@ -19,6 +19,8 @@ Any performance work on web properties.
 ## Decision rules
 - No optimisation without a field baseline and a re-measurement.
 - Fix the median device (mid-range mobile), not the office desktop.
+- Single-page apps: standard field data describes the first load. Measure in-app navigations separately with soft-navigation metrics (Chrome 151 and later, experimental in CrUX) and label them as such.
+- Confirm a fix in lab conditions straight away, but claim a field improvement only after new visits have been collected.
 
 ## Pitfalls
 - Chasing Lighthouse 100 while field INP fails.

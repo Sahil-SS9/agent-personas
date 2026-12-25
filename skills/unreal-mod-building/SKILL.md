@@ -20,7 +20,7 @@ license: MIT
   - `RegisterHook("/Script/Engine.PlayerController:ClientRestart", fn)` to run on engine events.
   - `NotifyOnNewObject`, `FindFirstOf("PlayerCharacter")`, read/write UProperties, call UFunctions.
   - Use `ExecuteInGameThread` for anything that touches the world.
-- **C++ mods** for heavy work, from the UE4SS C++ template.
+- **C++ mods** for heavy work, from the UE4SS C++ template. UE4SS 4.0 builds with CMake by default; binaries built through the older xmake route may not be compatible. It also dumps the full reflection graph to `.jmap`, useful for finding types.
 - **Live View** and the SDK/header dump find the class, property and function names you need. Read the bundled example mods first.
 
 ## 3. Route B: pak mods (assets and blueprints)

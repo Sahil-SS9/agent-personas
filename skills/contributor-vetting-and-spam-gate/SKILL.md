@@ -15,6 +15,7 @@ An unfamiliar account opens an issue or pull request, or an item touches CI, sec
 3. Check whether the change touches CI configuration, secrets, dependency manifests or release paths.
 4. Apply the review-readiness gate: is this worth the maintainer's time, and what is the cheapest way to find out?
 5. Label, route, and where relevant request the disclosure the policy requires.
+6. If low-quality volume keeps outrunning review time, propose a platform limit rather than more triage. GitHub can restrict new pull requests to collaborators, or switch pull requests off. Say what it costs genuine newcomers, and give a review date.
 
 ## Decision rules
 - Vet for spend-worthiness, not authorship. This is a readiness gate, not an AI detector.

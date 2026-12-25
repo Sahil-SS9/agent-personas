@@ -6,7 +6,8 @@
 - MCP skills (mcp-spec-reference, mcp-integration-engineering, mcp-client-setup, mcp-troubleshooting) now cover the stateless 2026-07-28 protocol revision alongside older handshake-based servers, and say which rules apply to which.
 - Security skills now follow the current OWASP Top 10 (2025), ATT&CK tactics and detection strategies, and NIST incident-response guidance. Vulnerability ranking names its inputs: known exploitation, EPSS, exposure and CVSS 4.0.
 - Travel skills check the destination's own passport rule and any border registration scheme instead of assuming six months. Accessibility skills no longer quote a fixed share of issues that automated tools find, and ask for a behaviour re-test after fixes. Review spacing depends on when the knowledge is needed. Release metrics include deployment rework rate. The capa adapter requires version 10 or later for untrusted files.
-- These are factual and wording corrections. They have not been benchmarked.
+- Small method updates in 22 skills. API and integration: problem-details errors, breaking-change checks, the Standard Webhooks shape, raw-byte signature checks and secret rotation. Reliability and data: starting burn-rate alert thresholds and table-format version pinning. Research: re-open every citation against the sentence it supports, and check pages that state the answer outright. Agent safety and memory: adaptive attack tests, provenance checks before consequential calls, and speaker-aware memory writes. Also money, travel, negotiation, UX research, maintainer, performance, design-token, reverse-engineering and modding updates.
+- None of these corrections and updates has been benchmarked.
 
 ## 0.11.0 (drafts)
 

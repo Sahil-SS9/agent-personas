@@ -14,7 +14,10 @@ license: "MIT"
 1. Build day-by-day from the research output. Each day gets:
    - ONE named anchor activity + ONE named backup (weather/closure cover)
    - Meals with named venues and the REASON for each pick
-   - Realistic transit times between stops — never idealised map estimates
+   - Realistic transit times between stops — never idealised map estimates.
+     Look up journey, queue and border-control times for that day and hour,
+     then total each day (travel + queues + visits + meals + buffers) and
+     the whole trip's cost with a short script; fix any day that does not fit
 2. Pacing rules (non-negotiable):
    - 30-60 minutes buffer between major activities
    - Maximum 3-4 major attractions per day
