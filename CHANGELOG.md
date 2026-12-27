@@ -9,6 +9,7 @@
 - Small method updates in 23 skills. API and integration: problem-details errors, breaking-change checks, the Standard Webhooks shape, raw-byte signature checks and secret rotation. Reliability and data: starting burn-rate alert thresholds and table-format version pinning. Research: re-open every citation against the sentence it supports, and check pages that state the answer outright. Agent safety and memory: adaptive attack tests, provenance checks before consequential calls, and speaker-aware memory writes. Also money, travel, negotiation, UX research, maintainer, performance, design-token, reverse-engineering and modding updates.
 - Skill descriptions: 309 more now say when to use the skill, in the words people use when they ask, and point to a neighbouring skill where two could be confused. Every skill in the catalogue now has a trigger. Methods are unchanged.
 - None of these corrections and updates has been benchmarked.
+- New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The script has its own tests. The skill has not been independently tested or reviewed, and no improvement is claimed.
 
 ## 0.11.0 (drafts)
 
