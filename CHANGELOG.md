@@ -10,6 +10,7 @@
 - Skill descriptions: 309 more now say when to use the skill, in the words people use when they ask, and point to a neighbouring skill where two could be confused. Every skill in the catalogue now has a trigger. Methods are unchanged.
 - None of these corrections and updates has been benchmarked.
 - New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The script has its own tests. The skill has not been independently tested or reviewed, and no improvement is claimed.
+- Technical Writer (persona 0.4.0, bundle 0.4.0) now includes run-the-docs and runs pages that hold commands or code before calling them finished. Other members are unchanged. Not benchmarked.
 
 ## 0.11.0 (drafts)
 

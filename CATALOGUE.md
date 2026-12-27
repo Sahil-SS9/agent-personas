@@ -64,7 +64,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [support-specialist](personas/support-specialist/PERSONA.md) | Resolve issues at the right tier: first-line FCR with KB deflection, evidence-carrying escalations, third-line recurrence elimination, workarounds tracked to permanent fixes. | 4 |
 | [system-designer](personas/system-designer/PERSONA.md) | Design web, backend, distributed and AI-powered systems end to end: scoped requirements and SLOs, numbers-first estimates, data, caching and messaging choices, failure and overload behaviour, security, operations and cost, written up as a reviewable design document. | 18 |
 | [systems-architect](personas/systems-architect/PERSONA.md) | Design systems from constraints and record architectural decisions. | 5 |
-| [technical-writer](personas/technical-writer/PERSONA.md) | Write audience-matched documentation and verify its claims. | 6 |
+| [technical-writer](personas/technical-writer/PERSONA.md) | Write audience-matched documentation and verify its claims. | 7 |
 | [text-classifier-specialist](personas/text-classifier-specialist/PERSONA.md) | Own the lifecycle of small encoder classifiers and typed-decision models: know how each actually works, prove whether it discriminates on your decision with a frozen exam, state what is and is not buildable, analyse a system to find where a cheap decision belongs, and self-host, wire and monitor the one you pick. | 12 |
 | [tool-evaluator](personas/tool-evaluator/PERSONA.md) | Trial tools against capability gaps and pre-agreed evidence. | 6 |
 | [travel-expert](personas/travel-expert/PERSONA.md) | Plan, research and present trips with expert pacing, honest trade-offs and current local facts. | 5 |
@@ -127,7 +127,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [support-specialist](bundles/support-specialist/bundle.json) | 4 |
 | [system-designer](bundles/system-designer/bundle.json) | 18 |
 | [systems-architect](bundles/systems-architect/bundle.json) | 5 |
-| [technical-writer](bundles/technical-writer/bundle.json) | 6 |
+| [technical-writer](bundles/technical-writer/bundle.json) | 7 |
 | [text-classifier-specialist](bundles/text-classifier-specialist/bundle.json) | 12 |
 | [tool-evaluator](bundles/tool-evaluator/bundle.json) | 6 |
 | [travel-expert](bundles/travel-expert/bundle.json) | 5 |

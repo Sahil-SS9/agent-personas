@@ -1,13 +1,14 @@
 {
   "name": "technical-writer",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "members": [
     "diataxis-doc-typing",
     "precision-editing",
     "docs-lifecycle-ownership",
     "docset-information-architecture",
     "reference-doc-generation",
-    "technical-diagramming"
+    "technical-diagramming",
+    "run-the-docs"
   ],
   "persona": "technical-writer"
 }

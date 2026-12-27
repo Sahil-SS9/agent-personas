@@ -330,7 +330,7 @@ Conditional tool adapters: ghidra-workflow-adapter, frida-tracing-adapter, angr-
 | [text-classifier-specialist](personas/text-classifier-specialist/PERSONA.md) | [text-classifier-specialist](bundles/text-classifier-specialist/bundle.json) | Evaluate, host and monitor small classifiers and decision models. | 12 |
 | [knowledge-librarian](personas/knowledge-librarian/PERSONA.md) | [knowledge-librarian](bundles/knowledge-librarian/bundle.json) | Curate knowledge, memory and skills with provenance and freshness. | 9 |
 | No matching persona | [knowledge-librarian-bundle](bundles/knowledge-librarian-bundle/bundle.json) | Maintain linked knowledge, memory and the shared skill library. | 9 |
-| [technical-writer](personas/technical-writer/PERSONA.md) | [technical-writer](bundles/technical-writer/bundle.json) | Write audience-matched documentation and verify its claims. | 6 |
+| [technical-writer](personas/technical-writer/PERSONA.md) | [technical-writer](bundles/technical-writer/bundle.json) | Write audience-matched documentation and verify its claims. | 7 |
 | [tool-evaluator](personas/tool-evaluator/PERSONA.md) | [tool-evaluator](bundles/tool-evaluator/bundle.json) | Trial tools against capability gaps and pre-agreed evidence. | 6 |
 
 <details>
@@ -382,7 +382,7 @@ Conditional tool adapters: ghidra-workflow-adapter, frida-tracing-adapter, angr-
 
 #### technical-writer
 
-[diataxis-doc-typing](skills/diataxis-doc-typing/SKILL.md) · [precision-editing](skills/precision-editing/SKILL.md) · [docs-lifecycle-ownership](skills/docs-lifecycle-ownership/SKILL.md) · [docset-information-architecture](skills/docset-information-architecture/SKILL.md) · [reference-doc-generation](skills/reference-doc-generation/SKILL.md) · [technical-diagramming](skills/technical-diagramming/SKILL.md)
+[diataxis-doc-typing](skills/diataxis-doc-typing/SKILL.md) · [precision-editing](skills/precision-editing/SKILL.md) · [docs-lifecycle-ownership](skills/docs-lifecycle-ownership/SKILL.md) · [docset-information-architecture](skills/docset-information-architecture/SKILL.md) · [reference-doc-generation](skills/reference-doc-generation/SKILL.md) · [technical-diagramming](skills/technical-diagramming/SKILL.md) · [run-the-docs](skills/run-the-docs/SKILL.md)
 
 #### tool-evaluator
 
