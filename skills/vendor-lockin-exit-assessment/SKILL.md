@@ -1,6 +1,6 @@
 ---
 name: "vendor-lockin-exit-assessment"
-description: "Assess vendor lock-in and design an exit before committing."
+description: "Assess vendor lock-in and design an exit before committing. Use when choosing or renewing a vendor or platform, or when asked how hard it would be to leave."
 license: "MIT"
 ---
 

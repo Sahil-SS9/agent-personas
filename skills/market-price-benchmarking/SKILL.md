@@ -1,6 +1,6 @@
 ---
 name: "market-price-benchmarking"
-description: "Benchmark fair market price and buy timing before negotiating."
+description: "Benchmark fair market price and buy timing before negotiating. Use when asked what something should cost, whether a price is fair, or whether to buy now or wait."
 license: "MIT"
 ---
 

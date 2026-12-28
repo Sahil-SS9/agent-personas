@@ -1,6 +1,6 @@
 ---
 name: "tax-wrapper-optimisation"
-description: "Use tax-advantaged wrappers and allowances before taxable accounts."
+description: "Use tax-advantaged wrappers and allowances before taxable accounts. Use when deciding where to put savings or investments, such as a pension, ISA or ordinary account."
 license: "MIT"
 ---
 

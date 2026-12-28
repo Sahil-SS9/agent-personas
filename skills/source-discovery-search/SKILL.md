@@ -1,6 +1,6 @@
 ---
 name: "source-discovery-search"
-description: "Find candidate sources online and locally, then confirm with the user before proceeding."
+description: "Find candidate sources online and locally, then confirm with the user before proceeding. Use when asked to find where to buy something, or to compare shops, marketplaces and second-hand options."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "verdict-and-terms-change-governance"
-description: "Re-test when a provider changes and communicate the change: verdicts expire, and silent term changes are the common failure."
+description: "Re-test when a provider changes and communicate the change: verdicts expire, and silent term changes are the common failure. Use when a provider changes its prices, terms, models or owner, or when an old verdict may be out of date."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "bpmn-xml-authoring-and-validation"
-description: "Write BPMN 2.0 XML with diagram interchange that imports into modelling tools and Lucidchart, then prove it with a structural checker, bpmnlint and a reference parser before handing it over."
+description: "Write BPMN 2.0 XML with diagram interchange that imports into modelling tools and Lucidchart, then prove it with a structural checker, bpmnlint and a reference parser before handing it over. Use when a process map must open in Lucidchart, Camunda or similar, or an import shows an empty canvas."
 license: "MIT"
 ---
 

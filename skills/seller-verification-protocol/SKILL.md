@@ -1,6 +1,6 @@
 ---
 name: "seller-verification-protocol"
-description: "Verify sellers and listings before money moves; buyer-protected rails only."
+description: "Verify sellers and listings before money moves; buyer-protected rails only. Use when buying from an unfamiliar seller or listing, or when an offer might be a scam."
 license: "MIT"
 ---
 

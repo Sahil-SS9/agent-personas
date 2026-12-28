@@ -1,6 +1,6 @@
 ---
 name: "price-claim-sanity-check"
-description: "Test a price against the upstream reference: anything materially below wholesale needs an explanation before it becomes a recommendation."
+description: "Test a price against the upstream reference: anything materially below wholesale needs an explanation before it becomes a recommendation. Use when an API, model or hosting price looks unusually cheap, especially from a reseller."
 license: "MIT"
 ---
 

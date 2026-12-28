@@ -1,6 +1,6 @@
 ---
 name: "diagnostic-assessment-design"
-description: "Diagnose the learner's current level before teaching."
+description: "Diagnose the learner's current level before teaching. Use when starting with a new learner, or when someone is stuck and it is unclear what they have misunderstood."
 license: "MIT"
 ---
 

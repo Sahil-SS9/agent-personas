@@ -1,6 +1,6 @@
 ---
 name: "process-map-validation-and-signoff"
-description: "Prove process maps before sign-off: trace every element to evidence, run structural and cross-level consistency checks, walk paths with the people who do the work, and record versions, approvals and open questions."
+description: "Prove process maps before sign-off: trace every element to evidence, run structural and cross-level consistency checks, walk paths with the people who do the work, and record versions, approvals and open questions. Use when a process map is drafted and needs checking or approval."
 license: "MIT"
 ---
 

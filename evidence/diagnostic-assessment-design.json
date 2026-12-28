@@ -1,8 +1,11 @@
 {
   "skill": "diagnostic-assessment-design",
   "release_version": "0.3.0",
-  "release_skill_sha256": "cdc81a9af19a6de71bbdbf8e5b9d6bb89b4cc0e71512356ae33bcd0e78764e25",
+  "release_skill_sha256": "879160b9637cc233767c1443a3b384ed2c950966d484d121e2a15566974a8811",
   "source_skill_sha256": "e0064f8e3a45b70ac5b451dca5bc51659833f08025ae32bc19207fa4510fadd2",
   "author_credit": "Sahil Saghir, Hermes Agent",
-  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling."
+  "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Any earlier results apply to earlier bytes."
+  ]
 }

@@ -1,6 +1,6 @@
 ---
 name: "claim-verification"
-description: "Verify research claims via SIFT lateral reading and source tracing before use."
+description: "Verify research claims via SIFT lateral reading and source tracing before use. Use when a fact, statistic or quote will go into a report, decision or published content, or when sources disagree."
 license: "MIT"
 ---
 # Claim Verification
