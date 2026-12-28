@@ -1,6 +1,6 @@
 ---
 name: "ai-systems-architecture-patterns"
-description: "AI and LLM systems: choose the simplest architecture that works, from a single model call to workflows to agents, and add platform components (retrieval, guardrails, router, gateway, caches, write actions) only when needed."
+description: "Choose the simplest AI architecture that works, from one model call to workflows to agents, and add parts such as retrieval, guardrails or caching only when needed. Use when designing a product around an LLM, or choosing between a single call, a workflow, RAG and an agent."
 license: "MIT"
 ---
 

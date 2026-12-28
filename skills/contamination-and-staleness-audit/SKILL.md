@@ -1,6 +1,6 @@
 ---
 name: "contamination-and-staleness-audit"
-description: "Check evals for train/test leakage and saturation before trusting scores."
+description: "Check evals for train/test leakage and saturation before trusting scores. Use when a benchmark score looks too good, or when comparing models across time."
 license: "MIT"
 ---
 

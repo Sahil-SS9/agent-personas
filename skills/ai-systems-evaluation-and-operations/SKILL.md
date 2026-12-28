@@ -1,6 +1,6 @@
 ---
 name: "ai-systems-evaluation-and-operations"
-description: "AI and LLM systems: make AI components measurable and operable: evaluation sets before launch, online quality signals, tracing of model calls, versioned prompts and models, staged rollout of model changes, drift and feedback-loop monitoring."
+description: "Make AI features measurable and operable: evaluation sets before launch, live quality signals, tracing, versioned prompts and models, staged rollouts and drift checks. Use when an AI feature is heading for launch or already live and needs quality checks, tracing or a safe model upgrade."
 license: "MIT"
 ---
 

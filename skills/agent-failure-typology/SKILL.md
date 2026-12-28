@@ -1,6 +1,6 @@
 ---
 name: "agent-failure-typology"
-description: "Classify an agent failure before touching a fix: the failure class names the seam, and the seam names the fix."
+description: "Classify an agent failure before touching a fix: the failure class names the seam, and the seam names the fix. Use when an agent did something wrong and it is unclear whether the prompt, a tool, the context or the model is at fault."
 license: "MIT"
 ---
 # Agent Failure Typology

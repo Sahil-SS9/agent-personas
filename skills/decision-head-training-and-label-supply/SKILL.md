@@ -1,6 +1,6 @@
 ---
 name: "decision-head-training-and-label-supply"
-description: "Train or adapt a decision head when no existing model discriminates on your decision, and secure the labels that make it possible."
+description: "Train or adapt a decision head when no existing model discriminates on your decision, and secure the labels that make it possible. Use when every ready-made classifier has failed on your question and you are considering training or fine-tuning one."
 license: "MIT"
 ---
 

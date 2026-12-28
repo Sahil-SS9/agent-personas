@@ -1,6 +1,6 @@
 ---
 name: "skill-trust-gate-design"
-description: "Evaluate skills and agent components before they are trusted: behaviour evidence, permission surface, provenance — a trust decision, not a vibe install."
+description: "Evaluate skills and agent components before they are trusted: behaviour evidence, permission surface, provenance — a trust decision, not a vibe install. Use when deciding what a third-party skill, plugin or prompt pack must prove before agents may load it."
 license: "MIT"
 ---
 # Skill Trust Gate Design

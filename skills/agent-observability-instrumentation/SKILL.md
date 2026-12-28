@@ -1,6 +1,6 @@
 ---
 name: "agent-observability-instrumentation"
-description: "Instrument the agent run so failures are findable: agent-span traces, cost and quality per run, tripwires for silent failure — designed in before the next bug."
+description: "Instrument the agent run so failures are findable: agent-span traces, cost and quality per run, tripwires for silent failure — designed in before the next bug. Use when setting up logging, tracing or monitoring for an agent, or when it sometimes misbehaves and nobody can say which runs."
 license: "MIT"
 ---
 # Agent Observability Instrumentation

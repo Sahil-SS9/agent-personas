@@ -1,6 +1,6 @@
 ---
 name: "agent-context-and-state-forensics"
-description: "Forensically account for what the agent actually saw: full context reconstruction, truncation checks, and stale-state detection before blaming the model."
+description: "Forensically account for what the agent actually saw: full context reconstruction, truncation checks, and stale-state detection before blaming the model. Use when an agent ignored an instruction, answered from old information, or got worse with no code change."
 license: "MIT"
 ---
 # Agent Context and State Forensics

@@ -1,6 +1,6 @@
 ---
 name: "judge-calibration-and-tripwires"
-description: "Calibrate judges before trusting them: satisfaction is not success, ungrounded judges hit a ceiling, and cheap tripwires catch what judges miss."
+description: "Calibrate judges before trusting them: satisfaction is not success, ungrounded judges hit a ceiling, and cheap tripwires catch what judges miss. Use when an LLM scores answers or agents, or when its ranking is about to decide something."
 license: "MIT"
 ---
 # Judge Calibration and Tripwires

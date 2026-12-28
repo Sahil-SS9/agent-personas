@@ -1,6 +1,6 @@
 ---
 name: "prompt-eval-regression"
-description: "Gate prompt/agent changes behind fixed eval sets with measured before/after."
+description: "Gate prompt/agent changes behind fixed eval sets with measured before/after. Use when changing a prompt, model or agent behaviour and you need to know whether it got better or worse."
 license: "MIT"
 ---
 

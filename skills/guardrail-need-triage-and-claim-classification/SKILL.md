@@ -1,6 +1,6 @@
 ---
 name: "guardrail-need-triage-and-claim-classification"
-description: "Decide which guardrails a system actually needs and classify each existing claim as enforced, observed, or asserted — before adding anything."
+description: "Decide which guardrails a system actually needs and classify each existing claim as enforced, observed, or asserted — before adding anything. Use when starting guardrail work, taking over an existing setup, or checking a claim that an AI system is safe."
 license: "MIT"
 ---
 

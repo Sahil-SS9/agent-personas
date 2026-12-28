@@ -1,6 +1,6 @@
 ---
 name: "exam-validity-and-robustness-proof"
-description: "Prove the exam can be trusted before any model is rejected on it — with oracle and anti-oracle controls and invariance checks."
+description: "Prove the exam can be trusted before any model is rejected on it — with oracle and anti-oracle controls and invariance checks. Use when a test set gives a surprising result, or before concluding that a candidate model fails."
 license: "MIT"
 ---
 
