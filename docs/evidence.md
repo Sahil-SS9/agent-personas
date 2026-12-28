@@ -93,7 +93,7 @@ A rule that does not load, or that fires on a normal event, counts as catching n
 - 0.4.0 still got most tasks partly wrong: it was fully right in 8 of 20 tries. Do not treat a passing test as proof that a rule catches everything.
 - It takes about 1.6 times longer per task than 0.3.0.
 - One small model, five tasks, one day. The skill's author chose the topics of the tasks but did not write them. No live SIEM was used.
-- Three small fixes to the script came after its last independent review and have been tested by the author only.
+- Three small fixes to the script came just before this test. A later independent review found no way for a failing rule to pass because of them, and one message that could be clearer.
 
 ## Owner-accepted local candidate clarifications
 

@@ -11,7 +11,7 @@
  "scope_notes": [
   "One small model, one harness, five tasks; no universal model or harness performance claim.",
   "Rules were run with the script's own engine and the test's, not in a live SIEM.",
-  "The scripts had four independent reviews. Three small fixes made after the last one have been tested by the author only.",
+  "The scripts had five independent reviews. The last one found no way for a failing rule to pass, and one message that could be clearer.",
   "test_rule.py needs Python 3.11 or later and three packages; other_ways.py needs internet access and prints real attack steps, which must not be run."
  ]
 }
