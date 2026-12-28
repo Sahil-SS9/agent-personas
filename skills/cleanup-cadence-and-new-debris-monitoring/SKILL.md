@@ -1,6 +1,6 @@
 ---
 name: "cleanup-cadence-and-new-debris-monitoring"
-description: "Run hygiene as a recurring service with alerting on new debris, not as an occasional rescue when the disk fills."
+description: "Run hygiene as a recurring service with alerting on new debris, not as an occasional rescue when the disk fills. Use when a disk has been cleaned once and you want it to stay clean."
 license: "MIT"
 ---
 

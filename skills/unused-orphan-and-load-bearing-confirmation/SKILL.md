@@ -1,6 +1,6 @@
 ---
 name: "unused-orphan-and-load-bearing-confirmation"
-description: "Classify a candidate as unused or orphan only after proving nothing load-bearing depends on it — the reverse burden of proof."
+description: "Classify a candidate as unused or orphan only after proving nothing load-bearing depends on it — the reverse burden of proof. Use when a file or folder looks abandoned and someone asks whether it is safe to remove."
 license: "MIT"
 ---
 

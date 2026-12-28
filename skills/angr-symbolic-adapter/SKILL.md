@@ -1,6 +1,6 @@
 ---
 name: "angr-symbolic-adapter"
-description: "Use angr for symbolic analysis when evidence needs justify it: constraint solving on parsers, decoders and guarded paths, with coverage honesty."
+description: "Use angr for symbolic analysis when evidence needs justify it: constraint solving on parsers, decoders and guarded paths, with coverage honesty. Use when you need the input that reaches a certain branch or passes a check, and reading the code has stalled."
 license: "BSD-2-Clause"
 ---
 

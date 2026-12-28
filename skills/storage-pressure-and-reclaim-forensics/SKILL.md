@@ -1,6 +1,6 @@
 ---
 name: "storage-pressure-and-reclaim-forensics"
-description: "Find where space actually went when usage is unexplained — with a 100% certainty bar, not an estimate."
+description: "Find where space actually went when usage is unexplained — with a 100% certainty bar, not an estimate. Use when a disk is full but the files do not add up, or when deleting files freed no space."
 license: "MIT"
 ---
 

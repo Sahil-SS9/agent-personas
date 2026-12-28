@@ -1,6 +1,6 @@
 ---
 name: "analysis-capability-ladder"
-description: "Pick the strongest analysis level available, discover and propose new tools when a gap blocks the answer, state the level used, and finish within budget."
+description: "Pick the strongest analysis level available, discover and propose new tools when a gap blocks the answer, state the level used, and finish within budget. Use when starting a reverse-engineering task, or when the current tools cannot answer the question."
 license: "MIT"
 ---
 

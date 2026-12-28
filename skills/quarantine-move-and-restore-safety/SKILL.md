@@ -1,6 +1,6 @@
 ---
 name: "quarantine-move-and-restore-safety"
-description: "Move suspect items to quarantine reversibly, and prove the restore path works before anything is finally removed."
+description: "Move suspect items to quarantine reversibly, and prove the restore path works before anything is finally removed. Use when clearing out files that might still be needed and the clean-up must be reversible."
 license: "MIT"
 ---
 

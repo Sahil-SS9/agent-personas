@@ -1,6 +1,6 @@
 ---
 name: "pre-deletion-backup-and-retention-proof"
-description: "Prove an item is genuinely recoverable before removing it: backup exists, is consistent, and is restorable — not merely present."
+description: "Prove an item is genuinely recoverable before removing it: backup exists, is consistent, and is restorable — not merely present. Use when about to delete something for good, or when someone says it is backed up."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "artefact-triage-preservation"
-description: "Triage unknown files safely: identify, fingerprint, chain-of-custody and preserve evidence before any analysis."
+description: "Triage unknown files safely: identify, fingerprint, chain-of-custody and preserve evidence before any analysis. Use when handed an unknown binary, document, firmware image, memory capture or attachment."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "security-posture-triage"
-description: "Triage a tool's permission footprint and data boundaries before it touches real systems."
+description: "Triage a tool's permission footprint and data boundaries before it touches real systems. Use when considering a tool that will see private data, read untrusted content or act on outside systems."
 license: "MIT"
 ---
 

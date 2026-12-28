@@ -1,9 +1,12 @@
 {
   "skill": "quarantine-move-and-restore-safety",
   "release_version": "0.3.0",
-  "release_skill_sha256": "5a92e16f7646c7e8f659e50bc49e55f1076a8b7d76c6c78f02f85b34dfc6e15c",
+  "release_skill_sha256": "10deee3ad93bbfaa3a24088d381973f050751885890b76ab1b27125a911fc80b",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Any earlier results apply to earlier bytes."
+  ]
 }

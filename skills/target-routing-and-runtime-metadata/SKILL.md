@@ -1,6 +1,6 @@
 ---
 name: target-routing-and-runtime-metadata
-description: "Route targets by runtime metadata before decompilation."
+description: "Route targets by runtime metadata before decompilation. Use when you have an app or binary and need to know what it was built with and which tool to open it in."
 version: 0.2.0
 author: Hermes
 license: MIT
