@@ -1,7 +1,7 @@
 {
   "skill": "architecture-layering-review",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "f8c2aa1ad047a2627415a52deb2c146ec5f2a56e2ca420a124e9fd790e540c8a",
+  "release_skill_sha256": "50a57a9d6861032bde9e53ab8002338792b584be67c464743dee5c2e81e63c97",
   "adaptation": "portable method rewrite",
   "author_credit": "Sahil Saghir",
   "historical_source_runs": [
@@ -55,6 +55,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Any earlier results apply to earlier bytes."
   ]
 }

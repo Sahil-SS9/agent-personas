@@ -1,6 +1,6 @@
 ---
 name: "design-teardown-review"
-description: "Review UI against hierarchy, system, a11y and CWV before and after build."
+description: "Review UI against hierarchy, system, a11y and CWV before and after build. Use when reviewing a screen, page or UI pull request, or when an interface looks wrong and you need to say why."
 license: "MIT"
 ---
 

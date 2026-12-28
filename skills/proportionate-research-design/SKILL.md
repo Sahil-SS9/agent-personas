@@ -1,6 +1,6 @@
 ---
 name: "proportionate-research-design"
-description: "Match research method to the decision at stake; decide before you research."
+description: "Match research method to the decision at stake; decide before you research. Use when someone asks for user research, a survey or interviews and the method or size is not settled."
 license: "MIT"
 ---
 

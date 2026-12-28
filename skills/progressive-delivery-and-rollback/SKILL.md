@@ -1,6 +1,6 @@
 ---
 name: "progressive-delivery-and-rollback"
-description: "Ship with canaries, abort criteria, and rollback proven before it is needed."
+description: "Ship with canaries, abort criteria, and rollback proven before it is needed. Use when deploying a change to production, planning a canary or staged rollout, or writing a rollback plan."
 license: "MIT"
 ---
 

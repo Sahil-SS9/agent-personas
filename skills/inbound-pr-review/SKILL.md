@@ -1,6 +1,6 @@
 ---
 name: "inbound-pr-review"
-description: "Review an external pull request: judge intent before diff, check scope against the issue, assess testability, and reach one defensible disposition."
+description: "Review an external pull request: judge intent before diff, check scope against the issue, assess testability, and reach one defensible disposition. Use when an outside contributor opens a pull request and you must merge it, ask for changes or close it."
 license: "MIT"
 ---
 

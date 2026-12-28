@@ -1,6 +1,6 @@
 ---
 name: "systematic-debugging"
-description: "Find and prove root causes before applying one verified fix."
+description: "Find and prove root causes before applying one verified fix. Use when there is a bug, crash, failing build or unexpected behaviour and the cause is not proven."
 license: "MIT"
 ---
 # Systematic Debugging

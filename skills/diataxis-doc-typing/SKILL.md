@@ -1,6 +1,6 @@
 ---
 name: "diataxis-doc-typing"
-description: "Type every document by its job (tutorial/how-to/reference/explanation) before writing."
+description: "Type every document by its job (tutorial/how-to/reference/explanation) before writing. Use when writing, restructuring or reviewing documentation, or when a page tries to teach, explain and list everything at once."
 license: "MIT"
 ---
 

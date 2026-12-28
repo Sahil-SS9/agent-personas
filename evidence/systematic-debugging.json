@@ -1,7 +1,7 @@
 {
   "skill": "systematic-debugging",
   "release_version": "0.1.0-experimental",
-  "release_skill_sha256": "4592d0ed088421234ed0c1c7555a876be6d395bdd20f8891a36d3cdf455a1446",
+  "release_skill_sha256": "ec9432bdbfd8037c5fd1521c46adb00cb624a2efec6d8c588b29f6b27500c29f",
   "adaptation": "source method retained; public metadata and references normalised",
   "author_credit": "Hermes Agent",
   "historical_source_runs": [
@@ -33,6 +33,7 @@
   "scope_notes": [
     "Historical results apply to private source instructions, not this changed public release.",
     "Token/phrase rubric matches are not task correctness or general uplift.",
-    "No universal model or harness performance claim."
+    "No universal model or harness performance claim.",
+    "December 2026: description reworded to say when to use the skill; method unchanged. Any earlier results apply to earlier bytes."
   ]
 }

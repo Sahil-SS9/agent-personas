@@ -1,6 +1,6 @@
 ---
 name: "system-design-requirements-and-slos"
-description: "Turn a vague system brief into scoped functional requirements, measurable SLOs, constraints and a written assumptions list before any architecture is drawn."
+description: "Turn a vague system brief into scoped functional requirements, measurable SLOs, constraints and a written assumptions list before any architecture is drawn. Use when asked to design a system and the scale, users or reliability targets are not written down."
 license: "MIT"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "design-grilling"
-description: "Interview a design to surface trade-offs and failure modes before commitment."
+description: "Interview a design to surface trade-offs and failure modes before commitment. Use when a design, RFC or architecture is about to be agreed, or when a proposal does not name its costs."
 license: "MIT"
 ---
 # Design Grilling

@@ -1,6 +1,6 @@
 ---
 name: "keyboard-and-sr-testing"
-description: "Test every flow by keyboard and screen reader before sign-off."
+description: "Test every flow by keyboard and screen reader before sign-off. Use when an interactive component or page is new or changed, or when asked whether it works with a keyboard or screen reader."
 license: "MIT"
 ---
 

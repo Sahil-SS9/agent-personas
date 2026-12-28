@@ -1,6 +1,6 @@
 ---
 name: "architecture-layering-review"
-description: "Verify layered-architecture boundaries before commit."
+description: "Verify layered-architecture boundaries before commit. Use when a change adds imports or calls between layers or modules, or when reviewing whether code sits in the right layer."
 license: "MIT"
 ---
 # Architecture Layering Review

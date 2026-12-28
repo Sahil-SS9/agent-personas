@@ -1,9 +1,12 @@
 {
   "skill": "inbound-pr-review",
   "release_version": "0.3.0",
-  "release_skill_sha256": "3c19afda7a2b34d33044fb632d910d5ae435711e2b549e774e17f2446a5fe9b9",
+  "release_skill_sha256": "cfa2222d8b01e2d3c6b5569f1ebc49444132d1729191d62794ae93d73e8802d7",
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "December 2026: description reworded to say when to use the skill; method unchanged. Any earlier results apply to earlier bytes."
+  ]
 }
