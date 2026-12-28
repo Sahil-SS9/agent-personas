@@ -72,6 +72,10 @@ Simple and "nothing to fix" tasks: 4 of 4 with and without the persona, except O
 - These are the practice half of each test. A second, sealed half is held back for a one-time confirmation under fixed rules and has not been run yet. One model, two tries per task, one day.
 - The three personas with a gain cost time: about 1.3 to 1.4 times longer per task. The Orchestrator took about the same time (107 s → 105 s).
 
+## Detection rule test, December 2026
+
+This test covers Blue-Team Security 0.4.0, which adds the detection-rule-testing skill.
+
 ## Owner-accepted local candidate clarifications
 
 Bounded instruction and handoff clarifications applied after frozen evidence review; no new model calls or benchmarks. Frozen results and the blocked quality gate are preserved. Updated instruction behaviour remains unmeasured. See [local candidate status](local-release-candidate.md).

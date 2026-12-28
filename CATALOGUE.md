@@ -6,6 +6,7 @@ Choose a persona for a dedicated role, a bundle for its member skills, or a focu
 
 - Persona value test: Supply-Chain Auditor 0.4.0, Rust Porting 0.4.0, LLM Inference 0.2.0 and Orchestrator 2.3.0 rewritten as short expert checks; see [evidence](docs/evidence.md#persona-value-test-december-2026).
 - Rebuilt LLM Inference members: [workload-and-goal-definition](skills/workload-and-goal-definition/SKILL.md) · [architecture-and-memory-budget](skills/architecture-and-memory-budget/SKILL.md) · [placement-and-offload-planning](skills/placement-and-offload-planning/SKILL.md) · [engine-configuration-and-boot-verification](skills/engine-configuration-and-boot-verification/SKILL.md) · [quantisation-with-quality-contract](skills/quantisation-with-quality-contract/SKILL.md) · [speculative-decoding-evaluation](skills/speculative-decoding-evaluation/SKILL.md) · [benchmark-discipline-and-ab](skills/benchmark-discipline-and-ab/SKILL.md) · [pressure-and-degradation-policy](skills/pressure-and-degradation-policy/SKILL.md) · [lane-record-and-reproducibility](skills/lane-record-and-reproducibility/SKILL.md)
+- New skill: [detection-rule-testing](skills/detection-rule-testing/SKILL.md) ([Blue-Team Security](personas/blue-team-security/PERSONA.md)); see [evidence](docs/evidence.md#detection-rule-test-december-2026).
 - New early draft skill: [run-the-docs](skills/run-the-docs/SKILL.md) (Technical Writer).
 - Corrections across the catalogue, and every skill now says when to use it; see the [changelog](CHANGELOG.md).
 
@@ -45,7 +46,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [api-contract-designer](personas/api-contract-designer/PERSONA.md) | Define APIs, compatibility rules and error contracts. | 6 |
 | [business-process-analyst](personas/business-process-analyst/PERSONA.md) | Turn transcripts, documents and workshops into traceable Level 1 to 4 process architecture and validated BPMN, swimlane and Lucidchart-ready maps, and surface evidence-backed improvement opportunities. | 9 |
 | [automation-engineer](personas/automation-engineer/PERSONA.md) | Replace measured toil with observable, reversible automations. | 6 |
-| [blue-team-security](personas/blue-team-security/PERSONA.md) | Plan prevention, detection and rehearsed incident response. | 6 |
+| [blue-team-security](personas/blue-team-security/PERSONA.md) | Plan prevention, detection and rehearsed incident response. | 7 |
 | [career-skill-portfolio-strategist](personas/career-skill-portfolio-strategist/PERSONA.md) | Replace abstract career predictions with affordable, evidence-producing career experiments. | 3 |
 | [codebase-refactoring-specialist](personas/codebase-refactoring-specialist/PERSONA.md) | Reduce structural complexity across a repository while preserving observable contracts. | 5 |
 | [data-engineer](personas/data-engineer/PERSONA.md) | Design schemas, optimise queries and build checked data pipelines. | 7 |
@@ -107,7 +108,7 @@ Owner-directed improvements from a read-only study of three public projects (rec
 | [api-contract-designer](bundles/api-contract-designer/bundle.json) | 6 |
 | [business-process-analyst](bundles/business-process-analyst/bundle.json) | 9 |
 | [automation-engineer](bundles/automation-engineer/bundle.json) | 6 |
-| [blue-team-security](bundles/blue-team-security/bundle.json) | 6 |
+| [blue-team-security](bundles/blue-team-security/bundle.json) | 7 |
 | [career-skill-portfolio-strategist](bundles/career-skill-portfolio-strategist/bundle.json) | 3 |
 | [codebase-refactoring-specialist](bundles/codebase-refactoring-specialist/bundle.json) | 5 |
 | [data-engineer](bundles/data-engineer/bundle.json) | 7 |

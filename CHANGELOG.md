@@ -23,6 +23,7 @@ In short:
 - New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The author tested the script before release; those tests are not included here. The skill has not been independently tested or reviewed, and no improvement is claimed.
 - Technical Writer (persona 0.4.0, bundle 0.4.0) now includes run-the-docs and runs pages that hold commands or code before calling them finished. Other members are unchanged. Not benchmarked.
 - New skill: detection-rule-testing. It runs a detection rule over past events and over other ways to reach the same goal, and counts what it catches, misses and wrongly fires on. One script tests Sigma rules; the other looks up known attack methods in Atomic Red Team.
+- Blue-Team Security (persona 0.4.0, bundle 0.4.0) now includes detection-rule-testing and opens it before changing a detection rule. Other members are unchanged.
 
 ### Persona value test and rebuilt personas
 

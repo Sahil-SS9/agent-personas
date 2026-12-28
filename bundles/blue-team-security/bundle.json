@@ -1,13 +1,14 @@
 {
   "name": "blue-team-security",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "members": [
     "attck-control-mapping",
     "incident-response-lifecycle",
     "control-hygiene-basics",
     "detection-engineering",
     "vulnerability-management-prioritisation",
-    "threat-intel-forensics"
+    "threat-intel-forensics",
+    "detection-rule-testing"
   ],
   "persona": "blue-team-security"
 }

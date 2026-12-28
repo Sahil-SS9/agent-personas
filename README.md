@@ -237,7 +237,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 | [support-specialist](personas/support-specialist/PERSONA.md) | [support-specialist](bundles/support-specialist/bundle.json) | Resolve support issues and eliminate recurring causes. | 4 |
 | [filesystem-hygiene-steward](personas/filesystem-hygiene-steward/PERSONA.md) | [filesystem-hygiene-steward](bundles/filesystem-hygiene-steward/bundle.json) | Identify file debris and prepare evidence-backed cleanup candidates. | 11 |
 | [fleet-governance-operator](personas/fleet-governance-operator/PERSONA.md) | [fleet-governance-operator](bundles/fleet-governance-operator/bundle.json) | Inspect agent fleets and govern changes through approval gates. | 9 |
-| [blue-team-security](personas/blue-team-security/PERSONA.md) | [blue-team-security](bundles/blue-team-security/bundle.json) | Plan prevention, detection and rehearsed incident response. | 6 |
+| [blue-team-security](personas/blue-team-security/PERSONA.md) | [blue-team-security](bundles/blue-team-security/bundle.json) | Plan prevention, detection and rehearsed incident response. | 7 |
 | [red-team-security](personas/red-team-security/PERSONA.md) | [red-team-security](bundles/red-team-security/bundle.json) | Investigate authorised attack paths and report reproducible findings. | 6 |
 | [reverse-engineering-specialist](personas/reverse-engineering-specialist/PERSONA.md) | [reverse-engineering-specialist](bundles/reverse-engineering-specialist/bundle.json) | Reconstruct software and investigate security behaviour with evidence, runtime routing and honest confidence. | 15 |
 | [rust-rewrite-and-porting-specialist](personas/rust-rewrite-and-porting-specialist/PERSONA.md) | [rust-rewrite-and-porting-specialist](bundles/rust-rewrite-and-porting-specialist/bundle.json) | Port hot paths and whole apps into Rust, proven against the original's recorded behaviour. | 9 |
@@ -289,7 +289,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 
 #### blue-team-security
 
-[attck-control-mapping](skills/attck-control-mapping/SKILL.md) · [incident-response-lifecycle](skills/incident-response-lifecycle/SKILL.md) · [control-hygiene-basics](skills/control-hygiene-basics/SKILL.md) · [detection-engineering](skills/detection-engineering/SKILL.md) · [vulnerability-management-prioritisation](skills/vulnerability-management-prioritisation/SKILL.md) · [threat-intel-forensics](skills/threat-intel-forensics/SKILL.md)
+[attck-control-mapping](skills/attck-control-mapping/SKILL.md) · [incident-response-lifecycle](skills/incident-response-lifecycle/SKILL.md) · [control-hygiene-basics](skills/control-hygiene-basics/SKILL.md) · [detection-engineering](skills/detection-engineering/SKILL.md) · [vulnerability-management-prioritisation](skills/vulnerability-management-prioritisation/SKILL.md) · [threat-intel-forensics](skills/threat-intel-forensics/SKILL.md) · [detection-rule-testing](skills/detection-rule-testing/SKILL.md)
 
 #### red-team-security
 
