@@ -70,7 +70,7 @@ Simple and "nothing to fix" tasks: 4 of 4 with and without the persona, except O
 - **Inference:** a gain of 2 is small enough to be chance with two tries per task; treat it as an early signal.
 - **Orchestrator:** no difference. These tasks were still too easy for this model to show one; no gain is claimed.
 - These are the practice half of each test. A second, sealed half is held back for a one-time confirmation under fixed rules and has not been run yet. One model, two tries per task, one day.
-- The personas cost time: about 1.3 to 1.4 times longer per task.
+- The three personas with a gain cost time: about 1.3 to 1.4 times longer per task. The Orchestrator took about the same time (107 s → 105 s).
 
 ## Owner-accepted local candidate clarifications
 
