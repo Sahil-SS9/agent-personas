@@ -1,6 +1,6 @@
 {
  "skill": "run-the-docs",
- "release_version": "unreleased-draft",
+ "release_version": "0.11.0",
  "release_skill_sha256": "52291856fe75548f06995373524074a51a4bb761f43b71d865c2a1bce45fe548",
  "source_skill_sha256": null,
  "author_credit": "Sahil Saghir",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "release_version": "0.11.0-draft",
+ "release_version": "0.11.0",
  "skills": [
   "accessible-dynamic-components",
   "agent-artifact-attribution-and-scratch-routing",
@@ -935,7 +935,7 @@
   "evidence/risk-protection-review.json": "d3fcf6505d9a59690c47c8fafafdb4ee004fcba4e02a8cfdadd19db24a3445e2",
   "evidence/risk-register-manager.json": "e0cfa583a73a553d46b2dfe7868a0438dfad97485ade690cf30ea5ff3441beaa",
   "evidence/risk-verdict-and-report.json": "29fd0a09ec5d3e311ef252f5fa14173ae910c0429ff36ebecbbfe6d398f32415",
-  "evidence/run-the-docs.json": "a8afadfccb3659e5de71d96372211292b8ae422716fd3a0920eb6caedef87e7a",
+  "evidence/run-the-docs.json": "6099cf9362ee7026f0a848cc0f0be8342368b66f2d51a7f3da5df78dd5c999bc",
   "evidence/runtime-rendering-performance.json": "aca144dd4acf08ff002aef3225f8b3e3c2e70785730708c0073cc0259ae97f46",
   "evidence/rust-benchmarking-with-controls.json": "a65a75bb415c64cfd7d6212834a994fe99341bb62b21cc5784ccb89e3fe9a460",
   "evidence/rust-gate-and-semver-safety.json": "877c71ba5ca429afacadbba4522a3b20944d68a0473b616f6c6406c8118d8a5e",
