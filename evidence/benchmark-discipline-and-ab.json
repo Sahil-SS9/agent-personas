@@ -1,0 +1,15 @@
+{
+ "skill": "benchmark-discipline-and-ab",
+ "release_version": "0.11.0",
+ "release_skill_sha256": "c504e0d2c27a5a898d58a21d1a57c0209f3ea663592988cdfbb6c81aee17a274",
+ "source_skill_sha256": null,
+ "author_credit": "Sahil Saghir",
+ "provenance": "authored-for-release",
+ "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+ "behavioural_evidence": "persona-level test only; small, early gain that could be chance",
+ "validation": "Tested as part of the LLM Inference Optimisation Engineer persona 0.2.0, not alone (December 2026): hard tasks fully right 9 of 12 without the persona and 11 of 12 with it, about 1.3 times longer per task. Practice half only; the sealed confirmation half has not been run. See docs/evidence.md. Structural gate (scripts/verify.py) passed at packaging time.",
+ "scope_notes": [
+  "Measured as the full persona, not this skill alone.",
+  "One model, one harness, two tries per task; no universal model or harness performance claim."
+ ]
+}
