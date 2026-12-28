@@ -7,6 +7,7 @@ Everything since 0.9.0, including the 0.10.0 drafts below, which were never rele
 In short:
 
 - **New personas that did better in our tests:** Agent Supply-Chain Auditor, Rust Rewrite and Porting Specialist, and LLM Inference Optimisation Engineer (a small, early gain). One model, practice half only; the sealed confirmation half has not been run.
+- **Blue-Team Security** gains a skill that tests detection rules. In a small independent test it caught 90% of unseen attacks, against 69% before. One task accounts for much of that gain, and it takes about 1.6 times longer.
 - **New persona with no measured gain:** Agent Orchestrator, which replaces Agent Team Lead. The test was too easy to show a difference. Agent Team Lead can still be installed.
 - **Early drafts, not tested:** Agent Debugger, Context and Memory Engineer, four new skills in ML Eval Engineer, and run-the-docs in Technical Writer.
 - **Corrections across the catalogue:** outdated facts fixed, 23 skills updated, and every skill now says when to use it. Not benchmarked.

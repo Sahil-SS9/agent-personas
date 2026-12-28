@@ -6,7 +6,7 @@
 
 A catalogue of **58 personas, 59 specialised skill bundles and 419 reusable skills** for building dedicated agents, sub-agents and bots. Choose a role, load its methods, and use the agent platform you already have.
 
-**Measured on harder tests (December 2026):** with the persona, an agent got more hard tasks fully right: Supply-Chain Auditor 7 → 12 of 12, Rust Porting 7 → 10 of 12, LLM Inference 9 → 11 of 12 (small, early gain). Independent blind reviewers also found fewer mistakes with the persona. [What was tested and what it does not show](docs/evidence.md#persona-value-test-december-2026).
+**Measured on harder tests (December 2026):** with the persona, an agent got more hard tasks fully right: Supply-Chain Auditor 7 → 12 of 12, Rust Porting 7 → 10 of 12, LLM Inference 9 → 11 of 12 (small, early gain). Independent blind reviewers also found fewer mistakes with the persona. [What was tested and what it does not show](docs/evidence.md#persona-value-test-december-2026). In a separate, smaller test, Blue-Team Security with its new detection-rule-testing skill caught 90% of unseen attacks, against 69% before; one task accounts for much of that gain. [Details and limits](docs/evidence.md#detection-rule-test-december-2026).
 
 [Choose a persona](#choose-your-first-persona) · [Try it](#try-a-persona-in-a-few-minutes) · [Browse all roles and bundles](#browse-all-personas-and-skill-bundles) · [Platform compatibility](docs/compatibility.md) · [Evidence](docs/evidence.md)
 

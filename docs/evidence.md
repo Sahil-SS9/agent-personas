@@ -76,6 +76,25 @@ Simple and "nothing to fix" tasks: 4 of 4 with and without the persona, except O
 
 This test covers Blue-Team Security 0.4.0, which adds the detection-rule-testing skill.
 
+**Setup.** Three independent authors, who never saw the persona or the skill, wrote the five tasks used. Each gives an agent an alert rule, a note on its purpose, a runbook and past events, and asks for a better rule. The finished rule is then run over attacks and normal events the agent never saw. A task was used only if an agent with no persona got it fully right at most once in three tries. The versions, the main measure and the pass mark (15 points better than 0.3.0) were fixed before any comparison run was marked. Each setup had 4 tries per task.
+
+| Setup | Unseen attacks caught | Fully right | Rules that do not load | Time per task |
+|---|---|---|---|---|
+| No persona | 64% | 2 of 20 | 3 | 142 s |
+| Blue-Team Security 0.3.0 | 69% | 4 of 20 | 3 | 169 s |
+| Blue-Team Security 0.4.0 | 90% | 8 of 20 | 0 | 268 s |
+
+A rule that does not load, or that fires on a normal event, counts as catching nothing. No rule that loaded gave a false alarm.
+
+**What this does and does not show**
+- 0.4.0 caught 21 points more than 0.3.0 (90% interval: 6 to 47).
+- **One task accounts for much of that.** On it, 0.3.0 wrote three rules that do not load. Without that task the gain is about 8 points.
+- An earlier version of the skill did not reach its pass mark in a first test (fully right 2 of 8, against 1 of 8 for 0.3.0). It was improved, then tested on these new tasks.
+- 0.4.0 still got most tasks partly wrong: it was fully right in 8 of 20 tries. Do not treat a passing test as proof that a rule catches everything.
+- It takes about 1.6 times longer per task than 0.3.0.
+- One small model, five tasks, one day. The skill's author chose the topics of the tasks but did not write them. No live SIEM was used.
+- Three small fixes to the script came after its last independent review and have been tested by the author only.
+
 ## Owner-accepted local candidate clarifications
 
 Bounded instruction and handoff clarifications applied after frozen evidence review; no new model calls or benchmarks. Frozen results and the blocked quality gate are preserved. Updated instruction behaviour remains unmeasured. See [local candidate status](local-release-candidate.md).
