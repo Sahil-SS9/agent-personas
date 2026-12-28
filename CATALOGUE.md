@@ -1,6 +1,29 @@
 # Catalogue
 
-Choose a persona for a dedicated role, a bundle for its member skills, or a focused skill for one task. Evidence and platform coverage are documented separately. Release 0.9.0 includes owner-accepted revisions; historical card labels are not current qualification claims. See [evidence scope](docs/evidence.md) and [added-skill provenance limits](docs/added-skill-provenance.md).
+Choose a persona for a dedicated role, a bundle for its member skills, or a focused skill for one task. Evidence and platform coverage are documented separately. Release 0.9.0 included owner-accepted revisions; historical card labels are not current qualification claims. See [evidence scope](docs/evidence.md) and [added-skill provenance limits](docs/added-skill-provenance.md).
+
+## New in 0.11.0
+
+- Persona value test: Supply-Chain Auditor 0.4.0, Rust Porting 0.4.0, LLM Inference 0.2.0 and Orchestrator 2.3.0 rewritten as short expert checks; see [evidence](docs/evidence.md#persona-value-test-december-2026).
+- Rebuilt LLM Inference members: [workload-and-goal-definition](skills/workload-and-goal-definition/SKILL.md) · [architecture-and-memory-budget](skills/architecture-and-memory-budget/SKILL.md) · [placement-and-offload-planning](skills/placement-and-offload-planning/SKILL.md) · [engine-configuration-and-boot-verification](skills/engine-configuration-and-boot-verification/SKILL.md) · [quantisation-with-quality-contract](skills/quantisation-with-quality-contract/SKILL.md) · [speculative-decoding-evaluation](skills/speculative-decoding-evaluation/SKILL.md) · [benchmark-discipline-and-ab](skills/benchmark-discipline-and-ab/SKILL.md) · [pressure-and-degradation-policy](skills/pressure-and-degradation-policy/SKILL.md) · [lane-record-and-reproducibility](skills/lane-record-and-reproducibility/SKILL.md)
+- New early draft skill: [run-the-docs](skills/run-the-docs/SKILL.md) (Technical Writer).
+- Corrections across the catalogue, and every skill now says when to use it; see the [changelog](CHANGELOG.md).
+
+### Added in the 0.10.0 drafts, first released here
+
+- [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) · [bundle](bundles/agent-orchestrator/bundle.json) (12 skills: 6 retained, 6 new) · supersedes the deprecated [agent-team-lead](personas/agent-team-lead/PERSONA.md) alias (0.1.0, kept installable)
+- [rust-rewrite-and-porting-specialist](personas/rust-rewrite-and-porting-specialist/PERSONA.md) · [bundle](bundles/rust-rewrite-and-porting-specialist/bundle.json) (9 skills)
+- [ml-eval-engineer](personas/ml-eval-engineer/PERSONA.md) · [bundle](bundles/ml-eval-engineer/bundle.json) (11 skills: 7 retained, 4 new) - the 4 new skills are an early draft, rebuild pending
+- [agent-debugger](personas/agent-debugger/PERSONA.md) · [bundle](bundles/agent-debugger/bundle.json) (6 skills) - early draft, rebuild pending
+- [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) · [bundle](bundles/agent-supply-chain-auditor/bundle.json) (9 skills)
+- [context-and-memory-engineer](personas/context-and-memory-engineer/PERSONA.md) · [bundle](bundles/context-and-memory-engineer/bundle.json) (6 skills) - early draft, rebuild pending
+- [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) · [bundle](bundles/llm-inference-optimisation-engineer/bundle.json) (9 skills; rebuilt in 0.11.0)
+- [context-and-token-budgeting-across-workers](skills/context-and-token-budgeting-across-workers/SKILL.md) · [evidence](evidence/context-and-token-budgeting-across-workers.json)
+- [failure-replanning-and-escalation](skills/failure-replanning-and-escalation/SKILL.md) · [evidence](evidence/failure-replanning-and-escalation.json)
+- [fan-in-synthesis-with-disagreement-surfacing](skills/fan-in-synthesis-with-disagreement-surfacing/SKILL.md) · [evidence](evidence/fan-in-synthesis-with-disagreement-surfacing.json)
+- [goal-decomposition-and-specialist-routing](skills/goal-decomposition-and-specialist-routing/SKILL.md) · [evidence](evidence/goal-decomposition-and-specialist-routing.json)
+- [scale-to-complexity-and-cost-before-fanout](skills/scale-to-complexity-and-cost-before-fanout/SKILL.md) · [evidence](evidence/scale-to-complexity-and-cost-before-fanout.json)
+- [verification-subagent](skills/verification-subagent/SKILL.md) · [evidence](evidence/verification-subagent.json)
 
 ## New in 0.9.0
 
@@ -641,27 +664,6 @@ Owner-directed improvements from a read-only study of three public projects (rec
 - [ghidra-workflow-adapter](skills/ghidra-workflow-adapter/SKILL.md) · [evidence](evidence/ghidra-workflow-adapter.json)
 - [reactive-render-verification](skills/reactive-render-verification/SKILL.md) · [evidence](evidence/reactive-render-verification.json)
 - [security-binary-investigation](skills/security-binary-investigation/SKILL.md) · [evidence](evidence/security-binary-investigation.json)
-
-## New in 0.11.0 (draft)
-
-- Persona value test: Supply-Chain Auditor 0.4.0, Rust Porting 0.4.0, LLM Inference 0.2.0 and Orchestrator 2.3.0 rewritten as short expert checks; see [evidence](docs/evidence.md#persona-value-test-december-2026).
-- Rebuilt LLM Inference members: [workload-and-goal-definition](skills/workload-and-goal-definition/SKILL.md) · [architecture-and-memory-budget](skills/architecture-and-memory-budget/SKILL.md) · [placement-and-offload-planning](skills/placement-and-offload-planning/SKILL.md) · [engine-configuration-and-boot-verification](skills/engine-configuration-and-boot-verification/SKILL.md) · [quantisation-with-quality-contract](skills/quantisation-with-quality-contract/SKILL.md) · [speculative-decoding-evaluation](skills/speculative-decoding-evaluation/SKILL.md) · [benchmark-discipline-and-ab](skills/benchmark-discipline-and-ab/SKILL.md) · [pressure-and-degradation-policy](skills/pressure-and-degradation-policy/SKILL.md) · [lane-record-and-reproducibility](skills/lane-record-and-reproducibility/SKILL.md)
-
-## New in 0.10.0 (draft)
-
-- [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) · [bundle](bundles/agent-orchestrator/bundle.json) (12 skills: 6 retained, 6 new) · supersedes the deprecated [agent-team-lead](personas/agent-team-lead/PERSONA.md) alias (0.1.0, kept installable)
-- [rust-rewrite-and-porting-specialist](personas/rust-rewrite-and-porting-specialist/PERSONA.md) · [bundle](bundles/rust-rewrite-and-porting-specialist/bundle.json) (9 skills)
-- [ml-eval-engineer](personas/ml-eval-engineer/PERSONA.md) · [bundle](bundles/ml-eval-engineer/bundle.json) (11 skills: 7 retained, 4 new) - the 4 new skills are an early draft, rebuild pending
-- [agent-debugger](personas/agent-debugger/PERSONA.md) · [bundle](bundles/agent-debugger/bundle.json) (6 skills) - early draft, rebuild pending
-- [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) · [bundle](bundles/agent-supply-chain-auditor/bundle.json) (9 skills)
-- [context-and-memory-engineer](personas/context-and-memory-engineer/PERSONA.md) · [bundle](bundles/context-and-memory-engineer/bundle.json) (6 skills) - early draft, rebuild pending
-- [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) · [bundle](bundles/llm-inference-optimisation-engineer/bundle.json) (9 skills; rebuilt in 0.11.0)
-- [context-and-token-budgeting-across-workers](skills/context-and-token-budgeting-across-workers/SKILL.md) · [evidence](evidence/context-and-token-budgeting-across-workers.json)
-- [failure-replanning-and-escalation](skills/failure-replanning-and-escalation/SKILL.md) · [evidence](evidence/failure-replanning-and-escalation.json)
-- [fan-in-synthesis-with-disagreement-surfacing](skills/fan-in-synthesis-with-disagreement-surfacing/SKILL.md) · [evidence](evidence/fan-in-synthesis-with-disagreement-surfacing.json)
-- [goal-decomposition-and-specialist-routing](skills/goal-decomposition-and-specialist-routing/SKILL.md) · [evidence](evidence/goal-decomposition-and-specialist-routing.json)
-- [scale-to-complexity-and-cost-before-fanout](skills/scale-to-complexity-and-cost-before-fanout/SKILL.md) · [evidence](evidence/scale-to-complexity-and-cost-before-fanout.json)
-- [verification-subagent](skills/verification-subagent/SKILL.md) · [evidence](evidence/verification-subagent.json)
 
 ## New in 0.8.0 (draft)
 
