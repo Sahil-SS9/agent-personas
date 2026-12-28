@@ -545,7 +545,7 @@
  "files": {
   ".gitignore": "c30f9bc45238a2e6624722bb4ef666e23f8823fcc9f3bc4fc5277723185fa701",
   "CATALOGUE.md": "7472d4b904513bf3afdfcc98a81a68c393161356cea189b57fd00504d12cb795",
-  "CHANGELOG.md": "960d0c8c2b9ed6a4378e01cc0fc85a53456b394fc1e4fb415b1277760a543a6d",
+  "CHANGELOG.md": "59295faaea8aad361832f88a26a217803cc35e71749a6c973e9a79f4e5a872b9",
   "CONTRIBUTING.md": "7a0c8262d43d9bbbc671d8863f137b35a6192f916ef9ce0e4169d4154df5151d",
   "LICENSE": "53b1fbe1cc8bc1c73b26134a01739227be8babfd97513a717783b67e3522c742",
   "README.md": "c47318d925bb987f98b495291530853b88f52bb571ad89f98543a9831490e650",
@@ -926,7 +926,7 @@
   "evidence/risk-protection-review.json": "d3fcf6505d9a59690c47c8fafafdb4ee004fcba4e02a8cfdadd19db24a3445e2",
   "evidence/risk-register-manager.json": "e0cfa583a73a553d46b2dfe7868a0438dfad97485ade690cf30ea5ff3441beaa",
   "evidence/risk-verdict-and-report.json": "29fd0a09ec5d3e311ef252f5fa14173ae910c0429ff36ebecbbfe6d398f32415",
-  "evidence/run-the-docs.json": "a799a660a547c6a0519348714d006acf6f279d6eaf2db4c8042e276c1d1085c0",
+  "evidence/run-the-docs.json": "a8afadfccb3659e5de71d96372211292b8ae422716fd3a0920eb6caedef87e7a",
   "evidence/runtime-rendering-performance.json": "aca144dd4acf08ff002aef3225f8b3e3c2e70785730708c0073cc0259ae97f46",
   "evidence/rust-benchmarking-with-controls.json": "a65a75bb415c64cfd7d6212834a994fe99341bb62b21cc5784ccb89e3fe9a460",
   "evidence/rust-gate-and-semver-safety.json": "877c71ba5ca429afacadbba4522a3b20944d68a0473b616f6c6406c8118d8a5e",

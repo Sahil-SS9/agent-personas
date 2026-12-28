@@ -7,7 +7,7 @@
  "provenance": "authored-for-release",
  "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
  "behavioural_evidence": "not independently benchmarked; no improvement is claimed",
- "validation": "Early draft. The bundled script has its own tests, and the author tried an earlier version of the skill on a few tasks the author also wrote. Neither the skill nor the script has had an independent test or an independent review. Structural gate (scripts/verify.py) passed at packaging time.",
+ "validation": "Early draft. The author tested the bundled script before release (those tests are not included here) and tried an earlier version of the skill on a few tasks the author also wrote. Neither the skill nor the script has had an independent test or an independent review. Structural gate (scripts/verify.py) passed at packaging time.",
  "scope_notes": [
   "The script runs the commands and code found in the pages. Read the --list output first.",
   "The script needs Python 3.9 or later and bash; checking TOML samples needs Python 3.11 or later.",
