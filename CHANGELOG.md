@@ -10,7 +10,7 @@ In short:
 - **Blue-Team Security** gains a skill that tests detection rules. In a small independent test it caught 90% of unseen attacks, against 69% before. One task accounts for much of that gain, and it takes about 1.6 times longer.
 - **New persona with no measured gain:** Agent Orchestrator, which replaces Agent Team Lead. The test was too easy to show a difference. Agent Team Lead can still be installed.
 - **Early drafts, not tested:** Agent Debugger, Context and Memory Engineer, four new skills in ML Eval Engineer, and run-the-docs in Technical Writer.
-- **Corrections across the catalogue:** outdated facts fixed, 23 skills updated, and every skill now says when to use it. Not benchmarked.
+- **Improvements across the catalogue:** all 52 existing personas have at least one improved skill. Instructions were corrected or updated in 93 existing skills, most by a line or two, and every skill now says when to use it. Not benchmarked.
 
 ### Corrections and additions
 
@@ -19,7 +19,7 @@ In short:
 - Security skills now follow the current OWASP Top 10 (2025), ATT&CK tactics and detection strategies, and NIST incident-response guidance. Vulnerability ranking names its inputs: known exploitation, EPSS, exposure and CVSS 4.0.
 - Travel skills check the destination's own passport rule and any border registration scheme instead of assuming six months. Accessibility skills no longer quote a fixed share of issues that automated tools find, and ask for a behaviour re-test after fixes. Review spacing depends on when the knowledge is needed. Release metrics include deployment rework rate. The capa adapter requires version 10 or later for untrusted files.
 - Small method updates in 23 skills. API and integration: problem-details errors, breaking-change checks, the Standard Webhooks shape, raw-byte signature checks and secret rotation. Reliability and data: starting burn-rate alert thresholds and table-format version pinning. Research: re-open every citation against the sentence it supports, and check pages that state the answer outright. Agent safety and memory: adaptive attack tests, provenance checks before consequential calls, and speaker-aware memory writes. Also money, travel, negotiation, UX research, maintainer, performance, design-token, reverse-engineering and modding updates.
-- Skill descriptions: 309 more now say when to use the skill, in the words people use when they ask, and point to a neighbouring skill where two could be confused. Every skill in the catalogue now has a trigger. Methods are unchanged.
+- Skill descriptions: 352 more now say when to use the skill, in the words people use when they ask, and point to a neighbouring skill where two could be confused. Every skill in the catalogue now has a trigger. Methods are unchanged.
 - None of these corrections and updates has been benchmarked.
 - New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The author tested the script before release; those tests are not included here. The skill has not been independently tested or reviewed, and no improvement is claimed.
 - Technical Writer (persona 0.4.0, bundle 0.4.0) now includes run-the-docs and runs pages that hold commands or code before calling them finished. Other members are unchanged. Not benchmarked.
