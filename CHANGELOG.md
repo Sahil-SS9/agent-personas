@@ -1,6 +1,17 @@
 # Changelog
 
-## Unreleased
+## 0.11.0
+
+Everything since 0.9.0, including the 0.10.0 drafts below, which were never released on their own. The collection grows from 52 to 58 personas and from 362 to 418 skills.
+
+In short:
+
+- **New personas that did better in our tests:** Agent Supply-Chain Auditor, Rust Rewrite and Porting Specialist, and LLM Inference Optimisation Engineer (a small, early gain). One model, practice half only; the sealed confirmation half has not been run.
+- **New persona with no measured gain:** Agent Orchestrator, which replaces Agent Team Lead. The test was too easy to show a difference. Agent Team Lead can still be installed.
+- **Early drafts, not tested:** Agent Debugger, Context and Memory Engineer, four new skills in ML Eval Engineer, and run-the-docs in Technical Writer.
+- **Corrections across the catalogue:** outdated facts fixed, 23 skills updated, and every skill now says when to use it. Not benchmarked.
+
+### Corrections and additions
 
 - Corrections. Ten skills had a trigger line that stopped mid-sentence, four used wording that only made sense in one private setup, five numbered or listed the same step twice, and the catalogue tables had their headers at the bottom. All fixed.
 - MCP skills (mcp-spec-reference, mcp-integration-engineering, mcp-client-setup, mcp-troubleshooting) now cover the stateless 2026-07-28 protocol revision alongside older handshake-based servers, and say which rules apply to which.
@@ -12,14 +23,14 @@
 - New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The script has its own tests. The skill has not been independently tested or reviewed, and no improvement is claimed.
 - Technical Writer (persona 0.4.0, bundle 0.4.0) now includes run-the-docs and runs pages that hold commands or code before calling them finished. Other members are unchanged. Not benchmarked.
 
-## 0.11.0 (drafts)
+### Persona value test and rebuilt personas
 
 - Persona value test on harder, independently written tasks (details and limits in [docs/evidence.md](docs/evidence.md#persona-value-test-december-2026)). Hard tasks fully right, no persona → persona, out of 12: Supply-Chain Auditor 7 → 12, Rust Porting 7 → 10, LLM Inference 9 → 11 (small, early gain), Orchestrator 12 → 12 (no difference; tasks too easy). Blind reviewers found fewer mistakes with the persona for Auditor, Inference and Rust. Practice half only; the sealed confirmation half has not been run.
 - Rewrite agent-supply-chain-auditor (persona 0.4.0, bundle 0.4.0), rust-rewrite-and-porting-specialist (persona 0.4.0, bundle 0.4.0) and agent-orchestrator (persona 2.3.0, bundle 0.5.0) as short expert checks: size the job first, the checks that catch most real defects up front, self-checks before answering, and member skills opened only when their trigger appears. Rust also records the original once, compares in bulk, fixes in batches and stops when the comparison is clean, which brought its step-limit overruns back down to the no-persona level. Member skill text unchanged.
 - Rebuild llm-inference-optimisation-engineer (persona 0.2.0, bundle 0.2.0) on nine new members: workload-and-goal-definition, architecture-and-memory-budget, placement-and-offload-planning, engine-configuration-and-boot-verification, quantisation-with-quality-contract, speculative-decoding-evaluation, benchmark-discipline-and-ab, pressure-and-degradation-policy and lane-record-and-reproducibility. The six previous members stay in the catalogue as standalone skills.
 - Validation: structural catalogue checks pass.
 
-## 0.10.0 (drafts)
+## 0.10.0 (drafts, first released in 0.11.0)
 
 - Update agent-orchestrator (persona 2.2.0, bundle 0.4.0), agent-supply-chain-auditor (persona 0.3.0, bundle 0.3.0) and rust-rewrite-and-porting-specialist (persona 0.3.0, bundle 0.3.0). Each persona now opens its first skill before anything else, and that skill carries a route table naming the member skill to open next for each kind of request, intended to make agents open their skills instead of answering from memory. Auditor: clean components with nothing that can run (instructions or prompts only) are now approved instead of held back for a sandbox test they cannot need; conditions are written only for capabilities the component actually has; reports list only checks actually run. The gate-record validator enforces the new rule through an `executable_surface` field. Methods are otherwise unchanged. The auditor's earlier held-out results describe its previous version; this version has not been re-run on that test. The orchestrator and Rust porting personas are still not benchmarked; their projections are unchanged.
 - Revamp agent-team-lead into agent-orchestrator (v2.1.0): the six original members are retained; six new members add the decomposition, scaling, budgeting, verification, synthesis and failure disciplines. Sources studied are recorded privately; public skills contain paraphrased principles only. Handoffs written to evidence-based-ai-delegation (delegation decision), project-strategist (methodology), fleet-governance-operator (fleet health), prompt-agent-engineer (loop design, prompt-level budgets). BREAKING: agent-team-lead remains installable as a deprecated 0.1.0 alias (persona + bundle) until agent-orchestrator passes its independent review gate; the earlier "reality-check voice" composition rule moves into the orchestrator voice.
