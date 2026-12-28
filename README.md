@@ -320,6 +320,7 @@ Conditional tool adapters: ghidra-workflow-adapter, frida-tracing-adapter, angr-
 | Persona role contract | Skill bundle | Use it to… | Member skills |
 |---|---|---|---:|
 | [agent-orchestrator](personas/agent-orchestrator/PERSONA.md) | [agent-orchestrator](bundles/agent-orchestrator/bundle.json) | Decompose goals into routed, budgeted, verified multi-agent plans and merge results honestly. | 12 |
+| [agent-team-lead](personas/agent-team-lead/PERSONA.md) | [agent-team-lead](bundles/agent-team-lead/bundle.json) | Deprecated: use agent-orchestrator. Kept so that existing installs still work. | 6 |
 | [agent-supply-chain-auditor](personas/agent-supply-chain-auditor/PERSONA.md) | [agent-supply-chain-auditor](bundles/agent-supply-chain-auditor/bundle.json) | Vet third-party skills, MCP servers and plugins before install and on every update; quarantine with reasons, approve clean inert ones. | 9 |
 | [agent-debugger](personas/agent-debugger/PERSONA.md) | [agent-debugger](bundles/agent-debugger/bundle.json) | Diagnose why an agent run misbehaved: classify, replay the trace, fix one seam, verify. Early draft, rebuild pending. | 6 |
 | [ai-guardrails-engineer](personas/ai-guardrails-engineer/PERSONA.md) | [ai-guardrails-engineer](bundles/ai-guardrails-engineer/bundle.json) | Identify, place and test guardrails against the harms they address. | 11 |
