@@ -2,7 +2,7 @@
 
 ## 0.11.0
 
-Everything since 0.9.0, including the 0.10.0 drafts below, which were never released on their own. The collection grows from 52 to 58 personas and from 362 to 418 skills.
+Everything since 0.9.0, including the 0.10.0 drafts below, which were never released on their own. The collection grows from 52 to 58 personas and from 362 to 419 skills.
 
 In short:
 
@@ -22,6 +22,7 @@ In short:
 - None of these corrections and updates has been benchmarked.
 - New early draft skill: run-the-docs. It follows a guide, README or tutorial in a clean copy, the way a new reader would, and its script reports commands, results, settings samples and links that do not work. The author tested the script before release; those tests are not included here. The skill has not been independently tested or reviewed, and no improvement is claimed.
 - Technical Writer (persona 0.4.0, bundle 0.4.0) now includes run-the-docs and runs pages that hold commands or code before calling them finished. Other members are unchanged. Not benchmarked.
+- New skill: detection-rule-testing. It runs a detection rule over past events and over other ways to reach the same goal, and counts what it catches, misses and wrongly fires on. One script tests Sigma rules; the other looks up known attack methods in Atomic Red Team.
 
 ### Persona value test and rebuilt personas
 

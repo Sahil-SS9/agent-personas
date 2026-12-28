@@ -4,7 +4,7 @@
 
 ### Connect your agents to the skills their job needs.
 
-A catalogue of **58 personas, 59 specialised skill bundles and 418 reusable skills** for building dedicated agents, sub-agents and bots. Choose a role, load its methods, and use the agent platform you already have.
+A catalogue of **58 personas, 59 specialised skill bundles and 419 reusable skills** for building dedicated agents, sub-agents and bots. Choose a role, load its methods, and use the agent platform you already have.
 
 **Measured on harder tests (December 2026):** with the persona, an agent got more hard tasks fully right: Supply-Chain Auditor 7 → 12 of 12, Rust Porting 7 → 10 of 12, LLM Inference 9 → 11 of 12 (small, early gain). Independent blind reviewers also found fewer mistakes with the persona. [What was tested and what it does not show](docs/evidence.md#persona-value-test-december-2026).
 

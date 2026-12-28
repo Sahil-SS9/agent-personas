@@ -1,0 +1,17 @@
+{
+ "skill": "detection-rule-testing",
+ "release_version": "0.11.0",
+ "release_skill_sha256": "c5fe08c4f39493873ea015ec17fa782d7c06baa681426164000afbb5d2e25e77",
+ "source_skill_sha256": null,
+ "author_credit": "Sahil Saghir",
+ "provenance": "authored-for-release",
+ "provenance_note": "Sources studied are recorded privately by the author; no third-party text, prompts or code are reproduced.",
+ "behavioural_evidence": "better than the published persona in one small independent test; much of the gain comes from one task",
+ "validation": "Tested as part of Blue-Team Security 0.4.0, not alone (December 2026): 5 tasks by 3 independent authors, 4 tries per setup. Unseen attacks caught, on average: 64% with no persona, 69% with Blue-Team Security 0.3.0, 90% with this skill added. Fully right: 2, 4 and 8 of 20. Without the task that helped most, the gain over 0.3.0 is about 8 points instead of 21. About 1.6 times longer per task than 0.3.0. See docs/evidence.md. Structural gate (scripts/verify.py) passed at packaging time.",
+ "scope_notes": [
+  "One small model, one harness, five tasks; no universal model or harness performance claim.",
+  "Rules were run with the script's own engine and the test's, not in a live SIEM.",
+  "The scripts had four independent reviews. Three small fixes made after the last one have been tested by the author only.",
+  "test_rule.py needs Python 3.11 or later and three packages; other_ways.py needs internet access and prints real attack steps, which must not be run."
+ ]
+}
