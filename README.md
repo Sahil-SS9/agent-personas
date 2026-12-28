@@ -167,7 +167,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 | [llm-inference-optimisation-engineer](personas/llm-inference-optimisation-engineer/PERSONA.md) | [llm-inference-optimisation-engineer](bundles/llm-inference-optimisation-engineer/bundle.json) | Answer LLM serving questions exactly: fit, memory and KV cache, context, concurrency, quantisation and logs. Rebuilt; small measured gain. | 9 |
 | [design-system-engineer](personas/design-system-engineer/PERSONA.md) | [design-system-engineer](bundles/design-system-engineer/bundle.json) | Maintain design tokens, component contracts and adoption. | 6 |
 | [accessibility-engineer](personas/accessibility-engineer/PERSONA.md) | [accessibility-engineer](bundles/accessibility-engineer/bundle.json) | Audit accessibility and verify keyboard and screen-reader flows. | 6 |
-| [ux-research](personas/ux-research/PERSONA.md) | [ux-research](bundles/ux-research/bundle.json) | Gather user evidence tied to product decisions. | 6 |
+| [ux-research](personas/ux-research/PERSONA.md) | [ux-research](bundles/ux-research/bundle.json) | Gather user evidence tied to product decisions. | 7 |
 | [grounded-researcher](personas/grounded-researcher/PERSONA.md) | [grounded-researcher](bundles/grounded-researcher/bundle.json) | Verify claims and produce cited research with explicit uncertainty. | 6 |
 | [image-generation](personas/image-generation/PERSONA.md) | [image-generation](bundles/image-generation/bundle.json) | Create consistent imagery using character references and named styles. | 7 |
 | [video-generation](personas/video-generation/PERSONA.md) | [video-generation](bundles/video-generation/bundle.json) | Plan generated video, prompts, timing and model costs. | 12 |
@@ -199,7 +199,7 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 
 #### ux-research
 
-[momtest-interviewing](skills/momtest-interviewing/SKILL.md) · [proportionate-research-design](skills/proportionate-research-design/SKILL.md) · [insight-to-action-synthesis](skills/insight-to-action-synthesis/SKILL.md) · [usability-testing-design](skills/usability-testing-design/SKILL.md) · [survey-quant-research](skills/survey-quant-research/SKILL.md) · [journey-map-persona-artefacts](skills/journey-map-persona-artefacts/SKILL.md)
+[momtest-interviewing](skills/momtest-interviewing/SKILL.md) · [proportionate-research-design](skills/proportionate-research-design/SKILL.md) · [insight-to-action-synthesis](skills/insight-to-action-synthesis/SKILL.md) · [usability-testing-design](skills/usability-testing-design/SKILL.md) · [survey-quant-research](skills/survey-quant-research/SKILL.md) · [journey-map-persona-artefacts](skills/journey-map-persona-artefacts/SKILL.md) · [service-blueprinting](skills/service-blueprinting/SKILL.md)
 
 #### grounded-researcher
 
@@ -230,9 +230,9 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 | [product-manager](personas/product-manager/PERSONA.md) | [product-manager](bundles/product-manager/bundle.json) | Frame problems, define outcomes and prioritise features. | 4 |
 | [product-owner](personas/product-owner/PERSONA.md) | [product-owner](bundles/product-owner/bundle.json) | Order backlogs and slice deliverable stories. | 4 |
 | [business-process-analyst](personas/business-process-analyst/PERSONA.md) | [business-process-analyst](bundles/business-process-analyst/bundle.json) | Turn transcripts and documents into traceable L1 to L4 process maps in BPMN, swimlanes and Lucidchart, with improvement opportunities. | 9 |
-| [project-strategist](personas/project-strategist/PERSONA.md) | [project-strategist](bundles/project-strategist/bundle.json) | Evaluate projects and choose delivery approaches. | 4 |
-| [risk-release-manager](personas/risk-release-manager/PERSONA.md) | [risk-release-manager](bundles/risk-release-manager/bundle.json) | Track risks and verify releases, rollback and post-release checks. | 4 |
-| [devops-sre](personas/devops-sre/PERSONA.md) | [devops-sre](bundles/devops-sre/bundle.json) | Manage SLOs, progressive delivery and incident response. | 6 |
+| [project-strategist](personas/project-strategist/PERSONA.md) | [project-strategist](bundles/project-strategist/bundle.json) | Evaluate projects and choose delivery approaches. | 5 |
+| [risk-release-manager](personas/risk-release-manager/PERSONA.md) | [risk-release-manager](bundles/risk-release-manager/bundle.json) | Track risks and verify releases, rollback and post-release checks. | 5 |
+| [devops-sre](personas/devops-sre/PERSONA.md) | [devops-sre](bundles/devops-sre/bundle.json) | Manage SLOs, progressive delivery and incident response. | 7 |
 | [automation-engineer](personas/automation-engineer/PERSONA.md) | [automation-engineer](bundles/automation-engineer/bundle.json) | Replace measured toil with observable, reversible automations. | 6 |
 | [support-specialist](personas/support-specialist/PERSONA.md) | [support-specialist](bundles/support-specialist/bundle.json) | Resolve support issues and eliminate recurring causes. | 4 |
 | [filesystem-hygiene-steward](personas/filesystem-hygiene-steward/PERSONA.md) | [filesystem-hygiene-steward](bundles/filesystem-hygiene-steward/bundle.json) | Identify file debris and prepare evidence-backed cleanup candidates. | 11 |
@@ -261,15 +261,15 @@ AI and LLM systems: [ai-systems-architecture-patterns](skills/ai-systems-archite
 
 #### project-strategist
 
-[methodology-selector](skills/methodology-selector/SKILL.md) · [change-request-evaluator](skills/change-request-evaluator/SKILL.md) · [writing-plans](skills/writing-plans/SKILL.md) · [writing-spec](skills/writing-spec/SKILL.md)
+[methodology-selector](skills/methodology-selector/SKILL.md) · [change-request-evaluator](skills/change-request-evaluator/SKILL.md) · [writing-plans](skills/writing-plans/SKILL.md) · [writing-spec](skills/writing-spec/SKILL.md) · [critical-path-planning](skills/critical-path-planning/SKILL.md)
 
 #### risk-release-manager
 
-[risk-register-manager](skills/risk-register-manager/SKILL.md) · [release-readiness-manager](skills/release-readiness-manager/SKILL.md) · [release-quality-gates](skills/release-quality-gates/SKILL.md) · [test-evidence-integrity](skills/test-evidence-integrity/SKILL.md)
+[risk-register-manager](skills/risk-register-manager/SKILL.md) · [release-readiness-manager](skills/release-readiness-manager/SKILL.md) · [release-quality-gates](skills/release-quality-gates/SKILL.md) · [test-evidence-integrity](skills/test-evidence-integrity/SKILL.md) · [release-permission-review](skills/release-permission-review/SKILL.md)
 
 #### devops-sre
 
-[slo-and-error-budget-operations](skills/slo-and-error-budget-operations/SKILL.md) · [progressive-delivery-and-rollback](skills/progressive-delivery-and-rollback/SKILL.md) · [production-health-ownership](skills/production-health-ownership/SKILL.md) · [infrastructure-as-code](skills/infrastructure-as-code/SKILL.md) · [cicd-pipeline-design](skills/cicd-pipeline-design/SKILL.md) · [observability-instrumentation](skills/observability-instrumentation/SKILL.md)
+[slo-and-error-budget-operations](skills/slo-and-error-budget-operations/SKILL.md) · [progressive-delivery-and-rollback](skills/progressive-delivery-and-rollback/SKILL.md) · [production-health-ownership](skills/production-health-ownership/SKILL.md) · [infrastructure-as-code](skills/infrastructure-as-code/SKILL.md) · [cicd-pipeline-design](skills/cicd-pipeline-design/SKILL.md) · [observability-instrumentation](skills/observability-instrumentation/SKILL.md) · [release-permission-review](skills/release-permission-review/SKILL.md)
 
 #### automation-engineer
 
