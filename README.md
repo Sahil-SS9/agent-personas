@@ -497,7 +497,7 @@ The private builder, raw research and hidden evaluation suite are not distribute
 
 ## Release status
 
-Release 0.5.0 adds the Reverse Engineering Specialist and expands the Frontend UX Engineer. The newest instruction revisions were accepted by the owner without a further benchmark; evidence cards apply to the versions they record. Package integrity checks are separate from behavioural claims. See the [release history](CHANGELOG.md) and [evidence guide](docs/evidence.md).
+Release 0.11.0 adds six personas, rebuilds or extends others, and corrects outdated facts across the catalogue. Some additions are early drafts and are labelled as such. Most of the newest revisions have not been benchmarked; evidence cards apply to the versions they record. Package integrity checks are separate from behavioural claims. See the [release history](CHANGELOG.md) and [evidence guide](docs/evidence.md).
 
 ## Adapt it, then share what you find
 
