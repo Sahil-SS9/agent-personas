@@ -6,6 +6,6 @@
   "author_credit": "Sahil Saghir, Hermes Agent",
   "validation": "Validated through the private scenario-benchmark pipeline; verify behaviour in your own harness with the included smoke tooling.",
   "scope_notes": [
-    "This card records the tested 0.3.0 version. The instructions have changed since, so the results above do not apply to the current text. No later test is recorded here."
+    "This card describes the 0.3.0 version. The instructions have changed since, so the validation above does not apply to the current text. No later test is recorded here."
   ]
 }
