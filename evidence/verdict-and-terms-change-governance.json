@@ -5,5 +5,8 @@
   "source_skill_sha256": null,
   "author_credit": "Sahil Saghir, Hermes Agent",
   "provenance": "authored-for-release",
-  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet."
+  "validation": "Authored for this release from the v4 research pass. Structural gate (scripts/verify.py) passed. No private-pipeline behavioural benchmark and no provider-backed benchmark has been run for this skill yet.",
+  "scope_notes": [
+    "This card records the tested 0.3.0 version. The instructions have changed since, so the results above do not apply to the current text. No later test is recorded here."
+  ]
 }
